@@ -1,0 +1,1501 @@
+order_id,customer_id,del_per_id,current_rider_id,restaurant_id,order_date,delivery_time,status,reassignment_count,reassignment_reason,total_amount,payment_mode,discount_applied,feedback_rating,zone,collection_status
+1,114,100153,100153,73,21-10-2024 17:42,21-10-2024 18:49,Delivered,0,NULL,3098.28,Cash,33.25,1.41,Zone 1,not verified
+2,402,100039,100182,68,12-10-2024 07:42,12-10-2024 08:44,On the way,3,Accident issues,83.87,Credit Card,37.85,1.21,Zone 4,not verified
+3,46,100334,100334,30,30-10-2024 00:02,30-10-2024 01:28,Delivered,0,NULL,4250.01,Credit Card,33.45,0.67,Zone 4,not verified
+4,235,100368,100368,181,02-10-2024 12:48,02-10-2024 14:10,Delivered,0,NULL,1180.55,Cash,23.01,3.16,Zone 3,verified
+5,445,100322,100127,10,29-10-2024 13:45,29-10-2024 15:09,Delivered,3,Late preparation of order,4741.26,UPI,36.78,3.58,Zone 3,verified
+6,192,100176,100127,20,20-10-2024 14:39,20-10-2024 15:57,Delivered,1,Equipment issue,904.78,Cash,41.56,0.28,Zone 3,verified
+7,98,100110,100395,175,13-10-2024 22:02,13-10-2024 22:50,Delivered,3,Late preparation of order,4189.78,UPI,16.41,1.94,Zone 1,verified
+8,485,100188,100377,43,27-10-2024 20:17,27-10-2024 21:23,Delivered,1,Accident issues,1717.02,UPI,48.91,0.9,Zone 4,not verified
+9,472,100110,100110,158,09-10-2024 20:05,09-10-2024 21:24,Delivered,0,NULL,4379.38,Credit Card,22.45,0.15,Zone 1,verified
+10,271,100080,100080,196,14-10-2024 16:13,14-10-2024 16:58,Delivered,0,NULL,658.37,UPI,12.83,4.73,Zone 3,not verified
+11,137,100308,100500,192,09-10-2024 12:26,09-10-2024 13:42,Delivered,1,Accident issues,4600.6,UPI,39.57,2.23,Zone 2,not verified
+12,270,100030,100030,181,06-10-2024 07:52,06-10-2024 08:23,On the way,0,NULL,1935.19,UPI,7.66,4.84,Zone 3,not verified
+13,301,100207,100459,109,16-10-2024 00:34,16-10-2024 01:40,Delivered,1,Late preparation of order,396.93,Credit Card,18.66,0.94,Zone 2,not verified
+14,208,100373,100373,189,01-10-2024 02:07,01-10-2024 03:05,Delivered,0,NULL,3274.69,Cash,23.93,0.64,Zone 4,verified
+15,188,100179,100179,155,17-10-2024 20:55,17-10-2024 21:38,On the way,0,NULL,4417.59,Credit Card,23.7,2.37,Zone 3,verified
+16,243,100245,100245,139,23-10-2024 09:25,23-10-2024 10:41,On the way,0,NULL,492.38,Cash,26.67,2.23,Zone 1,not verified
+17,189,100324,100324,131,08-10-2024 21:27,08-10-2024 22:17,Delivered,0,NULL,989.98,Cash,38.68,2,Zone 3,not verified
+18,241,100500,100449,36,08-10-2024 10:13,08-10-2024 11:31,On the way,3,Equipment issue,1055.79,Credit Card,26.94,0.86,Zone 2,verified
+19,258,100127,100030,113,07-10-2024 09:46,07-10-2024 11:01,Delivered,3,Equipment issue,2045.16,UPI,46.3,2.56,Zone 3,not verified
+20,480,100339,100387,7,05-10-2024 04:34,05-10-2024 05:52,On the way,1,Late preparation of order,503.54,Credit Card,11.97,0.49,Zone 1,verified
+21,85,100140,100188,184,21-10-2024 17:48,21-10-2024 18:46,Delivered,1,Equipment issue,4675.2,UPI,36.7,3.26,Zone 4,not verified
+22,295,100329,100423,27,24-10-2024 13:56,24-10-2024 14:29,Delivered,2,Late preparation of order,2908.85,UPI,8.2,2.9,Zone 4,verified
+23,413,100180,100179,187,09-10-2024 22:25,09-10-2024 23:03,Delivered,3,Late preparation of order,4927.02,Credit Card,44.68,1.67,Zone 3,not verified
+24,233,100423,100423,77,23-10-2024 11:28,23-10-2024 12:40,Delivered,0,NULL,4120.23,Cash,38.19,4.01,Zone 4,not verified
+25,276,100094,100045,43,26-10-2024 01:16,26-10-2024 02:27,On the way,1,Late preparation of order,4089.3,Cash,42.76,4.72,Zone 4,not verified
+26,56,100340,100005,138,06-10-2024 08:44,06-10-2024 09:44,Delivered,2,Accident issues,495.38,UPI,28.1,1.13,Zone 1,not verified
+27,221,100329,100329,174,28-10-2024 16:47,28-10-2024 17:22,Delivered,0,NULL,1547.38,UPI,42.21,1.74,Zone 4,not verified
+28,242,100403,100448,180,09-10-2024 08:15,09-10-2024 09:17,On the way,1,Equipment issue,3990.77,UPI,46.72,4.63,Zone 2,verified
+29,247,100384,100094,96,21-10-2024 02:19,21-10-2024 03:26,Delivered,2,Late preparation of order,653.1,Credit Card,20.3,3.28,Zone 4,not verified
+30,475,100127,100076,20,08-10-2024 09:19,08-10-2024 10:25,Delivered,1,Equipment issue,3571.21,Credit Card,17.2,3.72,Zone 3,not verified
+31,459,100262,100405,63,30-10-2024 21:09,30-10-2024 21:45,Delivered,2,Late preparation of order,3431.37,Cash,44.38,2.4,Zone 2,verified
+32,243,100086,100182,40,14-10-2024 05:53,14-10-2024 07:14,On the way,3,Equipment issue,1637.52,Cash,27.46,2.09,Zone 4,not verified
+33,303,100441,100245,140,30-10-2024 13:31,30-10-2024 14:54,Delivered,2,Late preparation of order,4545.35,Cash,17.25,0.5,Zone 1,not verified
+34,233,100055,100055,72,30-10-2024 13:51,30-10-2024 15:02,On the way,0,NULL,2734.94,Credit Card,2.55,1.18,Zone 1,verified
+35,104,100179,100467,177,26-10-2024 19:37,26-10-2024 21:04,Delivered,2,Equipment issue,964.15,Credit Card,9.81,1.29,Zone 3,verified
+36,75,100368,100176,200,11-10-2024 12:44,11-10-2024 13:16,On the way,2,Late preparation of order,4788.95,Cash,12.48,0.5,Zone 3,verified
+37,388,100392,100245,146,14-10-2024 10:45,14-10-2024 12:05,Delivered,3,Accident issues,918,Cash,24.24,2.36,Zone 1,not verified
+38,234,100207,100207,31,12-10-2024 02:32,12-10-2024 03:05,Delivered,0,NULL,4774.84,Credit Card,45.3,3.76,Zone 2,not verified
+39,263,100412,100171,104,16-10-2024 05:11,16-10-2024 06:41,Delivered,2,Late preparation of order,4062.4,Credit Card,26.97,0.04,Zone 3,not verified
+40,94,100153,100153,6,24-10-2024 14:39,24-10-2024 16:03,Delivered,0,NULL,712.9,Cash,21.41,4.7,Zone 1,not verified
+41,386,100245,100245,46,03-10-2024 10:02,03-10-2024 11:29,Delivered,0,NULL,4398.7,Credit Card,11.78,4.38,Zone 1,verified
+42,368,100206,100300,7,27-10-2024 23:40,28-10-2024 00:37,Delivered,3,Equipment issue,1093.85,Cash,31.1,2.01,Zone 1,not verified
+43,157,100452,100500,44,12-10-2024 12:54,12-10-2024 13:43,Delivered,1,Equipment issue,2695.68,Credit Card,39.28,0.62,Zone 2,not verified
+44,299,100303,100448,57,16-10-2024 05:21,16-10-2024 06:02,Delivered,1,Late preparation of order,4352.73,Credit Card,28.84,1.22,Zone 2,not verified
+45,34,100055,100055,12,18-10-2024 11:14,18-10-2024 12:09,Delivered,0,NULL,1877.41,Cash,27.11,0.12,Zone 1,not verified
+46,88,100202,100153,138,03-10-2024 17:02,03-10-2024 17:44,Delivered,3,Late preparation of order,2132.75,Credit Card,11.33,1.25,Zone 1,verified
+47,73,100039,100182,117,31-10-2024 07:36,31-10-2024 08:54,Delivered,3,Late preparation of order,1474.71,UPI,48.74,1.35,Zone 4,verified
+48,170,100447,100387,191,20-10-2024 03:19,20-10-2024 03:49,Delivered,2,Equipment issue,4143.23,Credit Card,29.62,2.61,Zone 1,not verified
+49,81,100262,100314,3,09-10-2024 00:08,09-10-2024 00:48,Delivered,3,Late preparation of order,770.17,Credit Card,43.25,2.67,Zone 2,not verified
+50,51,100384,100384,184,10-10-2024 03:07,10-10-2024 04:36,On the way,0,NULL,115.04,UPI,42.45,3.27,Zone 4,verified
+51,426,100262,100459,53,28-10-2024 23:30,29-10-2024 00:03,Delivered,2,Equipment issue,2002.4,Credit Card,25.29,2.27,Zone 2,not verified
+52,426,100373,100373,117,23-10-2024 02:53,23-10-2024 03:44,Delivered,0,NULL,3530,Credit Card,1.57,0.17,Zone 4,not verified
+53,386,100308,100449,56,28-10-2024 11:01,28-10-2024 12:26,On the way,2,Accident issues,588.81,UPI,29.98,3.15,Zone 2,not verified
+54,164,100315,100171,145,11-10-2024 03:36,11-10-2024 04:42,Delivered,2,Accident issues,2183.03,Cash,31.1,2.18,Zone 3,not verified
+55,56,100055,100340,12,07-10-2024 10:10,07-10-2024 10:47,Delivered,2,Late preparation of order,648.31,Cash,12.37,3.42,Zone 1,verified
+56,127,100412,100171,94,23-10-2024 05:03,23-10-2024 05:53,On the way,2,Accident issues,2216.33,Cash,12.33,4.69,Zone 3,verified
+57,311,100314,100459,103,31-10-2024 03:26,31-10-2024 04:09,Delivered,3,Equipment issue,2398.53,Cash,49.27,0.81,Zone 2,verified
+58,167,100011,100153,164,18-10-2024 16:51,18-10-2024 17:43,Delivered,3,Equipment issue,4947.1,UPI,9.83,4.96,Zone 1,verified
+59,244,100188,100188,82,23-10-2024 18:47,23-10-2024 20:10,Delivered,0,NULL,560.09,UPI,41.77,1.29,Zone 4,not verified
+60,205,100035,100371,20,01-10-2024 17:44,01-10-2024 18:42,On the way,2,Accident issues,2227.71,Credit Card,7.5,4.1,Zone 3,verified
+61,215,100403,100403,103,14-10-2024 10:20,14-10-2024 10:59,On the way,0,NULL,1360.65,Credit Card,29.92,3.87,Zone 2,not verified
+62,226,100127,100030,34,28-10-2024 10:23,28-10-2024 11:09,Delivered,3,Equipment issue,1519.66,UPI,35.53,0.95,Zone 3,verified
+63,226,100441,100392,66,24-10-2024 13:10,24-10-2024 14:05,Delivered,1,Equipment issue,2382.52,Credit Card,47.43,1.76,Zone 1,not verified
+64,192,100182,100182,174,26-10-2024 08:56,26-10-2024 09:35,Delivered,0,NULL,1317.2,UPI,27.48,3.29,Zone 4,verified
+65,437,100171,100412,129,09-10-2024 06:31,09-10-2024 07:37,Delivered,1,Equipment issue,2857.87,Cash,44.47,4.47,Zone 3,verified
+66,194,100094,100384,122,21-10-2024 02:58,21-10-2024 04:03,Delivered,2,Accident issues,1551.5,UPI,36.52,2.21,Zone 4,not verified
+67,487,100322,100176,155,07-10-2024 14:31,07-10-2024 15:37,On the way,2,Late preparation of order,2372.5,UPI,1.25,3.11,Zone 3,verified
+68,364,100080,100127,61,02-10-2024 12:41,02-10-2024 13:54,On the way,2,Late preparation of order,3139.12,UPI,6.66,3.26,Zone 3,verified
+69,139,100384,100086,97,12-10-2024 04:01,12-10-2024 04:52,On the way,3,Late preparation of order,1688.28,Cash,43.65,4.08,Zone 4,not verified
+70,114,100477,100334,123,01-10-2024 22:16,01-10-2024 23:26,Delivered,3,Equipment issue,2454.87,UPI,42.4,3.45,Zone 4,verified
+71,326,100011,100202,136,14-10-2024 18:43,14-10-2024 20:13,On the way,2,Late preparation of order,2414.06,Credit Card,8.65,2.44,Zone 1,not verified
+72,135,100110,100110,92,26-10-2024 00:46,26-10-2024 01:55,Delivered,0,NULL,3895.69,Cash,26.68,4.58,Zone 1,not verified
+73,230,100405,100405,133,08-10-2024 22:06,08-10-2024 23:23,On the way,0,NULL,2270.56,Cash,30.39,2.84,Zone 2,verified
+74,346,100047,100334,25,17-10-2024 01:24,17-10-2024 02:26,Delivered,2,Accident issues,1849.33,Cash,18.26,4.28,Zone 4,not verified
+75,287,100055,100055,58,02-10-2024 10:56,02-10-2024 11:48,On the way,0,NULL,2503.35,Credit Card,43.42,4.74,Zone 1,not verified
+76,494,100467,100322,51,18-10-2024 16:21,18-10-2024 17:12,On the way,2,Accident issues,1301.25,Credit Card,28.4,1.08,Zone 3,verified
+77,425,100039,100039,45,19-10-2024 08:05,19-10-2024 08:35,On the way,0,NULL,1947.63,Credit Card,10.55,2.69,Zone 4,not verified
+78,153,100324,100180,106,22-10-2024 23:34,23-10-2024 00:38,Delivered,2,Accident issues,4536.07,Credit Card,37.96,0.85,Zone 3,not verified
+79,168,100140,100188,43,24-10-2024 18:58,24-10-2024 20:26,Delivered,2,Late preparation of order,3925.69,UPI,7.57,0.67,Zone 4,not verified
+80,8,100133,100315,182,08-10-2024 03:48,08-10-2024 04:25,Delivered,3,Equipment issue,749.97,Cash,4.23,1.74,Zone 3,verified
+81,219,100334,100045,15,11-10-2024 22:59,12-10-2024 00:09,On the way,1,Equipment issue,4321.9,UPI,15.01,1.93,Zone 4,verified
+82,9,100340,100339,127,30-10-2024 07:13,30-10-2024 08:25,Delivered,3,Accident issues,2491.4,UPI,22.26,3.73,Zone 1,verified
+83,292,100371,100035,178,23-10-2024 18:36,23-10-2024 19:55,Delivered,1,Equipment issue,616.59,UPI,39.29,1.24,Zone 3,verified
+84,348,100403,100403,110,11-10-2024 09:43,11-10-2024 10:14,On the way,0,NULL,2954.58,UPI,7.68,4.8,Zone 2,not verified
+85,279,100340,100339,85,24-10-2024 07:20,24-10-2024 07:53,On the way,2,Accident issues,451.92,Cash,26.06,2.23,Zone 1,not verified
+86,348,100375,100423,33,18-10-2024 09:51,18-10-2024 10:36,Delivered,1,Accident issues,73.03,Cash,24.99,3.9,Zone 4,not verified
+87,335,100153,100392,158,07-10-2024 15:19,07-10-2024 16:30,On the way,2,Equipment issue,542.4,UPI,44.29,3.77,Zone 1,not verified
+88,335,100322,100080,52,19-10-2024 13:03,19-10-2024 13:55,Delivered,3,Late preparation of order,3417.29,UPI,10.87,2.02,Zone 3,not verified
+89,148,100127,100176,1,26-10-2024 13:22,26-10-2024 14:15,Delivered,2,Accident issues,3452.23,Cash,12.86,2.25,Zone 3,not verified
+90,122,100477,100140,28,29-10-2024 20:21,29-10-2024 20:59,Delivered,2,Accident issues,480.38,Credit Card,15.02,1.65,Zone 4,verified
+91,488,100315,100315,32,16-10-2024 04:15,16-10-2024 05:13,Delivered,0,NULL,4219.43,Cash,24.27,1.05,Zone 3,not verified
+92,298,100076,100412,61,16-10-2024 08:45,16-10-2024 09:32,Delivered,2,Accident issues,1584.62,UPI,19.3,4.87,Zone 3,not verified
+93,166,100300,100300,190,23-10-2024 21:11,23-10-2024 22:30,Delivered,0,NULL,2619.32,Credit Card,46.85,1.39,Zone 1,verified
+94,243,100245,100245,91,29-10-2024 08:04,29-10-2024 09:08,Delivered,0,NULL,228.46,UPI,38.99,4.4,Zone 1,not verified
+95,67,100176,100076,181,01-10-2024 10:38,01-10-2024 11:39,Delivered,1,Accident issues,2763.44,Cash,44.1,4.98,Zone 3,not verified
+96,378,100459,100459,179,29-10-2024 22:32,29-10-2024 23:32,On the way,0,NULL,2317.13,Credit Card,21.71,2.24,Zone 2,not verified
+97,478,100076,100176,196,22-10-2024 09:11,22-10-2024 09:43,Delivered,3,Late preparation of order,4342.45,Cash,31.88,3.37,Zone 3,verified
+98,396,100387,100339,92,31-10-2024 04:36,31-10-2024 05:16,Delivered,2,Equipment issue,1624.75,UPI,27.98,0.24,Zone 1,not verified
+99,204,100377,100140,68,24-10-2024 18:44,24-10-2024 19:35,Delivered,2,Accident issues,4683.28,Cash,28.1,1.9,Zone 4,verified
+100,107,100324,100179,121,09-10-2024 22:55,09-10-2024 23:50,Delivered,2,Equipment issue,1718,Credit Card,27.71,0.79,Zone 3,not verified
+101,362,100392,100055,191,18-10-2024 14:19,18-10-2024 14:49,On the way,3,Late preparation of order,4949.62,Cash,23.16,4.06,Zone 1,not verified
+102,134,100080,100080,181,18-10-2024 12:09,18-10-2024 13:00,Delivered,0,NULL,4123.27,Credit Card,46.95,0.48,Zone 3,verified
+103,189,100500,100308,179,24-10-2024 12:00,24-10-2024 13:02,On the way,2,Late preparation of order,360.02,Cash,46.49,3.39,Zone 2,not verified
+104,99,100035,100371,16,03-10-2024 18:33,03-10-2024 19:05,Delivered,3,Accident issues,4324.81,Credit Card,45.7,4.84,Zone 3,not verified
+105,497,100182,100086,38,18-10-2024 07:07,18-10-2024 07:42,Delivered,3,Late preparation of order,1762.06,Credit Card,11.98,0.57,Zone 4,not verified
+106,315,100371,100035,168,08-10-2024 18:22,08-10-2024 19:31,On the way,3,Accident issues,4335.55,UPI,27.67,4.63,Zone 3,not verified
+107,106,100471,100375,26,08-10-2024 12:53,08-10-2024 13:51,Delivered,1,Accident issues,768.31,Cash,41.02,2.47,Zone 4,not verified
+108,159,100062,100395,46,28-10-2024 23:57,29-10-2024 01:09,Delivered,1,Late preparation of order,4798.07,Credit Card,11.18,2.67,Zone 1,verified
+109,415,100412,100171,170,31-10-2024 05:25,31-10-2024 06:45,Delivered,3,Late preparation of order,4497.98,Credit Card,20.17,2.54,Zone 3,not verified
+110,153,100011,100011,91,12-10-2024 16:46,12-10-2024 17:24,On the way,0,NULL,4906.29,Cash,0.67,1.33,Zone 1,verified
+111,202,100153,100153,91,14-10-2024 15:43,14-10-2024 16:30,Delivered,0,NULL,2393.06,UPI,3.68,4.15,Zone 1,verified
+112,227,100448,100303,84,04-10-2024 05:39,04-10-2024 06:18,Delivered,1,Equipment issue,2619.48,UPI,14.94,3.25,Zone 2,verified
+113,61,100311,100314,53,18-10-2024 01:42,18-10-2024 02:14,Delivered,3,Late preparation of order,3949.95,Cash,15.21,3.13,Zone 2,verified
+114,209,100117,100117,60,01-10-2024 18:38,01-10-2024 19:21,Delivered,0,NULL,2365.68,Cash,47.76,3.77,Zone 2,not verified
+115,267,100145,100447,136,01-10-2024 03:41,01-10-2024 04:14,On the way,1,Accident issues,2972.65,Cash,22.25,4.39,Zone 1,verified
+116,167,100314,100207,36,13-10-2024 02:02,13-10-2024 02:36,Delivered,1,Accident issues,996.66,Cash,13,3.45,Zone 2,not verified
+117,456,100467,100467,1,21-10-2024 15:23,21-10-2024 16:30,Delivered,0,NULL,2000.2,UPI,21.47,1.12,Zone 3,not verified
+118,327,100467,100322,20,03-10-2024 15:20,03-10-2024 16:31,Delivered,2,Equipment issue,3674.41,Credit Card,13.15,1.21,Zone 3,not verified
+119,121,100447,100145,112,03-10-2024 03:07,03-10-2024 03:39,Delivered,1,Equipment issue,3759.4,UPI,32.78,1.4,Zone 1,verified
+120,254,100047,100047,80,01-10-2024 00:32,01-10-2024 02:02,Delivered,0,NULL,4156.08,Cash,45.43,3.53,Zone 4,verified
+121,260,100145,100110,166,18-10-2024 00:37,18-10-2024 01:55,Delivered,1,Late preparation of order,4726.41,Cash,8.81,4.11,Zone 1,verified
+122,135,100334,100188,151,14-10-2024 23:03,15-10-2024 00:12,Delivered,3,Late preparation of order,1221.67,Credit Card,28.77,2.47,Zone 4,verified
+123,88,100322,100127,196,27-10-2024 14:58,27-10-2024 16:02,Delivered,3,Late preparation of order,4449.36,Cash,26.04,1.8,Zone 3,verified
+124,258,100068,100308,103,03-10-2024 15:25,03-10-2024 16:14,Delivered,3,Accident issues,4285.55,Credit Card,13.61,4.07,Zone 2,not verified
+125,249,100500,100449,159,12-10-2024 10:23,12-10-2024 11:23,Delivered,2,Equipment issue,3157.83,Credit Card,48.71,4.48,Zone 2,not verified
+126,91,100447,100110,142,15-10-2024 23:54,16-10-2024 00:52,On the way,2,Equipment issue,2130.61,UPI,41.45,3.4,Zone 1,verified
+127,67,100500,100308,180,12-10-2024 12:56,12-10-2024 14:19,Delivered,2,Accident issues,3545.96,Credit Card,8.66,2.21,Zone 2,not verified
+128,232,100358,100459,74,08-10-2024 01:39,08-10-2024 02:40,On the way,2,Late preparation of order,2317.21,Credit Card,11.14,0.39,Zone 2,not verified
+129,179,100375,100423,43,24-10-2024 10:48,24-10-2024 11:27,Delivered,3,Late preparation of order,1733.39,Credit Card,29.27,1.11,Zone 4,not verified
+130,417,100459,100311,192,03-10-2024 00:20,03-10-2024 01:43,Delivered,1,Late preparation of order,4008.85,Credit Card,2.42,2.01,Zone 2,verified
+131,239,100179,100179,160,10-10-2024 00:18,10-10-2024 01:47,On the way,0,NULL,3492.94,UPI,12.3,3.49,Zone 3,not verified
+132,144,100447,100206,21,06-10-2024 00:18,06-10-2024 01:30,On the way,3,Equipment issue,70.79,Credit Card,29.86,4,Zone 1,not verified
+133,288,100179,100179,128,30-10-2024 19:50,30-10-2024 20:24,Delivered,0,NULL,777.65,Credit Card,46.42,0.6,Zone 3,verified
+134,492,100047,100047,30,06-10-2024 01:32,06-10-2024 02:32,Delivered,0,NULL,154.53,UPI,29.78,0.14,Zone 4,verified
+135,426,100188,100477,77,19-10-2024 20:45,19-10-2024 21:46,Delivered,3,Accident issues,1257.05,UPI,4.01,0.64,Zone 4,verified
+136,476,100384,100334,2,13-10-2024 23:55,14-10-2024 00:46,Delivered,2,Equipment issue,1890.38,Cash,40.25,2.54,Zone 4,not verified
+137,331,100340,100005,127,20-10-2024 08:59,20-10-2024 10:29,On the way,3,Accident issues,2589.79,Credit Card,25.47,4.55,Zone 1,not verified
+138,54,100076,100412,177,08-10-2024 08:22,08-10-2024 09:24,On the way,3,Accident issues,2457.58,Credit Card,16.81,4.85,Zone 3,verified
+139,83,100179,100275,24,21-10-2024 19:28,21-10-2024 20:24,Delivered,3,Equipment issue,1615.52,UPI,20.43,4.74,Zone 3,not verified
+140,294,100086,100182,117,27-10-2024 06:08,27-10-2024 06:48,Delivered,3,Late preparation of order,21.54,Cash,46.01,0.52,Zone 4,not verified
+141,411,100179,100275,108,31-10-2024 20:12,31-10-2024 20:58,Delivered,2,Equipment issue,3607.57,Credit Card,12.25,0.18,Zone 3,not verified
+142,35,100202,100011,142,18-10-2024 17:01,18-10-2024 17:57,Delivered,1,Late preparation of order,4668.9,Cash,4.59,0.28,Zone 1,not verified
+143,25,100324,100324,24,14-10-2024 00:43,14-10-2024 01:14,Delivered,0,NULL,3183.88,Cash,19.46,0.58,Zone 3,verified
+144,446,100180,100180,141,24-10-2024 21:50,24-10-2024 23:00,Delivered,0,NULL,215.29,Cash,27.02,4.28,Zone 3,verified
+145,134,100500,100500,13,03-10-2024 11:54,03-10-2024 12:48,On the way,0,NULL,3175.13,Credit Card,20.44,4.59,Zone 2,not verified
+146,189,100368,100080,106,30-10-2024 15:17,30-10-2024 15:51,Delivered,2,Equipment issue,2959.8,Cash,44.45,2.2,Zone 3,verified
+147,286,100371,100035,16,12-10-2024 17:34,12-10-2024 18:28,Delivered,1,Equipment issue,2823.74,Cash,32.64,1.36,Zone 3,verified
+148,196,100452,100308,64,06-10-2024 12:34,06-10-2024 13:27,Delivered,3,Late preparation of order,3531.53,UPI,48.37,2.78,Zone 2,not verified
+149,328,100392,100055,142,25-10-2024 14:29,25-10-2024 15:16,Delivered,3,Accident issues,3417.3,Credit Card,18.16,1.97,Zone 1,verified
+150,470,100373,100047,50,09-10-2024 03:40,09-10-2024 04:33,Delivered,3,Late preparation of order,951.38,UPI,8.02,1.12,Zone 4,verified
+151,185,100373,100086,176,29-10-2024 04:59,29-10-2024 06:14,Delivered,2,Equipment issue,3334.69,Credit Card,16.49,0.44,Zone 4,not verified
+152,222,100375,100423,26,02-10-2024 10:31,02-10-2024 11:28,On the way,2,Accident issues,1562.25,UPI,15.05,2.72,Zone 4,not verified
+153,414,100358,100262,63,18-10-2024 21:31,18-10-2024 22:31,On the way,2,Accident issues,1891.04,UPI,5.63,4.36,Zone 2,not verified
+154,319,100447,100062,111,22-10-2024 03:02,22-10-2024 03:35,Delivered,3,Late preparation of order,2988.95,Credit Card,18.09,1.06,Zone 1,verified
+155,317,100387,100339,18,30-10-2024 05:31,30-10-2024 06:25,Delivered,2,Late preparation of order,3901.29,Credit Card,25.38,3.56,Zone 1,not verified
+156,451,100245,100005,166,20-10-2024 09:50,20-10-2024 11:01,On the way,1,Accident issues,4132.4,Credit Card,1.58,2.95,Zone 1,not verified
+157,157,100262,100117,93,26-10-2024 19:37,26-10-2024 20:42,Delivered,2,Late preparation of order,730.01,Credit Card,18.14,2.66,Zone 2,verified
+158,81,100086,100182,122,29-10-2024 06:57,29-10-2024 07:59,Delivered,3,Late preparation of order,2809.22,UPI,49.56,2.09,Zone 4,not verified
+159,420,100448,100403,192,13-10-2024 06:53,13-10-2024 07:38,Delivered,1,Accident issues,1871.1,Cash,47.61,1.94,Zone 2,verified
+160,170,100303,100448,157,26-10-2024 06:25,26-10-2024 07:45,Delivered,2,Late preparation of order,439.04,UPI,14.49,3.14,Zone 2,verified
+161,58,100140,100377,2,15-10-2024 19:24,15-10-2024 20:49,On the way,1,Equipment issue,741.44,Cash,11.56,0.7,Zone 4,not verified
+162,229,100011,100202,154,11-10-2024 19:55,11-10-2024 21:03,On the way,3,Late preparation of order,1534.98,UPI,33.97,0.21,Zone 1,verified
+163,316,100035,100371,5,11-10-2024 18:35,11-10-2024 20:04,Delivered,2,Accident issues,976.57,UPI,28.26,2.01,Zone 3,not verified
+164,333,100405,100311,3,22-10-2024 21:24,22-10-2024 22:32,Delivered,3,Accident issues,1811.18,UPI,3.46,0.86,Zone 2,verified
+165,249,100452,100500,159,24-10-2024 13:48,24-10-2024 15:08,On the way,3,Equipment issue,3774.69,Cash,23.22,0.15,Zone 2,verified
+166,328,100245,100245,153,19-10-2024 12:29,19-10-2024 13:19,Delivered,0,NULL,913.56,UPI,8.02,3.15,Zone 1,verified
+167,300,100011,100011,70,01-10-2024 16:54,01-10-2024 18:07,Delivered,0,NULL,3737.94,Cash,23.39,3.52,Zone 1,verified
+168,487,100068,100452,157,22-10-2024 14:43,22-10-2024 15:57,Delivered,3,Accident issues,2135.5,Credit Card,12.23,2.8,Zone 2,verified
+169,444,100377,100329,87,14-10-2024 17:23,14-10-2024 18:39,On the way,2,Equipment issue,2909.1,UPI,4.44,0.55,Zone 4,not verified
+170,464,100068,100068,119,02-10-2024 15:40,02-10-2024 17:05,Delivered,0,NULL,1521.27,Credit Card,8.23,0.13,Zone 2,not verified
+171,227,100300,100395,7,26-10-2024 19:44,26-10-2024 20:22,Delivered,1,Late preparation of order,1401.14,UPI,48.95,0.26,Zone 1,not verified
+172,124,100035,100371,24,31-10-2024 17:09,31-10-2024 17:59,Delivered,1,Equipment issue,3405.03,Cash,21.2,3.31,Zone 3,verified
+173,212,100011,100011,37,29-10-2024 19:22,29-10-2024 20:18,On the way,0,NULL,1483.28,Cash,15.47,0.21,Zone 1,not verified
+174,240,100275,100179,20,10-10-2024 19:34,10-10-2024 20:39,On the way,3,Late preparation of order,94.1,Cash,42.6,2.13,Zone 3,verified
+175,350,100324,100179,147,02-10-2024 00:39,02-10-2024 02:01,On the way,3,Accident issues,1258.82,Cash,16.47,3.82,Zone 3,verified
+176,51,100062,100110,190,03-10-2024 22:52,03-10-2024 23:56,Delivered,2,Equipment issue,3162.7,Cash,11.82,0.41,Zone 1,verified
+177,345,100452,100500,134,09-10-2024 13:37,09-10-2024 15:00,Delivered,2,Late preparation of order,2262.29,Cash,25.32,0.47,Zone 2,not verified
+178,439,100452,100308,65,10-10-2024 14:21,10-10-2024 15:46,Delivered,1,Accident issues,4862.83,UPI,18.51,3.64,Zone 2,verified
+179,183,100275,100035,86,12-10-2024 20:50,12-10-2024 21:40,Delivered,1,Equipment issue,1802.57,UPI,25.17,0.4,Zone 3,not verified
+180,22,100441,100392,7,06-10-2024 12:29,06-10-2024 13:54,On the way,2,Late preparation of order,2748.86,UPI,47.4,2.5,Zone 1,verified
+181,357,100068,100452,62,08-10-2024 15:25,08-10-2024 16:55,Delivered,2,Late preparation of order,4332.63,UPI,25.19,4.26,Zone 2,verified
+182,222,100202,100153,136,12-10-2024 17:20,12-10-2024 18:11,Delivered,3,Accident issues,2382.46,UPI,47.18,1.22,Zone 1,verified
+183,290,100449,100500,65,24-10-2024 08:43,24-10-2024 10:11,Delivered,2,Equipment issue,2684.79,Credit Card,25.12,1.45,Zone 2,not verified
+184,354,100356,100356,93,03-10-2024 17:26,03-10-2024 18:03,Delivered,0,NULL,868.69,Credit Card,48.79,4.51,Zone 2,verified
+185,129,100086,100086,14,22-10-2024 06:04,22-10-2024 06:54,Delivered,0,NULL,1592.83,UPI,34.97,0.86,Zone 4,verified
+186,389,100182,100086,25,23-10-2024 05:35,23-10-2024 06:43,On the way,2,Equipment issue,944.17,UPI,4.95,4.26,Zone 4,verified
+187,150,100358,100117,159,13-10-2024 22:59,13-10-2024 23:29,Delivered,3,Late preparation of order,823.38,UPI,1.6,2.09,Zone 2,verified
+188,56,100392,100392,190,22-10-2024 15:09,22-10-2024 16:26,Delivered,0,NULL,272.63,Cash,28.57,2.95,Zone 1,not verified
+189,403,100133,100133,34,10-10-2024 23:41,11-10-2024 00:31,Delivered,0,NULL,4396.23,Credit Card,46.41,2.99,Zone 3,not verified
+190,78,100207,100207,148,31-10-2024 03:13,31-10-2024 03:49,Delivered,0,NULL,1913.96,Credit Card,40.92,1.02,Zone 2,verified
+191,104,100377,100377,117,16-10-2024 16:36,16-10-2024 17:41,Delivered,0,NULL,63.02,UPI,39.71,2.58,Zone 4,not verified
+192,487,100392,100055,164,07-10-2024 14:39,07-10-2024 15:55,On the way,2,Accident issues,765.36,UPI,28.08,0.32,Zone 1,verified
+193,74,100329,100423,71,22-10-2024 15:17,22-10-2024 16:08,On the way,3,Late preparation of order,1578.23,Credit Card,35.68,2.82,Zone 4,not verified
+194,227,100322,100080,178,14-10-2024 15:50,14-10-2024 17:07,Delivered,2,Equipment issue,2169.89,Credit Card,9.87,0.95,Zone 3,verified
+195,188,100117,100117,100,28-10-2024 18:39,28-10-2024 19:48,Delivered,0,NULL,4962.79,Credit Card,18.77,4.38,Zone 2,not verified
+196,29,100311,100314,159,24-10-2024 00:41,24-10-2024 01:56,Delivered,3,Equipment issue,3228.35,UPI,42.7,2.68,Zone 2,not verified
+197,263,100395,100110,140,08-10-2024 20:18,08-10-2024 21:20,Delivered,1,Late preparation of order,1462.23,Credit Card,49.97,0.98,Zone 1,verified
+198,91,100340,100339,142,03-10-2024 07:53,03-10-2024 09:17,On the way,3,Late preparation of order,312.87,UPI,3.11,4.62,Zone 1,not verified
+199,181,100188,100140,176,24-10-2024 18:31,24-10-2024 19:52,Delivered,3,Equipment issue,4261.42,Credit Card,26.83,2.89,Zone 4,verified
+200,314,100080,100368,32,23-10-2024 11:14,23-10-2024 12:13,Delivered,2,Late preparation of order,4661.42,Cash,8.12,3.27,Zone 3,not verified
+201,288,100384,100384,115,02-10-2024 00:20,02-10-2024 01:49,On the way,0,NULL,2310.97,UPI,16.31,0.16,Zone 4,not verified
+202,150,100373,100373,176,23-10-2024 04:05,23-10-2024 05:01,On the way,0,NULL,73.38,Cash,28.61,2.05,Zone 4,not verified
+203,144,100171,100315,168,19-10-2024 04:41,19-10-2024 06:04,Delivered,1,Equipment issue,744.34,Credit Card,27.53,4.82,Zone 3,not verified
+204,7,100062,100447,95,25-10-2024 03:39,25-10-2024 04:28,Delivered,2,Late preparation of order,268.94,Credit Card,45.67,2.41,Zone 1,verified
+205,5,100062,100387,95,30-10-2024 03:10,30-10-2024 03:51,Delivered,2,Equipment issue,4720.23,Credit Card,17.82,3.42,Zone 1,not verified
+206,430,100340,100339,138,02-10-2024 07:04,02-10-2024 07:59,On the way,1,Accident issues,628.91,Credit Card,19.31,2.04,Zone 1,verified
+207,404,100308,100308,13,14-10-2024 11:33,14-10-2024 12:32,Delivered,0,NULL,378.63,Credit Card,13.28,1.21,Zone 2,verified
+208,110,100030,100076,118,17-10-2024 08:34,17-10-2024 09:56,On the way,2,Accident issues,786.05,UPI,15.72,2.35,Zone 3,verified
+209,98,100371,100179,52,31-10-2024 19:37,31-10-2024 21:03,Delivered,1,Equipment issue,1529.84,Credit Card,45.29,1.71,Zone 3,not verified
+210,302,100449,100403,120,10-10-2024 08:53,10-10-2024 09:40,Delivered,2,Late preparation of order,1508.12,UPI,46.94,2.54,Zone 2,not verified
+211,181,100127,100368,196,22-10-2024 11:54,22-10-2024 12:31,On the way,1,Late preparation of order,2352.1,Credit Card,5.45,3.18,Zone 3,not verified
+212,240,100030,100412,16,18-10-2024 08:16,18-10-2024 09:08,Delivered,3,Accident issues,4942.07,Cash,41.55,0.39,Zone 3,verified
+213,75,100329,100423,101,01-10-2024 13:55,01-10-2024 14:42,Delivered,1,Late preparation of order,488.77,Cash,14.34,4.34,Zone 4,not verified
+214,167,100441,100441,21,17-10-2024 13:26,17-10-2024 14:47,Delivered,0,NULL,1941.41,Credit Card,48.75,2.69,Zone 1,not verified
+215,462,100245,100392,183,31-10-2024 11:26,31-10-2024 12:40,On the way,2,Late preparation of order,988.37,Credit Card,45.99,3.69,Zone 1,not verified
+216,41,100358,100405,120,24-10-2024 21:37,24-10-2024 22:58,Delivered,3,Accident issues,1219.65,Cash,23.39,0.59,Zone 2,not verified
+217,144,100405,100068,69,04-10-2024 18:01,04-10-2024 19:27,Delivered,3,Accident issues,1185.39,UPI,43.77,3.25,Zone 2,verified
+218,76,100047,100384,27,09-10-2024 04:27,09-10-2024 05:27,On the way,3,Accident issues,3663.63,Cash,23.9,3.03,Zone 4,not verified
+219,324,100117,100356,105,17-10-2024 18:53,17-10-2024 20:06,On the way,2,Equipment issue,4019.37,UPI,3.36,0.05,Zone 2,not verified
+220,324,100005,100245,39,11-10-2024 08:08,11-10-2024 09:25,Delivered,3,Late preparation of order,1669.04,UPI,4.33,4.51,Zone 1,not verified
+221,14,100311,100117,133,12-10-2024 00:11,12-10-2024 00:56,On the way,2,Accident issues,2847.57,UPI,47.66,0.96,Zone 2,verified
+222,325,100180,100275,194,13-10-2024 00:36,13-10-2024 01:51,Delivered,1,Accident issues,1448.55,Credit Card,32.51,0.35,Zone 3,verified
+223,358,100062,100447,130,16-10-2024 02:29,16-10-2024 03:46,Delivered,1,Late preparation of order,3744.27,Credit Card,21.85,1.39,Zone 1,verified
+224,364,100384,100094,45,18-10-2024 00:31,18-10-2024 01:03,Delivered,2,Late preparation of order,2321.89,Credit Card,19.95,2.87,Zone 4,verified
+225,425,100477,100045,115,09-10-2024 19:36,09-10-2024 20:47,Delivered,3,Equipment issue,1980.39,Credit Card,30.06,3.7,Zone 4,verified
+226,379,100047,100334,116,26-10-2024 03:22,26-10-2024 04:34,Delivered,3,Late preparation of order,1695.71,Credit Card,37.71,3.76,Zone 4,not verified
+227,3,100140,100188,50,07-10-2024 18:46,07-10-2024 19:41,Delivered,2,Accident issues,4466.51,Cash,10.12,0.33,Zone 4,not verified
+228,478,100303,100207,156,01-10-2024 03:32,01-10-2024 04:28,Delivered,3,Accident issues,3210.98,Credit Card,0.13,4.29,Zone 2,verified
+229,77,100412,100171,34,09-10-2024 06:51,09-10-2024 07:43,On the way,2,Equipment issue,2663.3,UPI,32.65,3.25,Zone 3,verified
+230,411,100339,100387,135,27-10-2024 05:57,27-10-2024 07:20,On the way,2,Equipment issue,4686.88,UPI,46.45,3.29,Zone 1,not verified
+231,275,100315,100133,178,14-10-2024 03:07,14-10-2024 03:40,Delivered,2,Accident issues,2102.08,Cash,36.29,3.79,Zone 3,not verified
+232,314,100030,100412,16,18-10-2024 07:04,18-10-2024 07:57,Delivered,3,Late preparation of order,3825.98,Credit Card,12.69,3.47,Zone 3,verified
+233,465,100392,100153,166,15-10-2024 15:32,15-10-2024 16:22,Delivered,1,Accident issues,4429.59,UPI,16.4,1.53,Zone 1,not verified
+234,73,100373,100086,25,24-10-2024 05:08,24-10-2024 06:13,Delivered,1,Equipment issue,924.9,Cash,11.61,1.04,Zone 4,verified
+235,455,100179,100371,121,29-10-2024 19:56,29-10-2024 20:34,On the way,2,Accident issues,4268.98,UPI,22.44,1.91,Zone 3,verified
+236,412,100324,100133,196,15-10-2024 02:02,15-10-2024 03:26,On the way,3,Accident issues,4883.69,UPI,26.38,0.95,Zone 3,not verified
+237,250,100449,100448,102,16-10-2024 08:25,16-10-2024 08:57,Delivered,2,Accident issues,1392.59,Credit Card,29,4.32,Zone 2,not verified
+238,290,100377,100140,23,24-10-2024 19:13,24-10-2024 20:13,Delivered,2,Equipment issue,4788.41,Cash,42.97,1.63,Zone 4,not verified
+239,259,100207,100459,124,15-10-2024 01:04,15-10-2024 02:02,Delivered,2,Late preparation of order,3030.72,Cash,6.5,0.51,Zone 2,verified
+240,365,100405,100068,36,15-10-2024 17:52,15-10-2024 18:42,On the way,1,Late preparation of order,3742.87,UPI,18.54,1.34,Zone 2,not verified
+241,92,100423,100423,116,18-10-2024 11:52,18-10-2024 12:51,On the way,0,NULL,2360.43,Cash,6.45,3.22,Zone 4,verified
+242,427,100423,100423,45,10-10-2024 11:11,10-10-2024 11:46,Delivered,0,NULL,3810.78,UPI,5.59,4.7,Zone 4,verified
+243,251,100340,100340,142,05-10-2024 06:25,05-10-2024 07:47,On the way,0,NULL,4118.66,UPI,36.5,1.44,Zone 1,not verified
+244,21,100035,100467,155,02-10-2024 17:16,02-10-2024 18:25,On the way,3,Late preparation of order,3117.32,UPI,35.43,2.21,Zone 3,not verified
+245,176,100311,100117,60,22-10-2024 22:28,22-10-2024 23:29,Delivered,3,Accident issues,1486.89,UPI,11.43,2.76,Zone 2,verified
+246,241,100080,100080,1,17-10-2024 12:30,17-10-2024 13:44,Delivered,0,NULL,1179.32,UPI,22.36,3.88,Zone 3,verified
+247,72,100080,100322,54,25-10-2024 14:40,25-10-2024 16:09,Delivered,3,Equipment issue,4986.07,Cash,41.69,3.67,Zone 3,verified
+248,215,100314,100311,148,23-10-2024 23:54,24-10-2024 01:21,Delivered,1,Equipment issue,494.62,Credit Card,15.53,2.1,Zone 2,verified
+249,51,100322,100080,86,22-10-2024 13:11,22-10-2024 14:22,On the way,3,Accident issues,2675.91,Cash,47.11,4.39,Zone 3,not verified
+250,483,100339,100387,91,03-10-2024 04:21,03-10-2024 04:51,Delivered,1,Late preparation of order,2379.73,Credit Card,45.02,0.56,Zone 1,verified
+251,151,100395,100110,198,24-10-2024 21:22,24-10-2024 22:27,Delivered,2,Equipment issue,1271.63,Cash,40.3,2.44,Zone 1,not verified
+252,385,100311,100314,109,10-10-2024 02:29,10-10-2024 03:34,Delivered,1,Equipment issue,4234.69,UPI,26.21,2.69,Zone 2,verified
+253,88,100062,100206,190,19-10-2024 01:06,19-10-2024 01:38,Delivered,2,Late preparation of order,716.2,UPI,11.53,3.28,Zone 1,not verified
+254,87,100055,100392,195,28-10-2024 13:24,28-10-2024 14:32,Delivered,2,Late preparation of order,1311.54,UPI,22.84,1.77,Zone 1,verified
+255,158,100202,100300,125,10-10-2024 19:58,10-10-2024 21:26,Delivered,3,Equipment issue,318.75,Credit Card,6.8,2.56,Zone 1,verified
+256,360,100471,100375,17,23-10-2024 15:25,23-10-2024 16:54,Delivered,3,Late preparation of order,1047.24,UPI,6.02,0.84,Zone 4,not verified
+257,155,100094,100334,23,20-10-2024 21:55,20-10-2024 23:14,On the way,3,Late preparation of order,3189.95,Credit Card,44.11,1.46,Zone 4,verified
+258,128,100086,100086,151,09-10-2024 05:12,09-10-2024 06:42,Delivered,0,NULL,759.13,UPI,43,3.85,Zone 4,not verified
+259,422,100334,100094,76,29-10-2024 00:37,29-10-2024 01:42,Delivered,2,Equipment issue,1766.63,Cash,25.63,0.75,Zone 4,verified
+260,316,100030,100030,147,08-10-2024 07:48,08-10-2024 08:36,Delivered,0,NULL,4792.02,Credit Card,36.26,3.78,Zone 3,verified
+261,27,100171,100315,94,05-10-2024 03:37,05-10-2024 04:59,Delivered,2,Accident issues,2826.03,Credit Card,29.58,0.73,Zone 3,verified
+262,162,100133,100275,163,04-10-2024 23:07,04-10-2024 23:53,On the way,1,Late preparation of order,4890.49,Credit Card,1.95,2.81,Zone 3,not verified
+263,34,100275,100324,185,18-10-2024 21:19,18-10-2024 22:02,Delivered,1,Late preparation of order,688.8,Cash,19.19,3.58,Zone 3,not verified
+264,129,100300,100011,18,06-10-2024 19:31,06-10-2024 20:20,Delivered,2,Accident issues,376.11,UPI,40.14,2.84,Zone 1,verified
+265,247,100477,100045,14,25-10-2024 20:07,25-10-2024 20:49,On the way,2,Late preparation of order,2538.42,Credit Card,33.25,3.91,Zone 4,verified
+266,335,100423,100423,45,14-10-2024 11:27,14-10-2024 12:13,On the way,0,NULL,2945.19,UPI,25.44,0.41,Zone 4,not verified
+267,317,100500,100308,150,10-10-2024 11:47,10-10-2024 12:48,Delivered,1,Equipment issue,2769.14,Cash,48.66,2.34,Zone 2,not verified
+268,367,100387,100447,190,11-10-2024 02:03,11-10-2024 03:04,On the way,1,Late preparation of order,3980.39,UPI,25.48,4.32,Zone 1,not verified
+269,448,100423,100375,77,06-10-2024 15:13,06-10-2024 16:30,On the way,1,Equipment issue,2917.66,Cash,15.09,2.62,Zone 4,verified
+270,85,100441,100392,198,02-10-2024 13:00,02-10-2024 13:46,Delivered,1,Equipment issue,2473,Credit Card,35.99,1.36,Zone 1,verified
+271,14,100153,100153,48,25-10-2024 14:06,25-10-2024 14:36,Delivered,0,NULL,714.16,Cash,40.35,0.44,Zone 1,verified
+272,87,100329,100329,9,09-10-2024 14:24,09-10-2024 15:22,Delivered,0,NULL,3943.43,Credit Card,46.67,0.12,Zone 4,not verified
+273,381,100459,100117,31,21-10-2024 23:16,22-10-2024 00:46,On the way,3,Late preparation of order,717.38,UPI,18,2.63,Zone 2,not verified
+274,4,100308,100449,110,11-10-2024 11:27,11-10-2024 12:27,On the way,1,Accident issues,2776.97,Cash,1.96,3.29,Zone 2,verified
+275,196,100375,100039,9,29-10-2024 10:34,29-10-2024 11:49,Delivered,1,Accident issues,4506.03,UPI,24.25,4.19,Zone 4,verified
+276,373,100062,100206,18,15-10-2024 22:24,15-10-2024 23:38,Delivered,2,Accident issues,1564.55,UPI,2.91,3.65,Zone 1,verified
+277,12,100314,100314,105,02-10-2024 04:12,02-10-2024 05:28,Delivered,0,NULL,1786.04,Cash,49.15,1.32,Zone 2,not verified
+278,382,100011,100202,46,16-10-2024 16:08,16-10-2024 16:59,Delivered,3,Equipment issue,1611.5,Credit Card,1.58,4.53,Zone 1,verified
+279,35,100371,100371,51,29-10-2024 18:54,29-10-2024 20:11,Delivered,0,NULL,3919.79,Cash,18.08,2.01,Zone 3,verified
+280,235,100373,100047,123,20-10-2024 04:14,20-10-2024 05:24,Delivered,1,Accident issues,4452.29,Credit Card,37.44,0.93,Zone 4,verified
+281,71,100392,100153,190,31-10-2024 14:17,31-10-2024 14:51,Delivered,3,Accident issues,3159.15,Cash,39.71,2.73,Zone 1,verified
+282,397,100045,100045,174,08-10-2024 19:37,08-10-2024 20:36,On the way,0,NULL,3832.33,UPI,32.18,0.5,Zone 4,not verified
+283,399,100467,100371,67,26-10-2024 17:27,26-10-2024 18:44,Delivered,3,Equipment issue,3386.48,Cash,45.78,0.32,Zone 3,verified
+284,265,100459,100459,124,28-10-2024 04:12,28-10-2024 05:28,Delivered,0,NULL,3512.98,Credit Card,37.19,4.79,Zone 2,not verified
+285,172,100324,100035,67,29-10-2024 22:01,29-10-2024 23:27,Delivered,1,Accident issues,3960.42,UPI,7.3,4.29,Zone 3,not verified
+286,11,100206,100447,153,24-10-2024 01:21,24-10-2024 01:58,Delivered,1,Late preparation of order,1249.1,Cash,18.07,4.04,Zone 1,verified
+287,192,100441,100441,146,02-10-2024 15:47,02-10-2024 16:46,Delivered,0,NULL,396.86,Credit Card,33.95,1.56,Zone 1,verified
+288,247,100315,100171,34,23-10-2024 03:57,23-10-2024 05:13,On the way,1,Accident issues,2482.66,Cash,11.87,0.49,Zone 3,verified
+289,253,100412,100171,144,28-10-2024 05:10,28-10-2024 06:18,Delivered,2,Accident issues,2924.99,UPI,44.12,1.18,Zone 3,verified
+290,337,100340,100339,46,20-10-2024 07:54,20-10-2024 09:24,Delivered,3,Late preparation of order,2930.84,Cash,27.28,0.38,Zone 1,verified
+291,316,100412,100030,54,04-10-2024 07:34,04-10-2024 08:09,Delivered,1,Accident issues,2392.91,UPI,49.95,0.46,Zone 3,verified
+292,476,100140,100477,83,12-10-2024 23:12,13-10-2024 00:26,Delivered,1,Equipment issue,1106,Cash,14.83,3.9,Zone 4,not verified
+293,478,100182,100086,50,26-10-2024 06:22,26-10-2024 07:23,On the way,1,Late preparation of order,749.85,UPI,15.38,1.84,Zone 4,verified
+294,153,100449,100448,63,02-10-2024 08:19,02-10-2024 08:55,Delivered,1,Equipment issue,4322.61,UPI,44.56,1.1,Zone 2,verified
+295,31,100127,100030,121,08-10-2024 10:26,08-10-2024 11:08,Delivered,1,Late preparation of order,769.98,UPI,31.3,3.8,Zone 3,verified
+296,254,100315,100315,170,01-10-2024 01:30,01-10-2024 02:30,Delivered,0,NULL,1592.59,Credit Card,11.38,2.45,Zone 3,verified
+297,174,100086,100182,122,08-10-2024 05:42,08-10-2024 06:22,Delivered,3,Accident issues,3447.88,Cash,18.79,1.04,Zone 4,verified
+298,118,100145,100145,139,09-10-2024 00:23,09-10-2024 01:51,On the way,0,NULL,4887.17,UPI,16.5,4.68,Zone 1,verified
+299,427,100500,100403,103,16-10-2024 09:34,16-10-2024 10:46,Delivered,1,Accident issues,942.66,Credit Card,8.43,1.54,Zone 2,not verified
+300,448,100076,100030,54,29-10-2024 07:16,29-10-2024 07:54,On the way,2,Accident issues,2671.26,UPI,4.36,1.49,Zone 3,not verified
+301,335,100329,100375,116,18-10-2024 14:30,18-10-2024 15:15,On the way,2,Accident issues,502.36,Credit Card,40.75,0.57,Zone 4,not verified
+302,426,100133,100179,128,23-10-2024 00:56,23-10-2024 02:23,Delivered,1,Accident issues,437.59,UPI,0.85,0.09,Zone 3,verified
+303,303,100133,100133,106,12-10-2024 23:50,13-10-2024 00:26,Delivered,0,NULL,4738.49,Credit Card,46.24,0.61,Zone 3,not verified
+304,264,100459,100311,148,15-10-2024 23:28,16-10-2024 00:31,Delivered,1,Accident issues,4781.1,Cash,48.22,4.3,Zone 2,verified
+305,237,100441,100055,130,11-10-2024 13:36,11-10-2024 14:15,On the way,3,Equipment issue,1955.07,Credit Card,17.01,4.92,Zone 1,verified
+306,387,100171,100133,52,23-10-2024 03:39,23-10-2024 04:21,Delivered,2,Accident issues,1969.53,UPI,10.31,4.33,Zone 3,verified
+307,395,100371,100467,131,21-10-2024 17:22,21-10-2024 18:09,Delivered,3,Accident issues,2244.63,Credit Card,17.29,2.54,Zone 3,not verified
+308,204,100094,100188,174,01-10-2024 22:30,01-10-2024 23:17,Delivered,1,Late preparation of order,2676.71,UPI,13.72,1.32,Zone 4,not verified
+309,385,100334,100094,43,24-10-2024 00:20,24-10-2024 01:13,Delivered,2,Accident issues,1136.34,Cash,42.65,1.34,Zone 4,verified
+310,275,100315,100324,178,16-10-2024 02:17,16-10-2024 03:00,Delivered,3,Accident issues,1736.51,Cash,12.63,1.36,Zone 3,not verified
+311,121,100368,100368,187,06-10-2024 15:06,06-10-2024 15:48,Delivered,0,NULL,4782.36,UPI,13.6,3.86,Zone 3,verified
+312,92,100076,100076,163,01-10-2024 12:17,01-10-2024 13:32,Delivered,0,NULL,926.64,Cash,32.96,2.13,Zone 3,not verified
+313,234,100315,100315,104,26-10-2024 02:24,26-10-2024 03:19,On the way,0,NULL,1857.7,UPI,3.66,0.51,Zone 3,verified
+314,491,100339,100339,75,17-10-2024 04:28,17-10-2024 05:13,On the way,0,NULL,246.67,UPI,32.91,0.88,Zone 1,verified
+315,397,100080,100080,104,27-10-2024 16:33,27-10-2024 18:03,On the way,0,NULL,2201.15,Credit Card,27.19,2.79,Zone 3,verified
+316,127,100047,100047,78,15-10-2024 03:43,15-10-2024 04:24,Delivered,0,NULL,2633.04,Cash,26.91,0.02,Zone 4,not verified
+317,385,100207,100314,120,27-10-2024 02:51,27-10-2024 03:31,On the way,1,Equipment issue,4328.06,Credit Card,41.72,4.82,Zone 2,not verified
+318,208,100500,100449,193,10-10-2024 09:40,10-10-2024 11:05,On the way,1,Late preparation of order,4148.21,Cash,31.47,1.1,Zone 2,verified
+319,117,100047,100094,189,20-10-2024 23:46,21-10-2024 00:19,Delivered,2,Accident issues,2396.8,Cash,3.32,1.32,Zone 4,verified
+320,300,100110,100145,111,21-10-2024 00:12,21-10-2024 01:41,Delivered,2,Equipment issue,3032.98,UPI,41.26,2.31,Zone 1,verified
+321,196,100477,100477,184,27-10-2024 21:48,27-10-2024 22:36,Delivered,0,NULL,2741.54,Cash,44.06,3.57,Zone 4,not verified
+322,457,100324,100180,51,04-10-2024 22:16,04-10-2024 23:15,Delivered,3,Accident issues,2665.65,Credit Card,30.84,1.92,Zone 3,not verified
+323,333,100368,100467,182,24-10-2024 16:40,24-10-2024 17:39,Delivered,2,Accident issues,4632.74,Credit Card,37.74,2.52,Zone 3,verified
+324,5,100303,100303,44,21-10-2024 05:44,21-10-2024 07:06,Delivered,0,NULL,296.92,Credit Card,43.36,2.65,Zone 2,verified
+325,168,100441,100055,142,26-10-2024 12:40,26-10-2024 13:17,Delivered,2,Equipment issue,2086.94,Cash,3.08,2.97,Zone 1,not verified
+326,466,100373,100373,78,18-10-2024 04:25,18-10-2024 05:06,Delivered,0,NULL,4351.52,Credit Card,16.84,0.78,Zone 4,not verified
+327,101,100311,100356,180,26-10-2024 21:22,26-10-2024 22:34,Delivered,3,Accident issues,3958.27,Cash,46.64,0.46,Zone 2,verified
+328,5,100334,100334,174,06-10-2024 23:05,06-10-2024 23:38,On the way,0,NULL,2189.51,UPI,34.28,2.5,Zone 4,verified
+329,10,100452,100308,180,13-10-2024 15:38,13-10-2024 16:59,Delivered,2,Late preparation of order,571.13,Credit Card,35.53,1.23,Zone 2,not verified
+330,192,100303,100303,102,29-10-2024 05:42,29-10-2024 06:29,Delivered,0,NULL,902.05,Cash,21.07,2.36,Zone 2,verified
+331,355,100300,100300,70,17-10-2024 18:41,17-10-2024 19:45,Delivered,0,NULL,470.74,Cash,22.86,0.65,Zone 1,not verified
+332,178,100467,100322,99,20-10-2024 16:21,20-10-2024 17:10,Delivered,2,Equipment issue,3246.53,UPI,21.69,0.96,Zone 3,verified
+333,2,100448,100403,110,16-10-2024 07:22,16-10-2024 08:14,Delivered,3,Equipment issue,3106.51,Cash,23.38,4.48,Zone 2,verified
+334,30,100047,100086,26,10-10-2024 04:22,10-10-2024 05:34,Delivered,1,Equipment issue,2004.12,UPI,9.1,1.6,Zone 4,not verified
+335,319,100384,100047,97,20-10-2024 04:20,20-10-2024 05:37,Delivered,1,Late preparation of order,4283.69,Cash,22.77,4.58,Zone 4,verified
+336,305,100448,100303,65,14-10-2024 05:33,14-10-2024 06:05,On the way,3,Equipment issue,1414.71,Credit Card,18.85,0.13,Zone 2,verified
+337,436,100334,100047,172,11-10-2024 02:30,11-10-2024 03:52,On the way,1,Late preparation of order,2915.04,Credit Card,15.51,0.28,Zone 4,not verified
+338,275,100182,100086,82,11-10-2024 06:29,11-10-2024 07:18,Delivered,3,Late preparation of order,1354.98,Cash,33.33,2.97,Zone 4,not verified
+339,323,100452,100500,31,21-10-2024 14:13,21-10-2024 15:43,Delivered,1,Equipment issue,3283.79,Credit Card,26.09,0.27,Zone 2,verified
+340,399,100334,100477,50,20-10-2024 23:26,21-10-2024 00:11,On the way,3,Late preparation of order,3638.99,Credit Card,32.45,1.05,Zone 4,not verified
+341,486,100392,100340,127,11-10-2024 10:56,11-10-2024 11:59,Delivered,3,Late preparation of order,1947.5,UPI,34.45,3.03,Zone 1,not verified
+342,464,100303,100448,57,28-10-2024 05:57,28-10-2024 07:01,Delivered,2,Accident issues,3066.25,Credit Card,23.55,1.63,Zone 2,verified
+343,285,100477,100384,151,22-10-2024 23:56,23-10-2024 01:14,Delivered,2,Late preparation of order,574.54,Credit Card,10.76,0.24,Zone 4,verified
+344,215,100180,100180,121,26-10-2024 00:20,26-10-2024 01:32,Delivered,0,NULL,4494.01,UPI,41.19,0.71,Zone 3,verified
+345,263,100133,100275,24,17-10-2024 00:40,17-10-2024 01:24,Delivered,1,Equipment issue,4732.67,Cash,36,4.92,Zone 3,verified
+346,102,100062,100387,152,26-10-2024 02:52,26-10-2024 04:04,On the way,3,Late preparation of order,4100.72,UPI,44.98,2.91,Zone 1,not verified
+347,52,100030,100412,16,23-10-2024 08:38,23-10-2024 10:05,On the way,1,Accident issues,3274.37,Cash,37.06,2.03,Zone 3,verified
+348,411,100188,100377,27,03-10-2024 18:19,03-10-2024 19:24,Delivered,1,Late preparation of order,313.42,Credit Card,41.42,1.93,Zone 4,not verified
+349,206,100110,100110,4,15-10-2024 21:32,15-10-2024 22:42,On the way,0,NULL,4708.48,Cash,14.77,3.99,Zone 1,verified
+350,289,100127,100076,178,02-10-2024 10:54,02-10-2024 11:33,Delivered,2,Equipment issue,1857.6,Credit Card,48.65,4.52,Zone 3,not verified
+351,275,100179,100035,194,22-10-2024 20:22,22-10-2024 21:03,Delivered,2,Equipment issue,3749.86,UPI,12.66,4.8,Zone 3,verified
+352,42,100392,100340,66,25-10-2024 11:03,25-10-2024 11:42,On the way,2,Equipment issue,3241.66,Cash,29.68,1.68,Zone 1,verified
+353,490,100086,100182,50,12-10-2024 06:43,12-10-2024 07:40,On the way,3,Accident issues,4919.15,Credit Card,14.47,3,Zone 4,verified
+354,160,100368,100176,129,28-10-2024 11:16,28-10-2024 12:43,On the way,3,Accident issues,4864.45,Credit Card,24.55,0.79,Zone 3,not verified
+355,477,100441,100392,75,13-10-2024 13:34,13-10-2024 15:00,On the way,1,Equipment issue,999.56,UPI,49.55,4.44,Zone 1,verified
+356,149,100371,100371,118,22-10-2024 19:53,22-10-2024 21:02,On the way,0,NULL,760.69,UPI,0.09,0.28,Zone 3,verified
+357,316,100068,100068,74,09-10-2024 16:06,09-10-2024 16:45,Delivered,0,NULL,2909.84,UPI,32.25,1.43,Zone 2,verified
+358,315,100403,100500,42,06-10-2024 10:11,06-10-2024 11:29,Delivered,2,Accident issues,292.65,Cash,43.51,4.76,Zone 2,verified
+359,361,100117,100405,44,18-10-2024 18:35,18-10-2024 19:15,Delivered,3,Equipment issue,580.75,UPI,0.43,3.22,Zone 2,verified
+360,93,100045,100094,184,12-10-2024 22:36,12-10-2024 23:46,Delivered,1,Equipment issue,4438.28,Credit Card,44.14,2.76,Zone 4,not verified
+361,194,100322,100127,19,11-10-2024 13:27,11-10-2024 14:18,Delivered,3,Accident issues,3256.32,Credit Card,37.47,4.76,Zone 3,not verified
+362,460,100314,100314,105,08-10-2024 02:43,08-10-2024 04:03,On the way,0,NULL,4529.45,UPI,2.6,2.46,Zone 2,not verified
+363,203,100471,100423,27,06-10-2024 12:09,06-10-2024 12:41,Delivered,1,Equipment issue,486.01,UPI,20.26,2.03,Zone 4,not verified
+364,75,100329,100329,77,18-10-2024 15:25,18-10-2024 16:19,Delivered,0,NULL,4961.17,Credit Card,1.42,0.65,Zone 4,not verified
+365,213,100314,100311,57,21-10-2024 22:38,22-10-2024 00:04,On the way,2,Late preparation of order,1847.41,UPI,18.97,0.64,Zone 2,verified
+366,87,100405,100405,103,02-10-2024 17:16,02-10-2024 18:43,Delivered,0,NULL,2102.68,Cash,49.83,4.66,Zone 2,verified
+367,303,100334,100334,176,16-10-2024 02:45,16-10-2024 03:36,On the way,0,NULL,1487.54,UPI,0.98,0.48,Zone 4,not verified
+368,40,100206,100206,153,07-10-2024 20:43,07-10-2024 21:17,Delivered,0,NULL,3085.09,Credit Card,39.58,4.3,Zone 1,verified
+369,483,100368,100176,34,21-10-2024 11:21,21-10-2024 12:22,Delivered,3,Accident issues,4353.93,UPI,31.51,4.11,Zone 3,not verified
+370,7,100062,100447,139,22-10-2024 01:52,22-10-2024 02:27,Delivered,3,Late preparation of order,377.06,Credit Card,43.33,2.67,Zone 1,not verified
+371,144,100452,100308,110,19-10-2024 14:03,19-10-2024 15:23,On the way,1,Late preparation of order,2171.3,Credit Card,12.83,0.56,Zone 2,not verified
+372,164,100452,100449,13,08-10-2024 12:30,08-10-2024 13:04,Delivered,2,Late preparation of order,4482.51,Credit Card,2.59,2.87,Zone 2,verified
+373,455,100182,100182,27,04-10-2024 05:39,04-10-2024 06:24,On the way,0,NULL,3969.25,UPI,35.74,1.28,Zone 4,not verified
+374,93,100449,100403,57,26-10-2024 08:05,26-10-2024 09:25,Delivered,1,Equipment issue,1110.66,UPI,10.74,1.72,Zone 2,not verified
+375,30,100477,100140,50,23-10-2024 21:00,23-10-2024 21:34,Delivered,1,Accident issues,2826.05,UPI,43.87,2.88,Zone 4,not verified
+376,423,100055,100055,198,11-10-2024 10:59,11-10-2024 12:04,On the way,0,NULL,972.88,UPI,43.44,1.38,Zone 1,verified
+377,61,100300,100300,18,10-10-2024 18:22,10-10-2024 19:12,On the way,0,NULL,4134.91,Cash,48.9,0.94,Zone 1,verified
+378,432,100392,100392,85,24-10-2024 14:33,24-10-2024 15:14,Delivered,0,NULL,3242.99,Cash,21.55,0.26,Zone 1,verified
+379,425,100153,100441,58,29-10-2024 16:13,29-10-2024 17:33,Delivered,2,Late preparation of order,3521.43,Cash,3.43,1.12,Zone 1,verified
+380,422,100375,100182,117,13-10-2024 09:54,13-10-2024 10:39,Delivered,2,Equipment issue,3399.44,Cash,25.38,1.84,Zone 4,not verified
+381,353,100153,100441,92,31-10-2024 14:05,31-10-2024 14:55,Delivered,2,Equipment issue,1537.2,Cash,30.12,1.29,Zone 1,not verified
+382,299,100094,100094,79,06-10-2024 22:37,06-10-2024 23:16,Delivered,0,NULL,4065.11,Cash,39.88,4.94,Zone 4,not verified
+383,286,100356,100262,156,09-10-2024 19:53,09-10-2024 21:02,Delivered,3,Equipment issue,2080.35,UPI,30.68,2.01,Zone 2,not verified
+384,476,100188,100140,189,09-10-2024 18:41,09-10-2024 19:36,Delivered,3,Equipment issue,243.66,Cash,35.48,2.49,Zone 4,not verified
+385,115,100117,100262,36,14-10-2024 20:03,14-10-2024 20:42,Delivered,1,Late preparation of order,963.69,Credit Card,45.85,1.76,Zone 2,not verified
+386,440,100311,100356,36,30-10-2024 21:49,30-10-2024 22:30,Delivered,3,Accident issues,4211.52,Cash,19.9,3.37,Zone 2,verified
+387,89,100086,100182,117,13-10-2024 05:51,13-10-2024 06:21,Delivered,3,Equipment issue,1996.21,UPI,8.23,2.21,Zone 4,verified
+388,329,100206,100447,95,13-10-2024 22:30,13-10-2024 23:09,Delivered,2,Equipment issue,797.39,Cash,42.92,2.8,Zone 1,not verified
+389,405,100405,100356,88,03-10-2024 18:18,03-10-2024 18:53,Delivered,1,Equipment issue,4453.16,UPI,33.64,1.06,Zone 2,not verified
+390,279,100452,100068,124,11-10-2024 15:26,11-10-2024 16:04,On the way,2,Accident issues,3995.58,UPI,27.6,3.93,Zone 2,not verified
+391,289,100339,100339,81,29-10-2024 07:09,29-10-2024 08:24,Delivered,0,NULL,345.65,Cash,25.33,3.52,Zone 1,not verified
+392,83,100467,100371,106,12-10-2024 18:42,12-10-2024 19:19,Delivered,2,Accident issues,821.07,Credit Card,47.73,2.35,Zone 3,not verified
+393,19,100405,100356,63,11-10-2024 18:14,11-10-2024 19:11,Delivered,2,Equipment issue,854.75,UPI,2.02,2.18,Zone 2,verified
+394,199,100202,100011,35,27-10-2024 19:26,27-10-2024 20:22,On the way,1,Late preparation of order,2861.98,Cash,47.15,4.1,Zone 1,not verified
+395,493,100314,100262,42,05-10-2024 23:28,06-10-2024 00:46,Delivered,1,Accident issues,1472.75,Credit Card,10.85,4.01,Zone 2,verified
+396,318,100076,100030,55,14-10-2024 07:55,14-10-2024 09:07,On the way,3,Equipment issue,4627.65,UPI,48.51,3.63,Zone 3,verified
+397,211,100140,100188,83,11-10-2024 18:47,11-10-2024 19:34,Delivered,3,Late preparation of order,133.9,Cash,3.6,3.31,Zone 4,not verified
+398,497,100202,100011,46,26-10-2024 16:27,26-10-2024 17:37,On the way,3,Equipment issue,2886.07,UPI,12.51,0.53,Zone 1,verified
+399,232,100373,100373,77,26-10-2024 04:49,26-10-2024 05:47,Delivered,0,NULL,4761.43,UPI,25.92,0.04,Zone 4,not verified
+400,18,100339,100340,81,05-10-2024 06:42,05-10-2024 08:00,Delivered,1,Late preparation of order,1549.76,Credit Card,42.24,0.11,Zone 1,not verified
+401,184,100314,100117,119,25-10-2024 22:38,25-10-2024 23:12,Delivered,2,Late preparation of order,1891.8,UPI,9.48,4.9,Zone 2,not verified
+402,336,100358,100358,74,23-10-2024 23:09,24-10-2024 00:07,Delivered,0,NULL,1607.34,Credit Card,21.83,0.28,Zone 2,verified
+403,442,100245,100340,48,09-10-2024 09:47,09-10-2024 10:56,Delivered,3,Accident issues,1553.31,Credit Card,36.93,0.38,Zone 1,verified
+404,271,100441,100005,92,15-10-2024 13:10,15-10-2024 14:09,Delivered,3,Late preparation of order,2148.34,UPI,13.87,1.1,Zone 1,verified
+405,310,100448,100448,156,24-10-2024 05:24,24-10-2024 06:34,Delivered,0,NULL,1075.62,UPI,33.16,3.17,Zone 2,not verified
+406,313,100471,100039,50,05-10-2024 11:49,05-10-2024 12:26,Delivered,2,Accident issues,4211.62,UPI,4.33,4.58,Zone 4,verified
+407,69,100207,100207,59,23-10-2024 00:54,23-10-2024 02:22,Delivered,0,NULL,4882.14,Credit Card,21.3,0.82,Zone 2,verified
+408,227,100182,100039,9,08-10-2024 07:54,08-10-2024 08:39,Delivered,2,Equipment issue,2347.32,UPI,40.48,0.22,Zone 4,not verified
+409,271,100356,100405,41,14-10-2024 17:51,14-10-2024 18:46,Delivered,3,Accident issues,1881.79,Credit Card,0.85,3.28,Zone 2,verified
+410,464,100039,100039,171,05-10-2024 08:28,05-10-2024 09:16,On the way,0,NULL,3186.27,Cash,18.77,3.07,Zone 4,not verified
+411,146,100334,100477,43,19-10-2024 23:06,20-10-2024 00:28,Delivered,3,Late preparation of order,2282.27,Credit Card,42.07,4.89,Zone 4,verified
+412,428,100308,100308,148,29-10-2024 16:12,29-10-2024 17:08,On the way,0,NULL,3376.81,Cash,22.97,1.53,Zone 2,not verified
+413,84,100045,100377,25,15-10-2024 19:52,15-10-2024 21:10,Delivered,3,Late preparation of order,1960.21,UPI,42.3,2.92,Zone 4,not verified
+414,95,100322,100080,177,20-10-2024 14:57,20-10-2024 16:00,Delivered,3,Equipment issue,1314.04,Cash,32.98,4.27,Zone 3,verified
+415,274,100423,100423,172,16-10-2024 15:20,16-10-2024 16:40,On the way,0,NULL,4537.17,Credit Card,11.05,2.1,Zone 4,verified
+416,137,100206,100145,18,06-10-2024 00:41,06-10-2024 02:02,On the way,2,Late preparation of order,1186.22,Cash,2.99,1.64,Zone 1,not verified
+417,86,100423,100039,40,12-10-2024 10:48,12-10-2024 12:15,On the way,2,Accident issues,1362.94,Credit Card,15.27,4.14,Zone 4,not verified
+418,244,100206,100110,73,21-10-2024 01:11,21-10-2024 02:10,Delivered,2,Equipment issue,3231.85,Credit Card,6.27,3.51,Zone 1,not verified
+419,125,100207,100207,162,03-10-2024 02:27,03-10-2024 03:36,Delivered,0,NULL,4325.31,Cash,8.36,2.78,Zone 2,verified
+420,191,100471,100375,78,19-10-2024 15:03,19-10-2024 15:57,On the way,3,Late preparation of order,4087.63,Credit Card,38.98,0.3,Zone 4,not verified
+421,161,100145,100447,21,13-10-2024 03:50,13-10-2024 04:57,On the way,2,Late preparation of order,2160.51,UPI,22.7,2.64,Zone 1,verified
+422,58,100449,100500,42,08-10-2024 09:15,08-10-2024 10:09,On the way,2,Late preparation of order,3188.93,UPI,31.53,4.91,Zone 2,verified
+423,228,100459,100314,133,13-10-2024 04:01,13-10-2024 04:38,Delivered,3,Late preparation of order,2580.72,Credit Card,47.04,4.54,Zone 2,verified
+424,348,100262,100262,169,05-10-2024 22:19,05-10-2024 23:40,On the way,0,NULL,1490.2,Cash,48.08,2.56,Zone 2,not verified
+425,35,100449,100449,103,04-10-2024 08:22,04-10-2024 09:23,On the way,0,NULL,2322.55,Credit Card,4,4.98,Zone 2,verified
+426,10,100441,100245,95,07-10-2024 12:51,07-10-2024 13:52,Delivered,1,Late preparation of order,4507.52,UPI,15.85,1.22,Zone 1,not verified
+427,182,100340,100340,66,08-10-2024 07:18,08-10-2024 08:33,On the way,0,NULL,1842.38,Cash,48.69,1.85,Zone 1,verified
+428,413,100392,100340,12,31-10-2024 10:06,31-10-2024 10:38,On the way,3,Accident issues,2967.36,Credit Card,17.73,4.36,Zone 1,not verified
+429,430,100384,100086,174,07-10-2024 04:00,07-10-2024 05:07,Delivered,2,Accident issues,2178.41,Credit Card,44.05,0.2,Zone 4,not verified
+430,255,100324,100179,197,07-10-2024 00:00,07-10-2024 00:36,Delivered,2,Late preparation of order,1103.48,Credit Card,34.98,4.24,Zone 3,verified
+431,26,100334,100094,189,22-10-2024 23:41,23-10-2024 00:28,Delivered,2,Accident issues,950.85,Cash,3.32,3.1,Zone 4,not verified
+432,394,100047,100047,176,13-10-2024 03:28,13-10-2024 04:52,On the way,0,NULL,1927.56,Cash,9.79,1.63,Zone 4,not verified
+433,470,100117,100405,148,30-10-2024 20:17,30-10-2024 21:01,Delivered,2,Late preparation of order,3987.32,Credit Card,23.7,0.17,Zone 2,verified
+434,106,100395,100011,186,17-10-2024 19:06,17-10-2024 20:29,On the way,2,Equipment issue,1860.58,Cash,30.55,0.28,Zone 1,verified
+435,320,100179,100275,173,13-10-2024 19:47,13-10-2024 20:21,On the way,2,Equipment issue,2546.01,UPI,31.53,1.42,Zone 3,not verified
+436,137,100311,100117,114,06-10-2024 22:35,06-10-2024 23:56,On the way,1,Accident issues,1942.3,Credit Card,11.3,1.26,Zone 2,not verified
+437,347,100176,100076,194,09-10-2024 10:37,09-10-2024 11:50,Delivered,3,Equipment issue,149.65,UPI,33.64,3.78,Zone 3,verified
+438,410,100447,100110,66,12-10-2024 23:41,13-10-2024 00:19,Delivered,3,Equipment issue,3403.4,UPI,33.12,2.43,Zone 1,not verified
+439,225,100117,100117,150,31-10-2024 19:59,31-10-2024 20:52,Delivered,0,NULL,2312.24,Credit Card,34.83,4.5,Zone 2,verified
+440,309,100202,100153,158,03-10-2024 18:14,03-10-2024 19:25,On the way,3,Equipment issue,2984.27,Credit Card,45.61,0.16,Zone 1,verified
+441,479,100039,100182,77,26-10-2024 08:51,26-10-2024 09:40,Delivered,1,Accident issues,1331.83,UPI,27.49,3.18,Zone 4,verified
+442,223,100030,100076,181,08-10-2024 10:05,08-10-2024 11:12,Delivered,2,Late preparation of order,2627.57,Credit Card,5.35,4.24,Zone 3,verified
+443,58,100005,100245,165,16-10-2024 13:01,16-10-2024 13:41,On the way,2,Accident issues,2066.7,Credit Card,49.22,3.94,Zone 1,verified
+444,215,100329,100375,167,08-10-2024 13:33,08-10-2024 14:28,Delivered,1,Equipment issue,1685.58,Cash,43.89,3.66,Zone 4,verified
+445,161,100176,100412,168,03-10-2024 09:56,03-10-2024 10:32,On the way,2,Late preparation of order,4209.39,UPI,31.71,4.11,Zone 3,verified
+446,192,100447,100110,190,12-10-2024 01:53,12-10-2024 02:50,Delivered,1,Late preparation of order,2100.71,UPI,31.04,3.82,Zone 1,verified
+447,90,100314,100314,42,14-10-2024 22:30,14-10-2024 23:58,Delivered,0,NULL,4523.99,Credit Card,29.54,2.44,Zone 2,not verified
+448,398,100300,100395,112,19-10-2024 18:49,19-10-2024 20:08,On the way,1,Accident issues,2456.77,UPI,1.2,3.91,Zone 1,not verified
+449,91,100329,100471,76,16-10-2024 14:04,16-10-2024 15:10,On the way,2,Accident issues,9.08,Credit Card,33.39,4.95,Zone 4,not verified
+450,337,100145,100110,37,07-10-2024 00:51,07-10-2024 02:18,On the way,3,Equipment issue,2933.5,Cash,12.79,1.48,Zone 1,verified
+451,15,100094,100045,132,29-10-2024 22:50,29-10-2024 23:29,On the way,3,Late preparation of order,2464.41,Cash,29.44,1.97,Zone 4,verified
+452,222,100245,100340,142,04-10-2024 11:42,04-10-2024 12:55,Delivered,2,Equipment issue,2509.6,UPI,25.25,3.39,Zone 1,not verified
+453,203,100375,100375,149,26-10-2024 10:21,26-10-2024 10:59,Delivered,0,NULL,807.66,Credit Card,3.25,1.5,Zone 4,not verified
+454,174,100340,100005,4,15-10-2024 11:23,15-10-2024 11:57,On the way,1,Equipment issue,4346.07,Cash,49.27,4.27,Zone 1,verified
+455,234,100447,100110,98,07-10-2024 01:27,07-10-2024 02:29,Delivered,2,Late preparation of order,4806.14,Cash,37.22,0.57,Zone 1,not verified
+456,85,100117,100314,124,08-10-2024 23:42,09-10-2024 01:02,On the way,2,Equipment issue,3460.12,Credit Card,42.68,0.15,Zone 2,not verified
+457,416,100202,100202,21,11-10-2024 20:16,11-10-2024 21:44,Delivered,0,NULL,347.91,UPI,12.03,3.57,Zone 1,verified
+458,406,100179,100324,61,19-10-2024 21:32,19-10-2024 23:01,Delivered,1,Equipment issue,1452.62,UPI,1.96,2.03,Zone 3,verified
+459,157,100303,100448,119,23-10-2024 04:55,23-10-2024 05:50,Delivered,3,Accident issues,4373.41,Credit Card,25.98,3.54,Zone 2,verified
+460,261,100133,100180,168,01-10-2024 02:36,01-10-2024 03:15,On the way,3,Accident issues,604.17,Cash,25.46,4.76,Zone 3,not verified
+461,381,100245,100340,130,26-10-2024 11:31,26-10-2024 12:03,On the way,3,Equipment issue,300.57,Credit Card,23.48,2.93,Zone 1,verified
+462,106,100387,100387,92,17-10-2024 03:52,17-10-2024 04:26,Delivered,0,NULL,2153.78,UPI,25.66,3.64,Zone 1,not verified
+463,221,100368,100467,94,14-10-2024 16:32,14-10-2024 17:07,Delivered,3,Accident issues,1395.77,UPI,20.29,2.91,Zone 3,not verified
+464,188,100094,100477,80,18-10-2024 21:30,18-10-2024 22:48,Delivered,1,Late preparation of order,893.59,Credit Card,11.95,2.12,Zone 4,verified
+465,333,100206,100110,37,17-10-2024 00:08,17-10-2024 00:47,Delivered,2,Accident issues,4669.45,Cash,20.81,4.07,Zone 1,verified
+466,491,100471,100375,38,04-10-2024 12:54,04-10-2024 14:03,Delivered,2,Late preparation of order,3948.24,Cash,0.35,4.34,Zone 4,verified
+467,249,100448,100403,31,17-10-2024 06:38,17-10-2024 07:37,Delivered,2,Equipment issue,4520.5,Cash,26.84,3.14,Zone 2,verified
+468,124,100176,100176,173,25-10-2024 13:19,25-10-2024 14:28,On the way,0,NULL,1084.09,Cash,36.84,4.05,Zone 3,verified
+469,137,100262,100068,57,01-10-2024 18:52,01-10-2024 19:22,Delivered,3,Equipment issue,4750.73,UPI,30.13,4.78,Zone 2,verified
+470,292,100403,100448,29,01-10-2024 07:13,01-10-2024 08:16,Delivered,3,Equipment issue,1386.13,UPI,43.47,1.21,Zone 2,not verified
+471,460,100180,100371,147,10-10-2024 21:44,10-10-2024 22:32,On the way,1,Late preparation of order,2672.9,Cash,45.2,2.84,Zone 3,verified
+472,302,100448,100303,159,16-10-2024 05:41,16-10-2024 06:45,Delivered,1,Accident issues,711.74,Cash,23.84,0.46,Zone 2,not verified
+473,289,100035,100467,118,13-10-2024 18:04,13-10-2024 19:28,On the way,1,Equipment issue,566.2,Cash,31.72,2.52,Zone 3,verified
+474,187,100452,100452,84,13-10-2024 13:01,13-10-2024 14:18,Delivered,0,NULL,1948.31,Cash,40.84,4.63,Zone 2,verified
+475,92,100500,100500,53,18-10-2024 09:36,18-10-2024 10:49,Delivered,0,NULL,680.52,Credit Card,10.58,0.05,Zone 2,not verified
+476,52,100110,100395,7,05-10-2024 20:05,05-10-2024 20:49,Delivered,1,Late preparation of order,4250.97,UPI,11.98,4.72,Zone 1,not verified
+477,124,100405,100311,84,29-10-2024 20:30,29-10-2024 21:38,Delivered,1,Equipment issue,1984.55,UPI,6.14,1.87,Zone 2,not verified
+478,488,100467,100368,131,30-10-2024 15:47,30-10-2024 16:45,On the way,2,Accident issues,285.44,Credit Card,29.83,4.53,Zone 3,not verified
+479,425,100315,100315,168,07-10-2024 01:25,07-10-2024 02:29,On the way,0,NULL,2666.07,UPI,18.77,0.59,Zone 3,not verified
+480,226,100377,100188,38,03-10-2024 19:03,03-10-2024 20:12,Delivered,2,Equipment issue,127.53,Cash,44.97,3.83,Zone 4,verified
+481,415,100171,100171,24,02-10-2024 03:27,02-10-2024 04:01,On the way,0,NULL,2302.06,UPI,24.47,3.98,Zone 3,not verified
+482,401,100039,100039,117,07-10-2024 09:01,07-10-2024 10:07,On the way,0,NULL,4618.56,UPI,28.78,2.48,Zone 4,not verified
+483,302,100262,100356,36,02-10-2024 20:01,02-10-2024 21:16,Delivered,1,Accident issues,3152.48,Cash,44.59,1.61,Zone 2,not verified
+484,252,100303,100448,53,04-10-2024 05:22,04-10-2024 06:37,Delivered,3,Equipment issue,4960.18,Cash,7.14,0.46,Zone 2,verified
+485,132,100500,100403,148,06-10-2024 08:52,06-10-2024 09:39,Delivered,3,Equipment issue,1116.64,Credit Card,45.03,1.37,Zone 2,verified
+486,66,100300,100395,153,18-10-2024 19:38,18-10-2024 20:49,On the way,2,Equipment issue,3532.33,Cash,47.81,1.63,Zone 1,not verified
+487,282,100035,100035,20,21-10-2024 18:56,21-10-2024 19:55,Delivered,0,NULL,1133.18,Credit Card,36.66,3.41,Zone 3,not verified
+488,288,100055,100055,6,01-10-2024 11:31,01-10-2024 12:37,Delivered,0,NULL,2752.49,UPI,16.91,0.31,Zone 1,not verified
+489,352,100080,100368,106,13-10-2024 12:55,13-10-2024 13:32,Delivered,1,Accident issues,272.19,Cash,1.21,0.02,Zone 3,not verified
+490,279,100412,100171,200,01-10-2024 06:44,01-10-2024 07:58,On the way,1,Late preparation of order,1437.17,Cash,38.87,0.66,Zone 3,not verified
+491,464,100035,100324,47,10-10-2024 22:18,10-10-2024 22:53,On the way,1,Late preparation of order,2320.53,Credit Card,29.18,2.82,Zone 3,not verified
+492,173,100459,100459,114,15-10-2024 02:03,15-10-2024 02:54,On the way,0,NULL,638.26,Cash,41.69,0.83,Zone 2,not verified
+493,145,100311,100262,150,03-10-2024 22:27,03-10-2024 23:16,Delivered,2,Late preparation of order,2467.71,Cash,42.92,0.54,Zone 2,not verified
+494,487,100387,100062,191,24-10-2024 03:10,24-10-2024 04:35,Delivered,3,Accident issues,4631.84,Credit Card,1.37,0.46,Zone 1,not verified
+495,471,100275,100275,177,22-10-2024 19:44,22-10-2024 20:52,Delivered,0,NULL,868.79,Credit Card,16.77,3.92,Zone 3,not verified
+496,166,100308,100500,69,25-10-2024 10:49,25-10-2024 12:10,Delivered,3,Accident issues,572.68,Cash,38.55,4.59,Zone 2,not verified
+497,49,100314,100459,148,17-10-2024 23:24,18-10-2024 00:18,Delivered,2,Accident issues,832.85,Cash,1.07,0.12,Zone 2,not verified
+498,473,100412,100171,86,25-10-2024 05:36,25-10-2024 06:31,Delivered,1,Late preparation of order,2172,Credit Card,40.56,4.03,Zone 3,verified
+499,122,100011,100011,18,17-10-2024 17:38,17-10-2024 18:53,On the way,0,NULL,3558.99,UPI,12.34,0,Zone 1,not verified
+500,342,100275,100371,32,30-10-2024 19:50,30-10-2024 21:15,Delivered,3,Accident issues,1786.57,Credit Card,29.07,0.28,Zone 3,verified
+501,294,100449,100403,89,12-10-2024 09:52,12-10-2024 10:41,On the way,2,Late preparation of order,3192.2,Credit Card,49.73,0.36,Zone 2,not verified
+502,152,100039,100182,77,23-10-2024 07:48,23-10-2024 09:09,Delivered,3,Late preparation of order,2059.3,Credit Card,40.11,0.71,Zone 4,verified
+503,48,100110,100110,92,16-10-2024 21:43,16-10-2024 22:45,Delivered,0,NULL,1952.85,Credit Card,40.22,4.32,Zone 1,verified
+504,485,100358,100358,133,15-10-2024 23:01,15-10-2024 23:57,Delivered,0,NULL,1766.84,Cash,2.8,4.41,Zone 2,verified
+505,163,100441,100153,135,08-10-2024 14:05,08-10-2024 15:04,Delivered,3,Accident issues,792.47,UPI,7.57,1.13,Zone 1,verified
+506,86,100447,100110,35,03-10-2024 23:39,04-10-2024 00:31,On the way,3,Late preparation of order,4204.75,Cash,12.64,0.14,Zone 1,verified
+507,471,100140,100188,172,09-10-2024 18:18,09-10-2024 19:47,On the way,1,Late preparation of order,3669.08,UPI,27.77,0.15,Zone 4,verified
+508,290,100339,100339,158,13-10-2024 04:07,13-10-2024 05:17,On the way,0,NULL,4554.92,Credit Card,39.68,2.27,Zone 1,verified
+509,193,100449,100448,31,25-10-2024 06:36,25-10-2024 07:12,On the way,3,Late preparation of order,3736.94,Cash,27.28,0.99,Zone 2,verified
+510,254,100339,100339,136,19-10-2024 05:51,19-10-2024 06:37,On the way,0,NULL,1133.93,UPI,46.6,0.67,Zone 1,not verified
+511,10,100395,100110,138,26-10-2024 20:30,26-10-2024 21:49,On the way,1,Equipment issue,2698.8,UPI,45.15,0.85,Zone 1,not verified
+512,336,100110,100011,12,10-10-2024 21:28,10-10-2024 22:14,Delivered,3,Equipment issue,4111.53,UPI,47.31,3.28,Zone 1,not verified
+513,491,100011,100011,198,03-10-2024 17:21,03-10-2024 18:31,Delivered,0,NULL,1867.17,Credit Card,41.82,2.81,Zone 1,verified
+514,495,100477,100188,96,03-10-2024 19:37,03-10-2024 21:01,Delivered,2,Late preparation of order,970.97,Credit Card,14.71,1.8,Zone 4,not verified
+515,385,100373,100047,71,03-10-2024 02:10,03-10-2024 03:15,On the way,3,Accident issues,536.35,Credit Card,8.5,2.6,Zone 4,not verified
+516,374,100467,100368,51,28-10-2024 16:50,28-10-2024 17:32,Delivered,1,Late preparation of order,803.36,Credit Card,10.14,2.3,Zone 3,not verified
+517,140,100179,100179,118,05-10-2024 00:25,05-10-2024 01:38,Delivered,0,NULL,3689.54,UPI,43.44,0.01,Zone 3,not verified
+518,460,100068,100308,53,15-10-2024 15:35,15-10-2024 16:32,Delivered,2,Equipment issue,4722.08,Cash,30.83,4.69,Zone 2,verified
+519,400,100117,100311,36,14-10-2024 00:27,14-10-2024 01:01,On the way,2,Late preparation of order,4708.99,Credit Card,31.24,3.95,Zone 2,not verified
+520,470,100459,100314,60,06-10-2024 04:29,06-10-2024 05:13,On the way,2,Equipment issue,856.4,Credit Card,22.17,2.53,Zone 2,not verified
+521,412,100207,100207,69,30-10-2024 01:37,30-10-2024 02:24,Delivered,0,NULL,2795.11,Cash,28.49,2.21,Zone 2,not verified
+522,384,100315,100315,128,06-10-2024 01:04,06-10-2024 02:23,Delivered,0,NULL,675.33,Cash,25.55,1.37,Zone 3,not verified
+523,226,100373,100086,26,20-10-2024 04:34,20-10-2024 05:28,Delivered,3,Equipment issue,789.9,Cash,49.42,1.62,Zone 4,verified
+524,360,100311,100117,69,02-10-2024 22:18,02-10-2024 23:10,On the way,3,Equipment issue,438.87,Cash,19.71,1.14,Zone 2,not verified
+525,108,100384,100047,123,23-10-2024 02:56,23-10-2024 03:39,Delivered,2,Accident issues,3009.44,Cash,23.27,4.38,Zone 4,not verified
+526,463,100334,100334,43,25-10-2024 01:08,25-10-2024 02:37,Delivered,0,NULL,1908.01,UPI,7.57,2.37,Zone 4,verified
+527,22,100448,100449,124,31-10-2024 07:04,31-10-2024 07:44,On the way,2,Accident issues,430.85,UPI,28.31,4.54,Zone 2,verified
+528,377,100180,100371,155,14-10-2024 21:30,14-10-2024 22:31,Delivered,2,Equipment issue,4408.6,Cash,10.59,4.87,Zone 3,verified
+529,293,100356,100117,188,18-10-2024 20:12,18-10-2024 20:53,Delivered,1,Late preparation of order,786.58,Cash,35.38,2.63,Zone 2,not verified
+530,32,100375,100039,79,20-10-2024 11:51,20-10-2024 12:29,Delivered,1,Accident issues,1799.28,Cash,26.64,1.77,Zone 4,not verified
+531,405,100153,100441,75,06-10-2024 14:26,06-10-2024 15:23,On the way,2,Accident issues,4500.41,Cash,25.55,4.92,Zone 1,verified
+532,398,100045,100377,68,27-10-2024 20:30,27-10-2024 21:33,Delivered,2,Accident issues,2796.5,UPI,33.86,0.35,Zone 4,verified
+533,155,100275,100179,121,23-10-2024 19:25,23-10-2024 20:18,Delivered,3,Late preparation of order,2702.87,Cash,33.83,2.99,Zone 3,verified
+534,364,100368,100076,22,24-10-2024 12:09,24-10-2024 13:35,Delivered,2,Accident issues,4722.64,Cash,11.33,1.32,Zone 3,verified
+535,452,100377,100471,96,19-10-2024 16:14,19-10-2024 17:05,On the way,2,Accident issues,3267.49,Cash,31.97,2.79,Zone 4,not verified
+536,48,100405,100358,162,30-10-2024 21:17,30-10-2024 22:28,Delivered,3,Late preparation of order,3581.81,UPI,21.89,2.75,Zone 2,verified
+537,482,100206,100110,70,30-10-2024 23:27,31-10-2024 00:02,Delivered,3,Equipment issue,1574.77,Credit Card,1.51,0.28,Zone 1,verified
+538,100,100182,100086,33,20-10-2024 06:01,20-10-2024 06:53,Delivered,2,Late preparation of order,888.87,Cash,36.41,0.62,Zone 4,verified
+539,384,100308,100068,44,11-10-2024 15:32,11-10-2024 16:32,Delivered,1,Accident issues,172.24,Credit Card,31.83,2.46,Zone 2,verified
+540,94,100324,100179,145,24-10-2024 22:32,24-10-2024 23:48,Delivered,2,Accident issues,85.06,Cash,13.17,3.74,Zone 3,verified
+541,112,100356,100356,124,23-10-2024 16:42,23-10-2024 17:38,Delivered,0,NULL,530.35,Cash,36.89,3.25,Zone 2,verified
+542,422,100500,100500,192,09-10-2024 09:14,09-10-2024 09:49,On the way,0,NULL,3831.75,Credit Card,27.86,3.7,Zone 2,verified
+543,379,100373,100373,9,06-10-2024 04:37,06-10-2024 05:24,Delivered,0,NULL,1115.82,Credit Card,8.56,0.99,Zone 4,verified
+544,11,100171,100315,32,07-10-2024 04:05,07-10-2024 04:49,On the way,1,Late preparation of order,3122.56,UPI,35.77,4.93,Zone 3,verified
+545,266,100039,100039,90,06-10-2024 07:51,06-10-2024 08:41,Delivered,0,NULL,91.53,Cash,24.58,0.48,Zone 4,not verified
+546,492,100356,100452,62,26-10-2024 17:18,26-10-2024 18:30,Delivered,2,Equipment issue,448.08,Cash,10.14,4.71,Zone 2,not verified
+547,329,100179,100371,163,06-10-2024 20:42,06-10-2024 21:49,Delivered,2,Late preparation of order,2805.86,Cash,27.61,4.33,Zone 3,verified
+548,12,100055,100340,66,05-10-2024 10:49,05-10-2024 12:13,On the way,1,Equipment issue,238.7,Credit Card,47.59,3.67,Zone 1,verified
+549,322,100423,100039,143,27-10-2024 12:43,27-10-2024 13:18,On the way,1,Late preparation of order,735.86,UPI,32.23,2.96,Zone 4,not verified
+550,392,100412,100171,178,23-10-2024 06:56,23-10-2024 08:16,Delivered,2,Equipment issue,1295.92,Cash,47.71,4.55,Zone 3,not verified
+551,275,100153,100153,138,11-10-2024 16:16,11-10-2024 17:18,On the way,0,NULL,2758.66,Credit Card,5.64,3.18,Zone 1,not verified
+552,72,100405,100405,126,14-10-2024 19:48,14-10-2024 21:08,Delivered,0,NULL,3847.35,Credit Card,18.34,2.82,Zone 2,verified
+553,441,100127,100368,131,16-10-2024 13:44,16-10-2024 14:34,On the way,3,Equipment issue,2690.58,UPI,21.55,4.97,Zone 3,not verified
+554,46,100262,100356,157,18-10-2024 18:44,18-10-2024 19:17,On the way,2,Accident issues,4185.69,Cash,23.64,4.93,Zone 2,verified
+555,396,100055,100055,153,03-10-2024 11:10,03-10-2024 12:30,Delivered,0,NULL,3363.27,Credit Card,0.54,1.52,Zone 1,not verified
+556,447,100153,100441,130,04-10-2024 14:29,04-10-2024 15:56,On the way,2,Late preparation of order,2840.84,Credit Card,1.7,2.32,Zone 1,verified
+557,171,100405,100262,65,13-10-2024 20:57,13-10-2024 21:27,Delivered,3,Accident issues,147.69,UPI,45.92,4.32,Zone 2,verified
+558,358,100153,100055,72,02-10-2024 14:11,02-10-2024 15:07,Delivered,2,Accident issues,912.97,Cash,35.21,4.19,Zone 1,not verified
+559,485,100452,100452,56,01-10-2024 16:01,01-10-2024 16:42,Delivered,0,NULL,4536.06,Cash,36.19,1.14,Zone 2,not verified
+560,319,100011,100011,18,10-10-2024 19:53,10-10-2024 20:40,Delivered,0,NULL,3062.97,UPI,10.13,3.14,Zone 1,verified
+561,187,100471,100471,82,10-10-2024 15:23,10-10-2024 16:46,Delivered,0,NULL,1200.4,Cash,23.62,2.3,Zone 4,verified
+562,241,100459,100311,179,25-10-2024 22:54,25-10-2024 23:26,Delivered,1,Accident issues,2087.33,UPI,35.67,3.84,Zone 2,verified
+563,202,100045,100188,28,06-10-2024 20:31,06-10-2024 21:09,Delivered,2,Late preparation of order,3744.17,Cash,23.76,4.39,Zone 4,not verified
+564,27,100356,100356,64,01-10-2024 17:35,01-10-2024 18:11,Delivered,0,NULL,3659.51,UPI,30.9,2.77,Zone 2,not verified
+565,144,100308,100403,60,10-10-2024 11:46,10-10-2024 12:56,Delivered,2,Late preparation of order,2269.13,Credit Card,23.76,2.78,Zone 2,verified
+566,488,100412,100171,118,09-10-2024 06:07,09-10-2024 07:37,Delivered,1,Accident issues,3983.93,UPI,1.07,3.71,Zone 3,not verified
+567,197,100459,100459,133,24-10-2024 00:18,24-10-2024 01:03,Delivered,0,NULL,539.49,Credit Card,28.46,1.21,Zone 2,not verified
+568,106,100047,100334,40,02-10-2024 01:49,02-10-2024 02:39,Delivered,2,Equipment issue,4469.3,Credit Card,32.4,0.8,Zone 4,verified
+569,278,100300,100395,39,27-10-2024 19:29,27-10-2024 20:09,Delivered,2,Late preparation of order,1276.63,Cash,44.07,1.37,Zone 1,verified
+570,267,100055,100245,70,20-10-2024 12:10,20-10-2024 13:37,Delivered,1,Late preparation of order,3313.65,UPI,15.95,1.07,Zone 1,not verified
+571,115,100403,100308,159,24-10-2024 12:03,24-10-2024 13:02,Delivered,3,Equipment issue,343.07,Cash,22.25,2.5,Zone 2,not verified
+572,4,100206,100206,166,23-10-2024 00:58,23-10-2024 02:23,Delivered,0,NULL,1051.26,Cash,40.73,4.37,Zone 1,not verified
+573,466,100076,100127,178,11-10-2024 09:59,11-10-2024 11:11,Delivered,2,Equipment issue,4718.63,Cash,33.46,3.97,Zone 3,verified
+574,303,100339,100387,72,20-10-2024 04:11,20-10-2024 05:32,Delivered,3,Late preparation of order,1515.85,UPI,44.21,0.38,Zone 1,verified
+575,176,100180,100275,67,07-10-2024 21:21,07-10-2024 22:23,Delivered,2,Accident issues,138.33,Credit Card,33.81,3.58,Zone 3,verified
+576,104,100467,100467,104,08-10-2024 15:19,08-10-2024 15:49,Delivered,0,NULL,3746.76,UPI,6.91,2.8,Zone 3,not verified
+577,322,100245,100340,72,02-10-2024 08:29,02-10-2024 09:18,Delivered,3,Accident issues,2956.23,UPI,20.68,2.8,Zone 1,verified
+578,207,100035,100467,177,19-10-2024 18:33,19-10-2024 19:10,Delivered,3,Late preparation of order,135.51,Credit Card,20.48,4.65,Zone 3,not verified
+579,232,100459,100459,120,04-10-2024 02:21,04-10-2024 03:51,Delivered,0,NULL,4620.67,Cash,41.4,3.13,Zone 2,not verified
+580,336,100030,100076,1,27-10-2024 08:35,27-10-2024 09:11,Delivered,2,Accident issues,662.6,Cash,11.31,3.2,Zone 3,not verified
+581,443,100127,100127,187,01-10-2024 09:45,01-10-2024 10:40,Delivered,0,NULL,4921.15,Cash,10.04,4.82,Zone 3,verified
+582,396,100011,100011,37,21-10-2024 16:08,21-10-2024 17:02,Delivered,0,NULL,2437.13,Credit Card,35.41,3.19,Zone 1,verified
+583,425,100375,100375,189,10-10-2024 09:51,10-10-2024 10:39,Delivered,0,NULL,440.96,Cash,36.35,1.6,Zone 4,verified
+584,459,100182,100039,71,05-10-2024 08:50,05-10-2024 10:06,Delivered,3,Equipment issue,4900.46,Credit Card,15.98,0.84,Zone 4,not verified
+585,365,100303,100448,192,10-10-2024 05:48,10-10-2024 06:35,Delivered,2,Late preparation of order,2812.74,Credit Card,18.08,0.31,Zone 2,not verified
+586,398,100412,100412,187,12-10-2024 05:51,12-10-2024 06:34,Delivered,0,NULL,1138.11,UPI,38.99,1.83,Zone 3,verified
+587,377,100315,100315,94,18-10-2024 01:25,18-10-2024 02:31,Delivered,0,NULL,3237.39,UPI,10.74,0.84,Zone 3,verified
+588,93,100206,100110,91,04-10-2024 20:47,04-10-2024 21:45,Delivered,3,Equipment issue,4360.77,Credit Card,26.75,3.32,Zone 1,verified
+589,237,100392,100055,158,20-10-2024 12:49,20-10-2024 14:01,Delivered,1,Accident issues,1060.29,UPI,38.87,0.55,Zone 1,verified
+590,100,100207,100303,53,07-10-2024 02:47,07-10-2024 03:36,Delivered,1,Late preparation of order,379.32,Credit Card,26.52,2.41,Zone 2,verified
+591,451,100459,100207,56,31-10-2024 04:02,31-10-2024 04:52,Delivered,1,Late preparation of order,1176.85,Cash,22.8,3.48,Zone 2,verified
+592,61,100477,100045,101,09-10-2024 20:57,09-10-2024 22:08,Delivered,3,Accident issues,592.19,Cash,40.72,1.32,Zone 4,verified
+593,334,100375,100423,132,18-10-2024 12:05,18-10-2024 12:42,Delivered,2,Late preparation of order,4000.28,UPI,4.01,2.24,Zone 4,not verified
+594,157,100368,100176,51,16-10-2024 12:37,16-10-2024 13:13,Delivered,2,Late preparation of order,2346.03,UPI,30.5,2.45,Zone 3,verified
+595,59,100377,100377,30,15-10-2024 18:16,15-10-2024 19:38,Delivered,0,NULL,2793.5,Cash,28.26,4.87,Zone 4,verified
+596,340,100045,100188,132,17-10-2024 20:29,17-10-2024 21:51,Delivered,1,Late preparation of order,1415.46,UPI,40.19,2.71,Zone 4,not verified
+597,343,100110,100110,72,07-10-2024 00:11,07-10-2024 01:26,Delivered,0,NULL,3502.52,UPI,9.71,3.96,Zone 1,verified
+598,488,100315,100180,118,05-10-2024 01:29,05-10-2024 02:14,Delivered,2,Accident issues,3709,Cash,32.6,2.68,Zone 3,not verified
+599,236,100207,100314,29,06-10-2024 02:55,06-10-2024 03:40,Delivered,1,Late preparation of order,3420.74,Credit Card,41.24,0.26,Zone 2,not verified
+600,270,100441,100392,125,03-10-2024 13:36,03-10-2024 14:35,Delivered,3,Equipment issue,2649.81,Credit Card,10.79,3.64,Zone 1,verified
+601,39,100329,100423,28,15-10-2024 13:31,15-10-2024 14:59,Delivered,3,Equipment issue,2655.62,UPI,31.3,0.66,Zone 4,verified
+602,227,100182,100182,23,13-10-2024 06:03,13-10-2024 06:39,Delivered,0,NULL,4703.71,UPI,12.99,2.39,Zone 4,not verified
+603,410,100314,100358,41,26-10-2024 02:16,26-10-2024 03:07,Delivered,3,Accident issues,4240.18,Credit Card,31.41,1.07,Zone 2,verified
+604,61,100423,100375,28,17-10-2024 10:45,17-10-2024 11:27,Delivered,1,Equipment issue,3881.03,Cash,0.67,2.2,Zone 4,verified
+605,42,100447,100387,18,23-10-2024 03:53,23-10-2024 05:19,Delivered,3,Late preparation of order,527.24,UPI,33.78,3.72,Zone 1,not verified
+606,308,100094,100477,174,31-10-2024 23:51,01-11-2024 01:20,Delivered,3,Late preparation of order,2810.43,Cash,48.94,4.19,Zone 4,not verified
+607,199,100356,100405,36,29-10-2024 16:55,29-10-2024 17:59,Delivered,3,Late preparation of order,4779.71,Cash,6.26,4.02,Zone 2,not verified
+608,398,100182,100182,143,13-10-2024 07:10,13-10-2024 08:37,Delivered,0,NULL,1240.48,Cash,24.06,0.4,Zone 4,verified
+609,13,100452,100308,188,29-10-2024 13:16,29-10-2024 14:18,Delivered,2,Accident issues,2761.54,Cash,12.11,1.03,Zone 2,not verified
+610,6,100315,100315,94,10-10-2024 01:42,10-10-2024 02:13,Delivered,0,NULL,3135.77,Cash,11.49,2.13,Zone 3,not verified
+611,360,100245,100392,190,27-10-2024 10:18,27-10-2024 11:10,Delivered,3,Late preparation of order,3229.94,UPI,0.66,4.42,Zone 1,not verified
+612,488,100322,100371,108,04-10-2024 17:11,04-10-2024 17:46,Delivered,1,Late preparation of order,2126.57,Cash,21.46,4.61,Zone 3,verified
+613,322,100339,100339,58,15-10-2024 04:26,15-10-2024 05:27,Delivered,0,NULL,3315.4,Credit Card,32.08,1.57,Zone 1,not verified
+614,124,100171,100171,177,26-10-2024 04:33,26-10-2024 06:03,Delivered,0,NULL,1622.69,Cash,16.19,0.71,Zone 3,not verified
+615,178,100452,100308,124,05-10-2024 12:42,05-10-2024 13:56,Delivered,2,Late preparation of order,2388.71,Credit Card,18.91,3.33,Zone 2,verified
+616,295,100311,100311,74,13-10-2024 22:19,13-10-2024 23:39,Delivered,0,NULL,3585.94,Credit Card,38.42,2.83,Zone 2,not verified
+617,365,100207,100459,63,17-10-2024 00:49,17-10-2024 01:58,Delivered,2,Equipment issue,1863,UPI,24.5,2.38,Zone 2,not verified
+618,209,100340,100245,66,09-10-2024 09:48,09-10-2024 10:48,Delivered,1,Late preparation of order,844.65,Cash,24.29,3.24,Zone 1,not verified
+619,416,100334,100140,189,21-10-2024 23:03,22-10-2024 00:14,Delivered,2,Accident issues,4600.01,Cash,2.95,2.36,Zone 4,verified
+620,295,100005,100340,91,01-10-2024 08:37,01-10-2024 09:34,Delivered,2,Accident issues,931.43,UPI,19.45,3.76,Zone 1,verified
+621,138,100176,100127,54,07-10-2024 10:01,07-10-2024 11:04,Delivered,2,Accident issues,3724.13,Credit Card,0.86,0.09,Zone 3,verified
+622,13,100005,100005,6,27-10-2024 08:52,27-10-2024 09:25,Delivered,0,NULL,2618.59,UPI,16.11,4.6,Zone 1,not verified
+623,390,100384,100384,28,27-10-2024 01:12,27-10-2024 02:01,Delivered,0,NULL,1145.51,Credit Card,37.16,4.27,Zone 4,verified
+624,466,100447,100387,166,27-10-2024 03:12,27-10-2024 04:06,Delivered,1,Accident issues,4687.53,UPI,31.31,2.83,Zone 1,not verified
+625,229,100011,100011,66,31-10-2024 16:30,31-10-2024 17:33,Delivered,0,NULL,2050.11,Cash,2.43,2.46,Zone 1,verified
+626,135,100180,100275,145,17-10-2024 21:22,17-10-2024 22:24,Delivered,1,Equipment issue,4284.57,Cash,29.68,0.61,Zone 3,not verified
+627,172,100329,100329,161,05-10-2024 14:23,05-10-2024 15:39,Delivered,0,NULL,1361.83,Credit Card,8.94,4.2,Zone 4,not verified
+628,374,100140,100140,15,21-10-2024 19:26,21-10-2024 20:08,Delivered,0,NULL,2860.24,Cash,39.01,1.57,Zone 4,not verified
+629,266,100340,100387,191,13-10-2024 06:00,13-10-2024 07:29,Delivered,2,Accident issues,956.37,Cash,41.97,1.26,Zone 1,verified
+630,156,100086,100373,23,20-10-2024 04:23,20-10-2024 05:42,Delivered,3,Accident issues,4321.89,Credit Card,13.01,0.1,Zone 4,not verified
+631,72,100471,100039,167,24-10-2024 11:40,24-10-2024 12:33,Delivered,1,Equipment issue,3028.44,UPI,29.93,3.67,Zone 4,not verified
+632,477,100377,100329,132,23-10-2024 16:16,23-10-2024 17:01,Delivered,1,Accident issues,4963.84,Cash,40.24,3.73,Zone 4,not verified
+633,40,100035,100035,178,24-10-2024 17:36,24-10-2024 18:42,Delivered,0,NULL,1151.01,Cash,7.39,3.56,Zone 3,verified
+634,240,100308,100308,93,19-10-2024 10:49,19-10-2024 11:31,Delivered,0,NULL,2173.36,Credit Card,27.69,4.85,Zone 2,not verified
+635,285,100030,100076,121,21-10-2024 07:34,21-10-2024 08:27,Delivered,2,Equipment issue,144.63,UPI,18.18,1.16,Zone 3,verified
+636,36,100387,100339,166,09-10-2024 05:13,09-10-2024 06:26,Delivered,3,Accident issues,4181.06,Credit Card,24.72,0.86,Zone 1,verified
+637,362,100311,100358,103,27-10-2024 22:08,27-10-2024 23:17,Delivered,3,Equipment issue,1239.5,Credit Card,17.23,1.67,Zone 2,not verified
+638,405,100384,100477,123,20-10-2024 00:57,20-10-2024 01:45,Delivered,2,Accident issues,2544.13,Credit Card,39.13,1.4,Zone 4,not verified
+639,69,100477,100477,17,14-10-2024 21:04,14-10-2024 22:28,Delivered,0,NULL,3448.35,UPI,5.99,2.57,Zone 4,not verified
+640,390,100387,100062,37,07-10-2024 02:29,07-10-2024 03:43,Delivered,1,Equipment issue,3495.75,UPI,0.67,3.91,Zone 1,not verified
+641,358,100179,100179,181,24-10-2024 19:01,24-10-2024 19:57,Delivered,0,NULL,2889,Credit Card,45.68,4.25,Zone 3,verified
+642,168,100339,100387,12,31-10-2024 05:14,31-10-2024 06:09,Delivered,2,Accident issues,1711.35,UPI,8.19,1.36,Zone 1,verified
+643,390,100356,100262,156,13-10-2024 20:48,13-10-2024 22:09,Delivered,2,Late preparation of order,3199.39,UPI,1.28,2.82,Zone 2,verified
+644,262,100035,100467,128,25-10-2024 19:29,25-10-2024 20:35,Delivered,3,Late preparation of order,3644.8,Credit Card,34.19,2.11,Zone 3,not verified
+645,235,100315,100315,185,27-10-2024 03:13,27-10-2024 04:37,Delivered,0,NULL,3710.06,Credit Card,14.47,3.12,Zone 3,verified
+646,402,100471,100039,79,21-10-2024 12:00,21-10-2024 12:58,Delivered,2,Equipment issue,126.76,Credit Card,36.68,1.47,Zone 4,not verified
+647,210,100373,100373,123,14-10-2024 05:06,14-10-2024 06:05,Delivered,0,NULL,2429.53,UPI,3.75,1.64,Zone 4,not verified
+648,425,100171,100412,182,12-10-2024 06:32,12-10-2024 07:47,Delivered,3,Equipment issue,1438.85,UPI,40.95,4.56,Zone 3,verified
+649,223,100068,100068,63,19-10-2024 14:38,19-10-2024 16:05,Delivered,0,NULL,1926.21,Cash,4.08,3.62,Zone 2,verified
+650,256,100477,100045,15,21-10-2024 23:24,22-10-2024 00:44,Delivered,2,Late preparation of order,1541.98,Credit Card,11.28,3.62,Zone 4,verified
+651,312,100045,100140,82,14-10-2024 19:32,14-10-2024 20:02,Delivered,1,Accident issues,3949.49,Credit Card,22.91,3.87,Zone 4,not verified
+652,280,100373,100086,151,31-10-2024 04:40,31-10-2024 05:17,Delivered,1,Late preparation of order,3234.34,UPI,45.2,0.81,Zone 4,not verified
+653,25,100127,100030,145,14-10-2024 10:07,14-10-2024 11:27,Delivered,1,Accident issues,1240.5,UPI,22.55,1.75,Zone 3,verified
+654,335,100188,100477,117,10-10-2024 19:31,10-10-2024 20:07,Delivered,1,Equipment issue,1327.79,Cash,39.5,4.26,Zone 4,verified
+655,441,100094,100188,25,09-10-2024 23:10,10-10-2024 00:12,Delivered,1,Accident issues,3895.79,Credit Card,36.28,4.03,Zone 4,not verified
+656,75,100375,100182,80,03-10-2024 09:42,03-10-2024 11:03,Delivered,1,Late preparation of order,2337.5,UPI,37.04,3.45,Zone 4,not verified
+657,495,100188,100188,80,11-10-2024 21:57,11-10-2024 22:27,Delivered,0,NULL,3227.09,Cash,3.08,4.26,Zone 4,not verified
+658,493,100080,100080,177,07-10-2024 12:37,07-10-2024 13:07,Delivered,0,NULL,1292.36,UPI,27.34,4.77,Zone 3,not verified
+659,445,100206,100202,191,15-10-2024 21:32,15-10-2024 22:03,Delivered,2,Late preparation of order,3405.09,UPI,9.41,1.74,Zone 1,not verified
+660,81,100423,100329,23,03-10-2024 14:27,03-10-2024 15:03,Delivered,3,Equipment issue,1504.31,Credit Card,12.06,2.8,Zone 4,not verified
+661,176,100300,100011,21,05-10-2024 19:24,05-10-2024 20:47,Delivered,1,Accident issues,3755.19,UPI,30.66,1.01,Zone 1,verified
+662,33,100308,100500,59,12-10-2024 11:48,12-10-2024 13:07,Delivered,3,Accident issues,4559.59,UPI,46.15,4.89,Zone 2,not verified
+663,180,100371,100467,178,11-10-2024 18:54,11-10-2024 19:46,Delivered,2,Late preparation of order,1500.22,UPI,4.64,4.26,Zone 3,not verified
+664,310,100245,100005,75,22-10-2024 08:39,22-10-2024 09:35,Delivered,2,Accident issues,3017.38,UPI,43.13,2.31,Zone 1,verified
+665,63,100373,100047,50,02-10-2024 01:42,02-10-2024 02:58,Delivered,3,Accident issues,3755.12,Cash,28.02,4.71,Zone 4,not verified
+666,216,100405,100405,74,27-10-2024 17:10,27-10-2024 18:20,Delivered,0,NULL,110.43,Credit Card,8.43,0.62,Zone 2,not verified
+667,345,100384,100086,43,06-10-2024 03:58,06-10-2024 05:11,Delivered,1,Late preparation of order,3403.41,Credit Card,48.56,2.63,Zone 4,verified
+668,377,100459,100459,110,14-10-2024 03:51,14-10-2024 05:10,Delivered,0,NULL,4150.01,Credit Card,28.81,2.74,Zone 2,not verified
+669,470,100080,100127,113,10-10-2024 11:00,10-10-2024 12:24,Delivered,1,Equipment issue,4090.24,UPI,40.21,2.46,Zone 3,verified
+670,47,100303,100448,36,05-10-2024 05:13,05-10-2024 06:30,Delivered,2,Late preparation of order,2021.28,Credit Card,11.91,3.58,Zone 2,verified
+671,60,100423,100375,174,25-10-2024 10:57,25-10-2024 11:30,Delivered,1,Accident issues,3059.48,Cash,29.38,3.47,Zone 4,verified
+672,310,100448,100448,150,09-10-2024 08:18,09-10-2024 09:15,Delivered,0,NULL,3582.44,Cash,25.58,3.43,Zone 2,verified
+673,449,100011,100011,73,04-10-2024 16:35,04-10-2024 18:00,Delivered,0,NULL,3033.45,UPI,36.58,1.93,Zone 1,verified
+674,118,100171,100171,19,06-10-2024 05:39,06-10-2024 06:56,Delivered,0,NULL,1124.62,Credit Card,19.88,4.66,Zone 3,verified
+675,307,100315,100171,200,10-10-2024 04:30,10-10-2024 05:02,Delivered,2,Late preparation of order,1468.55,UPI,14.32,0.5,Zone 3,not verified
+676,454,100423,100471,9,11-10-2024 14:06,11-10-2024 15:12,Delivered,2,Late preparation of order,145.84,Credit Card,48.86,2.03,Zone 4,not verified
+677,385,100308,100500,65,14-10-2024 14:06,14-10-2024 14:46,Delivered,1,Late preparation of order,282.17,Credit Card,18.35,0.01,Zone 2,verified
+678,347,100339,100340,191,08-10-2024 07:47,08-10-2024 08:43,Delivered,3,Equipment issue,711.05,Cash,31.49,0.22,Zone 1,not verified
+679,216,100324,100275,160,19-10-2024 00:54,19-10-2024 01:48,Delivered,2,Accident issues,26.1,Credit Card,30.74,0.26,Zone 3,not verified
+680,121,100452,100452,162,18-10-2024 13:23,18-10-2024 14:53,Delivered,0,NULL,2201.35,Cash,7.42,4.09,Zone 2,not verified
+681,192,100358,100311,29,02-10-2024 20:44,02-10-2024 21:53,Delivered,2,Late preparation of order,2146.07,UPI,34.73,1.46,Zone 2,not verified
+682,212,100387,100339,112,04-10-2024 04:37,04-10-2024 05:11,Delivered,3,Accident issues,2355.98,Cash,31.55,0.92,Zone 1,verified
+683,388,100117,100117,179,24-10-2024 18:48,24-10-2024 20:05,Delivered,0,NULL,2885.77,Credit Card,6.75,4.2,Zone 2,not verified
+684,135,100117,100262,109,15-10-2024 19:55,15-10-2024 21:23,Delivered,3,Accident issues,4683.1,UPI,35.12,1.08,Zone 2,not verified
+685,211,100322,100080,16,24-10-2024 13:20,24-10-2024 14:22,Delivered,2,Accident issues,899.96,Credit Card,19.66,1.73,Zone 3,verified
+686,358,100459,100311,180,10-10-2024 01:34,10-10-2024 02:18,Delivered,1,Late preparation of order,183.73,UPI,36.82,0.28,Zone 2,verified
+687,37,100452,100308,148,16-10-2024 12:42,16-10-2024 13:44,Delivered,1,Late preparation of order,3522.26,Cash,19.3,4.74,Zone 2,verified
+688,365,100387,100339,70,12-10-2024 04:54,12-10-2024 06:11,Delivered,2,Late preparation of order,1491.41,UPI,43.67,4.76,Zone 1,verified
+689,313,100311,100358,109,19-10-2024 21:26,19-10-2024 22:34,Delivered,1,Accident issues,3110.82,UPI,19.21,2.97,Zone 2,verified
+690,187,100324,100179,141,17-10-2024 23:48,18-10-2024 01:00,Delivered,3,Late preparation of order,1078.18,Credit Card,7.05,3.83,Zone 3,not verified
+691,447,100395,100153,12,14-10-2024 18:12,14-10-2024 19:12,Delivered,1,Accident issues,1460.65,Credit Card,34.21,2.97,Zone 1,verified
+692,124,100145,100062,190,26-10-2024 02:15,26-10-2024 03:34,Delivered,1,Equipment issue,1352.53,Cash,31.76,1.51,Zone 1,not verified
+693,387,100387,100387,164,01-10-2024 02:26,01-10-2024 03:56,Delivered,0,NULL,1980.26,Credit Card,14.08,4.01,Zone 1,verified
+694,306,100182,100039,17,06-10-2024 08:02,06-10-2024 09:01,Delivered,1,Accident issues,4514.48,UPI,4.72,2.01,Zone 4,verified
+695,251,100039,100182,33,04-10-2024 08:18,04-10-2024 09:36,Delivered,3,Accident issues,2899.14,UPI,4.38,3.49,Zone 4,not verified
+696,472,100467,100035,178,05-10-2024 18:33,05-10-2024 19:19,Delivered,3,Accident issues,3014.02,Credit Card,49.23,4.42,Zone 3,verified
+697,12,100403,100403,162,29-10-2024 11:58,29-10-2024 13:07,Delivered,0,NULL,4074.7,Cash,34.07,3.5,Zone 2,not verified
+698,178,100358,100356,69,03-10-2024 21:12,03-10-2024 22:42,Delivered,2,Accident issues,1088.95,Cash,37.19,2.48,Zone 2,verified
+699,490,100245,100340,152,13-10-2024 08:23,13-10-2024 09:19,Delivered,1,Accident issues,2445.13,UPI,44.62,2.21,Zone 1,verified
+700,358,100314,100311,124,10-10-2024 23:06,11-10-2024 00:33,Delivered,1,Late preparation of order,2663.18,UPI,2.97,1.23,Zone 2,verified
+701,214,100395,100062,158,07-10-2024 22:00,07-10-2024 22:40,Delivered,1,Late preparation of order,1736.06,Credit Card,10.17,1.35,Zone 1,verified
+702,154,100314,100207,103,04-10-2024 01:16,04-10-2024 02:38,Delivered,3,Late preparation of order,118.83,Credit Card,3.25,2.74,Zone 2,verified
+703,458,100395,100011,136,06-10-2024 19:20,06-10-2024 20:03,Delivered,2,Accident issues,4528.76,Credit Card,43.06,1.26,Zone 1,verified
+704,123,100314,100459,107,28-10-2024 03:13,28-10-2024 04:15,Delivered,1,Late preparation of order,1167.67,Credit Card,22.51,3.36,Zone 2,verified
+705,362,100303,100303,59,24-10-2024 04:58,24-10-2024 05:29,Delivered,0,NULL,867.29,Cash,11.14,1.65,Zone 2,not verified
+706,436,100047,100373,23,07-10-2024 01:55,07-10-2024 02:47,Delivered,3,Late preparation of order,3105.63,Credit Card,8.22,2.88,Zone 4,not verified
+707,450,100202,100202,153,28-10-2024 17:51,28-10-2024 18:58,Delivered,0,NULL,4271.26,UPI,17.44,2.96,Zone 1,not verified
+708,218,100452,100308,84,26-10-2024 13:58,26-10-2024 15:06,Delivered,3,Equipment issue,3560.04,Credit Card,14.26,4.22,Zone 2,not verified
+709,259,100086,100086,28,10-10-2024 05:39,10-10-2024 06:33,Delivered,0,NULL,2426.49,Cash,41.82,0.03,Zone 4,verified
+710,497,100262,100356,53,31-10-2024 20:04,31-10-2024 20:57,Delivered,3,Late preparation of order,4911.48,UPI,36.01,2.87,Zone 2,not verified
+711,441,100452,100500,29,01-10-2024 12:55,01-10-2024 14:07,Delivered,1,Accident issues,912.62,Credit Card,1.94,4.84,Zone 2,verified
+712,185,100392,100245,48,13-10-2024 13:10,13-10-2024 14:13,Delivered,2,Accident issues,896.18,Credit Card,5.23,2.06,Zone 1,not verified
+713,76,100171,100412,170,10-10-2024 05:33,10-10-2024 06:15,Delivered,1,Late preparation of order,2173.73,UPI,37.13,4.75,Zone 3,not verified
+714,241,100110,100395,146,07-10-2024 23:58,08-10-2024 00:38,Delivered,1,Late preparation of order,1199.44,Cash,43.71,2.87,Zone 1,not verified
+715,15,100387,100339,37,27-10-2024 05:17,27-10-2024 06:46,Delivered,1,Equipment issue,241.37,Cash,35.67,2.06,Zone 1,verified
+716,118,100392,100245,154,26-10-2024 13:14,26-10-2024 13:47,Delivered,3,Accident issues,646.23,Cash,13.88,4.85,Zone 1,verified
+717,113,100449,100500,3,27-10-2024 10:22,27-10-2024 10:58,Delivered,3,Accident issues,4917.34,Cash,20.51,4.99,Zone 2,not verified
+718,76,100055,100055,198,15-10-2024 14:34,15-10-2024 15:52,Delivered,0,NULL,238.3,Cash,47.29,4.75,Zone 1,verified
+719,212,100371,100179,131,10-10-2024 19:03,10-10-2024 20:25,Delivered,1,Late preparation of order,2049.22,Credit Card,49.92,3.55,Zone 3,verified
+720,499,100314,100207,159,30-10-2024 03:02,30-10-2024 03:58,Delivered,1,Late preparation of order,941.55,Cash,19.01,0.84,Zone 2,verified
+721,205,100180,100371,178,21-10-2024 21:01,21-10-2024 22:05,Delivered,3,Late preparation of order,1235.8,UPI,28.87,1.33,Zone 3,verified
+722,495,100110,100206,6,21-10-2024 21:36,21-10-2024 22:09,Delivered,2,Equipment issue,3218.84,Credit Card,38.8,0.88,Zone 1,verified
+723,413,100171,100315,16,29-10-2024 03:00,29-10-2024 03:58,Delivered,3,Accident issues,2152.75,Cash,38.01,3.67,Zone 3,not verified
+724,16,100449,100449,93,18-10-2024 09:23,18-10-2024 10:16,Delivered,0,NULL,2894.5,Credit Card,40.7,1.88,Zone 2,verified
+725,364,100308,100500,124,22-10-2024 14:11,22-10-2024 15:26,Delivered,3,Late preparation of order,4534.28,UPI,33.02,0.25,Zone 2,not verified
+726,192,100011,100153,183,06-10-2024 16:04,06-10-2024 16:44,Delivered,3,Late preparation of order,606.09,Cash,46.71,4.82,Zone 1,verified
+727,464,100303,100314,93,04-10-2024 02:37,04-10-2024 03:39,Delivered,3,Accident issues,3509.17,Cash,2.81,0.69,Zone 2,verified
+728,193,100275,100275,163,02-10-2024 22:54,03-10-2024 00:22,Delivered,0,NULL,1602.52,Credit Card,28.29,0.7,Zone 3,not verified
+729,251,100262,100358,169,07-10-2024 20:58,07-10-2024 21:52,Delivered,3,Accident issues,1229.02,Credit Card,38.07,0.43,Zone 2,verified
+730,422,100423,100423,38,21-10-2024 10:46,21-10-2024 12:07,Delivered,0,NULL,4203.54,UPI,41.24,1.85,Zone 4,verified
+731,426,100467,100080,129,18-10-2024 15:04,18-10-2024 15:40,Delivered,1,Accident issues,778.79,Cash,12.56,2.44,Zone 3,not verified
+732,273,100329,100471,80,14-10-2024 13:47,14-10-2024 14:35,Delivered,3,Late preparation of order,2115.12,Cash,43.9,3.72,Zone 4,verified
+733,217,100373,100086,174,07-10-2024 05:03,07-10-2024 05:49,Delivered,2,Accident issues,4564.07,UPI,22.57,4.28,Zone 4,verified
+734,33,100047,100086,11,19-10-2024 04:04,19-10-2024 05:14,Delivered,1,Equipment issue,952.88,Credit Card,41.05,0.58,Zone 4,not verified
+735,403,100179,100180,131,10-10-2024 22:29,10-10-2024 23:44,Delivered,1,Late preparation of order,1786.52,Credit Card,24.64,0.95,Zone 3,not verified
+736,401,100145,100145,37,22-10-2024 00:40,22-10-2024 01:51,Delivered,0,NULL,976.68,UPI,34.22,4.46,Zone 1,not verified
+737,486,100441,100392,7,28-10-2024 13:09,28-10-2024 13:42,Delivered,3,Accident issues,1562.27,Cash,33.25,2.18,Zone 1,not verified
+738,100,100076,100412,86,19-10-2024 08:06,19-10-2024 08:56,Delivered,1,Equipment issue,4079.73,Credit Card,0.92,4.91,Zone 3,not verified
+739,80,100202,100206,112,16-10-2024 20:18,16-10-2024 21:16,Delivered,2,Equipment issue,2926.53,Cash,38.18,4.78,Zone 1,not verified
+740,357,100358,100358,64,28-10-2024 21:37,28-10-2024 22:37,Delivered,0,NULL,1100.9,Cash,17.1,4.89,Zone 2,not verified
+741,151,100179,100035,168,04-10-2024 20:34,04-10-2024 21:05,Delivered,2,Equipment issue,613.4,Cash,1.85,2.87,Zone 3,not verified
+742,33,100068,100308,169,29-10-2024 15:47,29-10-2024 16:42,Delivered,3,Equipment issue,2915.56,UPI,36.56,1.72,Zone 2,verified
+743,89,100392,100441,91,13-10-2024 15:30,13-10-2024 16:56,Delivered,3,Accident issues,2836.86,Cash,38.62,0.67,Zone 1,verified
+744,129,100339,100387,70,26-10-2024 04:44,26-10-2024 05:56,Delivered,2,Accident issues,506.15,Credit Card,43.97,2.55,Zone 1,verified
+745,429,100403,100500,56,22-10-2024 09:21,22-10-2024 10:28,Delivered,3,Equipment issue,568.58,UPI,20.62,4.74,Zone 2,not verified
+746,129,100140,100140,87,29-10-2024 17:41,29-10-2024 19:09,Delivered,0,NULL,1246.1,Credit Card,17.18,3.57,Zone 4,verified
+747,377,100334,100373,117,05-10-2024 02:28,05-10-2024 03:33,Delivered,3,Equipment issue,3317.48,Credit Card,5.77,4.44,Zone 4,verified
+748,151,100340,100339,140,19-10-2024 06:33,19-10-2024 07:20,Delivered,2,Equipment issue,420.52,Credit Card,34.18,1.46,Zone 1,verified
+749,125,100340,100340,186,29-10-2024 07:05,29-10-2024 07:44,Delivered,0,NULL,1773.48,Credit Card,24.06,4.99,Zone 1,not verified
+750,284,100377,100377,172,19-10-2024 17:24,19-10-2024 18:17,Delivered,0,NULL,821.82,Credit Card,41.05,0.71,Zone 4,not verified
+751,497,100441,100441,125,24-10-2024 14:44,24-10-2024 16:11,Delivered,0,NULL,3697.49,UPI,32.55,2.65,Zone 1,not verified
+752,161,100062,100447,112,02-10-2024 01:15,02-10-2024 01:45,Delivered,3,Equipment issue,3555.61,Cash,3.12,3.73,Zone 1,not verified
+753,244,100395,100395,130,28-10-2024 20:19,28-10-2024 21:23,Delivered,0,NULL,1321.94,UPI,29.43,2.66,Zone 1,not verified
+754,11,100045,100384,101,29-10-2024 00:45,29-10-2024 01:24,Delivered,1,Accident issues,799.45,Credit Card,1.73,2.72,Zone 4,verified
+755,291,100459,100459,193,27-10-2024 02:49,27-10-2024 03:39,Delivered,0,NULL,1785.91,UPI,34.11,1.21,Zone 2,not verified
+756,378,100403,100449,57,03-10-2024 09:05,03-10-2024 09:52,Delivered,3,Accident issues,466.63,Cash,21.17,1.06,Zone 2,not verified
+757,28,100356,100452,41,07-10-2024 16:33,07-10-2024 17:48,Delivered,2,Equipment issue,4389.41,UPI,6.44,3.05,Zone 2,not verified
+758,23,100340,100339,138,11-10-2024 06:36,11-10-2024 08:02,Delivered,1,Accident issues,2751.34,UPI,18.49,0.02,Zone 1,not verified
+759,408,100127,100127,147,11-10-2024 10:21,11-10-2024 11:04,Delivered,0,NULL,3185.19,UPI,28.97,0.99,Zone 3,verified
+760,158,100171,100133,108,18-10-2024 03:17,18-10-2024 04:19,Delivered,1,Late preparation of order,3673.45,UPI,33.05,1.45,Zone 3,verified
+761,92,100459,100314,126,23-10-2024 01:50,23-10-2024 03:13,Delivered,1,Equipment issue,1713.25,Credit Card,40.06,0.3,Zone 2,not verified
+762,445,100094,100045,199,25-10-2024 01:07,25-10-2024 02:34,Delivered,3,Accident issues,4599.67,Credit Card,36.89,0.53,Zone 4,verified
+763,167,100403,100449,36,12-10-2024 09:46,12-10-2024 10:53,Delivered,3,Equipment issue,1521.79,UPI,30.44,2.1,Zone 2,not verified
+764,107,100206,100447,175,08-10-2024 01:10,08-10-2024 02:18,Delivered,2,Accident issues,2485.51,Cash,4.84,2.72,Zone 1,not verified
+765,171,100395,100395,125,15-10-2024 22:01,15-10-2024 22:53,Delivered,0,NULL,4968.72,Credit Card,36.48,4.88,Zone 1,not verified
+766,89,100384,100094,83,31-10-2024 01:55,31-10-2024 03:19,Delivered,2,Late preparation of order,854.73,UPI,22.3,4.78,Zone 4,verified
+767,50,100140,100188,77,19-10-2024 19:45,19-10-2024 21:09,Delivered,2,Late preparation of order,1385.56,UPI,18.27,0.87,Zone 4,verified
+768,303,100171,100133,170,09-10-2024 03:12,09-10-2024 03:55,Delivered,1,Late preparation of order,3699.42,Cash,20.75,4.24,Zone 3,verified
+769,455,100447,100206,154,29-10-2024 00:33,29-10-2024 02:02,Delivered,1,Accident issues,2844.51,Cash,6.98,0.45,Zone 1,not verified
+770,104,100275,100371,55,24-10-2024 22:39,24-10-2024 23:50,Delivered,2,Late preparation of order,303.75,UPI,49.85,4.16,Zone 3,verified
+771,482,100182,100086,116,08-10-2024 06:41,08-10-2024 07:22,Delivered,1,Equipment issue,328.85,Cash,20.74,4.95,Zone 4,not verified
+772,136,100153,100011,140,31-10-2024 17:54,31-10-2024 19:24,Delivered,3,Late preparation of order,4084.63,UPI,12.72,4.02,Zone 1,verified
+773,316,100377,100329,33,02-10-2024 15:43,02-10-2024 16:34,Delivered,2,Accident issues,2692.86,Cash,33.12,2.99,Zone 4,verified
+774,182,100405,100068,59,24-10-2024 17:25,24-10-2024 18:24,Delivered,1,Late preparation of order,919.28,UPI,25.84,3.06,Zone 2,verified
+775,73,100387,100339,166,17-10-2024 04:37,17-10-2024 05:40,Delivered,1,Equipment issue,3191.01,UPI,16.08,0.29,Zone 1,verified
+776,422,100039,100182,117,03-10-2024 09:26,03-10-2024 10:35,Delivered,1,Late preparation of order,1500.45,UPI,17.59,0.33,Zone 4,not verified
+777,30,100371,100371,20,25-10-2024 21:03,25-10-2024 22:17,Delivered,0,NULL,4162.88,Credit Card,20.96,0.02,Zone 3,verified
+778,131,100182,100182,15,03-10-2024 06:18,03-10-2024 06:48,Delivered,0,NULL,1825.43,UPI,38.98,0.77,Zone 4,not verified
+779,420,100471,100375,15,26-10-2024 13:12,26-10-2024 14:20,Delivered,1,Accident issues,1916.53,Cash,12.16,3.97,Zone 4,verified
+780,112,100447,100062,91,25-10-2024 22:07,25-10-2024 22:56,Delivered,3,Late preparation of order,1689.76,UPI,15.68,4,Zone 1,not verified
+781,266,100423,100039,90,05-10-2024 11:07,05-10-2024 12:16,Delivered,2,Equipment issue,3591.05,Credit Card,40.19,4.14,Zone 4,verified
+782,362,100448,100303,57,10-10-2024 05:28,10-10-2024 06:46,Delivered,3,Late preparation of order,748.65,Cash,16.97,2.99,Zone 2,verified
+783,390,100039,100182,68,10-10-2024 08:49,10-10-2024 10:00,Delivered,1,Accident issues,452.44,Cash,47.75,1.59,Zone 4,verified
+784,142,100392,100245,48,29-10-2024 10:20,29-10-2024 11:07,Delivered,3,Late preparation of order,296.75,UPI,2.48,0.02,Zone 1,not verified
+785,235,100412,100412,141,14-10-2024 08:26,14-10-2024 09:23,Delivered,0,NULL,3489.17,UPI,6.45,1.62,Zone 3,verified
+786,38,100188,100377,167,29-10-2024 19:02,29-10-2024 20:04,Delivered,3,Late preparation of order,2315.83,Cash,39.28,2.46,Zone 4,not verified
+787,495,100322,100368,173,12-10-2024 14:12,12-10-2024 15:21,Delivered,1,Accident issues,2205.78,Credit Card,17.28,0.07,Zone 3,not verified
+788,15,100207,100314,119,14-10-2024 03:44,14-10-2024 04:58,Delivered,3,Accident issues,44.07,Credit Card,40.14,4.6,Zone 2,not verified
+789,157,100206,100447,18,11-10-2024 00:39,11-10-2024 02:08,Delivered,1,Late preparation of order,3941.61,UPI,14.64,3.87,Zone 1,not verified
+790,435,100182,100182,189,16-10-2024 05:58,16-10-2024 06:44,Delivered,0,NULL,1511.51,UPI,49.11,0.06,Zone 4,not verified
+791,194,100005,100392,58,19-10-2024 10:33,19-10-2024 11:45,Delivered,1,Late preparation of order,2899.29,Cash,21.29,2.83,Zone 1,not verified
+792,403,100039,100375,9,21-10-2024 11:24,21-10-2024 12:13,Delivered,3,Late preparation of order,98.26,Credit Card,32.01,2.45,Zone 4,not verified
+793,485,100045,100188,23,22-10-2024 20:11,22-10-2024 21:28,Delivered,1,Accident issues,3198.86,UPI,2.72,0.2,Zone 4,not verified
+794,142,100322,100368,168,21-10-2024 13:40,21-10-2024 14:24,Delivered,1,Accident issues,3939.68,UPI,25.59,3.36,Zone 3,not verified
+795,130,100188,100377,116,06-10-2024 18:35,06-10-2024 19:31,Delivered,2,Equipment issue,4740.33,Credit Card,10.67,3.02,Zone 4,not verified
+796,352,100005,100245,37,13-10-2024 08:14,13-10-2024 08:57,Delivered,1,Equipment issue,2719.09,UPI,22.05,3.19,Zone 1,verified
+797,294,100035,100371,24,30-10-2024 17:44,30-10-2024 19:01,Delivered,1,Late preparation of order,2695.77,Cash,10.24,3.71,Zone 3,verified
+798,249,100308,100500,49,05-10-2024 13:43,05-10-2024 14:28,Delivered,3,Accident issues,1493.92,UPI,28.48,2.51,Zone 2,verified
+799,372,100392,100153,35,09-10-2024 15:58,09-10-2024 17:18,Delivered,2,Late preparation of order,3414.88,Cash,46.75,0.37,Zone 1,not verified
+800,175,100371,100035,86,05-10-2024 18:07,05-10-2024 19:04,Delivered,1,Equipment issue,2109.07,Cash,31.65,0.54,Zone 3,verified
+801,298,100045,100045,171,21-10-2024 20:17,21-10-2024 20:53,Delivered,0,NULL,1677.37,Cash,19.95,1.53,Zone 4,not verified
+802,433,100039,100182,90,08-10-2024 07:40,08-10-2024 08:15,Delivered,1,Equipment issue,3574.18,Cash,31.14,2.59,Zone 4,verified
+803,247,100300,100395,48,13-10-2024 19:43,13-10-2024 20:27,Delivered,1,Late preparation of order,358.31,Cash,39.38,4.1,Zone 1,verified
+804,283,100035,100322,106,08-10-2024 17:18,08-10-2024 17:56,Delivered,2,Equipment issue,2964.89,UPI,21.43,1.53,Zone 3,verified
+805,146,100188,100140,96,25-10-2024 21:20,25-10-2024 22:12,Delivered,2,Late preparation of order,2876.85,Credit Card,45.14,0.99,Zone 4,verified
+806,273,100387,100062,95,07-10-2024 03:52,07-10-2024 04:28,Delivered,2,Late preparation of order,3203.03,Cash,34.03,2.8,Zone 1,verified
+807,297,100339,100387,46,03-10-2024 04:31,03-10-2024 05:36,Delivered,2,Equipment issue,3441.06,UPI,30.6,3.05,Zone 1,not verified
+808,186,100047,100384,90,09-10-2024 02:29,09-10-2024 03:02,Delivered,2,Late preparation of order,1417.71,Credit Card,41.24,1.34,Zone 4,not verified
+809,377,100153,100441,127,12-10-2024 15:14,12-10-2024 16:08,Delivered,2,Late preparation of order,3121.79,Cash,12.7,3.56,Zone 1,verified
+810,367,100068,100068,44,10-10-2024 16:17,10-10-2024 17:41,Delivered,0,NULL,4154.03,Cash,44.8,2.59,Zone 2,not verified
+811,493,100500,100500,44,15-10-2024 10:16,15-10-2024 11:21,Delivered,0,NULL,4345.25,UPI,29.45,1.37,Zone 2,not verified
+812,25,100340,100339,4,07-10-2024 06:10,07-10-2024 07:18,Delivered,3,Equipment issue,1049.57,UPI,35.78,3.8,Zone 1,not verified
+813,461,100314,100117,124,22-10-2024 22:40,22-10-2024 23:23,Delivered,2,Equipment issue,1799.56,Cash,0.8,3.35,Zone 2,not verified
+814,39,100145,100447,191,23-10-2024 01:45,23-10-2024 02:47,Delivered,1,Late preparation of order,3679.92,Credit Card,11.69,2.47,Zone 1,not verified
+815,117,100110,100300,154,17-10-2024 21:52,17-10-2024 23:08,Delivered,3,Late preparation of order,3101.12,UPI,7.34,3.79,Zone 1,not verified
+816,497,100035,100467,51,28-10-2024 17:19,28-10-2024 18:17,Delivered,2,Equipment issue,4856.85,Credit Card,24,2.92,Zone 3,verified
+817,127,100094,100334,45,11-10-2024 01:36,11-10-2024 02:34,Delivered,2,Late preparation of order,4567.1,Credit Card,35.64,3.53,Zone 4,not verified
+818,365,100447,100062,152,14-10-2024 02:45,14-10-2024 03:16,Delivered,2,Equipment issue,4006.47,Credit Card,15.09,2.47,Zone 1,verified
+819,320,100356,100068,84,04-10-2024 16:44,04-10-2024 17:43,Delivered,2,Equipment issue,927.85,Cash,26.27,2.87,Zone 2,verified
+820,201,100377,100188,184,08-10-2024 17:40,08-10-2024 18:19,Delivered,2,Equipment issue,3053.25,UPI,5.32,2.49,Zone 4,verified
+821,204,100324,100275,61,04-10-2024 00:53,04-10-2024 02:04,Delivered,2,Equipment issue,664,Cash,12.58,2.77,Zone 3,not verified
+822,498,100133,100324,177,09-10-2024 23:57,10-10-2024 01:01,Delivered,2,Accident issues,3344.29,UPI,32.88,1.04,Zone 3,verified
+823,412,100202,100202,81,01-10-2024 16:59,01-10-2024 18:07,Delivered,0,NULL,559.24,UPI,4.62,2.34,Zone 1,verified
+824,309,100171,100412,99,31-10-2024 06:10,31-10-2024 07:27,Delivered,3,Late preparation of order,2379.85,Credit Card,12.7,1.96,Zone 3,verified
+825,211,100324,100324,5,31-10-2024 22:42,31-10-2024 23:48,Delivered,0,NULL,1504.98,Credit Card,5.88,4,Zone 3,not verified
+826,399,100047,100384,71,22-10-2024 02:52,22-10-2024 03:23,Delivered,1,Accident issues,3043.89,Cash,18.25,1.14,Zone 4,verified
+827,98,100340,100340,138,27-10-2024 06:04,27-10-2024 07:00,Delivered,0,NULL,1628.56,Cash,46.21,1.75,Zone 1,verified
+828,205,100133,100133,178,31-10-2024 23:53,01-11-2024 01:21,Delivered,0,NULL,2399.19,UPI,30.42,2.14,Zone 3,verified
+829,101,100094,100094,76,07-10-2024 22:50,07-10-2024 23:38,Delivered,0,NULL,1451.82,Credit Card,28.22,4.24,Zone 4,not verified
+830,255,100447,100447,46,09-10-2024 02:04,09-10-2024 02:36,Delivered,0,NULL,216.08,Credit Card,40.47,1.09,Zone 1,not verified
+831,492,100358,100117,13,04-10-2024 22:25,04-10-2024 23:11,Delivered,1,Accident issues,4619.13,Cash,36.53,1.4,Zone 2,verified
+832,344,100449,100500,150,15-10-2024 09:47,15-10-2024 10:54,Delivered,1,Late preparation of order,2963.6,UPI,46.02,0.74,Zone 2,not verified
+833,11,100171,100315,20,16-10-2024 03:36,16-10-2024 04:53,Delivered,3,Equipment issue,4735.24,Credit Card,5.59,3.02,Zone 3,verified
+834,122,100387,100339,127,04-10-2024 05:58,04-10-2024 06:30,Delivered,3,Accident issues,1148.99,UPI,32.9,1.18,Zone 1,verified
+835,121,100403,100500,44,08-10-2024 08:45,08-10-2024 09:38,Delivered,1,Equipment issue,4899.25,Credit Card,46.9,1.51,Zone 2,not verified
+836,484,100176,100176,16,15-10-2024 10:21,15-10-2024 11:02,Delivered,0,NULL,2043.21,Cash,41.55,0.98,Zone 3,not verified
+837,180,100384,100045,115,24-10-2024 23:38,25-10-2024 00:35,Delivered,2,Accident issues,2779.51,UPI,0.58,0.86,Zone 4,not verified
+838,195,100035,100322,182,12-10-2024 17:18,12-10-2024 18:14,Delivered,3,Equipment issue,208,Credit Card,4.7,4.26,Zone 3,not verified
+839,467,100339,100387,154,01-10-2024 05:52,01-10-2024 06:23,Delivered,2,Accident issues,29.64,Credit Card,10.31,4.55,Zone 1,verified
+840,346,100153,100441,91,05-10-2024 14:26,05-10-2024 15:49,Delivered,1,Equipment issue,1186.42,Cash,9.55,3.44,Zone 1,verified
+841,110,100384,100384,68,28-10-2024 00:32,28-10-2024 01:13,Delivered,0,NULL,642.19,UPI,5.06,3.2,Zone 4,verified
+842,72,100387,100339,127,07-10-2024 05:27,07-10-2024 06:45,Delivered,1,Accident issues,2705.63,Cash,20.67,2.89,Zone 1,not verified
+843,406,100039,100182,115,18-10-2024 08:54,18-10-2024 10:19,Delivered,2,Equipment issue,3681.03,Credit Card,41.63,3.57,Zone 4,not verified
+844,494,100035,100322,20,23-10-2024 17:17,23-10-2024 18:39,Delivered,1,Late preparation of order,2906.76,Credit Card,8.53,1.94,Zone 3,verified
+845,397,100329,100329,87,02-10-2024 15:45,02-10-2024 16:18,Delivered,0,NULL,4518.15,Credit Card,26.57,4.67,Zone 4,not verified
+846,218,100423,100423,116,08-10-2024 11:10,08-10-2024 11:47,Delivered,0,NULL,1895.11,UPI,21.76,0.37,Zone 4,not verified
+847,235,100500,100403,59,11-10-2024 09:41,11-10-2024 10:45,Delivered,3,Accident issues,1659.1,Credit Card,39.38,4.21,Zone 2,not verified
+848,250,100179,100179,47,09-10-2024 20:22,09-10-2024 21:30,Delivered,0,NULL,3246.95,UPI,24.29,2.66,Zone 3,not verified
+849,57,100303,100448,179,10-10-2024 05:49,10-10-2024 06:49,Delivered,2,Accident issues,4856.44,Credit Card,10.44,0.69,Zone 2,verified
+850,428,100448,100303,88,05-10-2024 05:08,05-10-2024 06:26,Delivered,3,Equipment issue,3201.91,UPI,3.25,4.86,Zone 2,not verified
+851,135,100030,100412,182,13-10-2024 07:38,13-10-2024 09:06,Delivered,3,Accident issues,1169.39,Cash,12.43,0.9,Zone 3,not verified
+852,180,100275,100179,8,13-10-2024 20:29,13-10-2024 21:06,Delivered,3,Accident issues,59.92,Credit Card,20.82,0.73,Zone 3,verified
+853,243,100035,100371,181,05-10-2024 17:46,05-10-2024 18:36,Delivered,1,Late preparation of order,249.31,UPI,19.19,0.51,Zone 3,not verified
+854,41,100080,100127,113,03-10-2024 12:05,03-10-2024 13:22,Delivered,3,Late preparation of order,3366.94,UPI,9.63,3.56,Zone 3,verified
+855,497,100245,100340,139,06-10-2024 08:09,06-10-2024 09:23,Delivered,1,Equipment issue,2439.88,Cash,27.19,4.96,Zone 1,not verified
+856,459,100094,100334,17,27-10-2024 02:54,27-10-2024 04:08,Delivered,2,Equipment issue,3633.13,Cash,40.75,0.85,Zone 4,verified
+857,234,100140,100140,15,15-10-2024 17:52,15-10-2024 18:47,Delivered,0,NULL,909.13,UPI,29.28,2.34,Zone 4,verified
+858,167,100035,100467,178,26-10-2024 17:02,26-10-2024 18:22,Delivered,3,Late preparation of order,1625.6,UPI,14.59,1.35,Zone 3,verified
+859,364,100080,100076,104,08-10-2024 12:24,08-10-2024 13:39,Delivered,1,Late preparation of order,3496.09,Cash,6.24,4.33,Zone 3,verified
+860,88,100334,100094,68,17-10-2024 23:03,17-10-2024 23:57,Delivered,2,Accident issues,572.85,UPI,19.51,4.8,Zone 4,verified
+861,126,100322,100368,86,03-10-2024 16:20,03-10-2024 17:10,Delivered,1,Accident issues,1216.94,Cash,21.44,4.26,Zone 3,not verified
+862,312,100080,100080,55,20-10-2024 16:51,20-10-2024 17:21,Delivered,0,NULL,2790.99,Cash,40.81,3.1,Zone 3,verified
+863,229,100127,100176,173,03-10-2024 10:07,03-10-2024 11:27,Delivered,2,Late preparation of order,4016.32,UPI,4.45,1.49,Zone 3,not verified
+864,172,100339,100339,66,24-10-2024 04:32,24-10-2024 05:14,Delivered,0,NULL,2864.18,Cash,42,1.44,Zone 1,not verified
+865,376,100179,100179,61,01-10-2024 19:20,01-10-2024 20:25,Delivered,0,NULL,2389.43,Credit Card,48.84,2.36,Zone 3,not verified
+866,69,100171,100412,118,23-10-2024 05:26,23-10-2024 06:47,Delivered,2,Late preparation of order,693.67,Cash,42.42,2.07,Zone 3,not verified
+867,404,100339,100387,183,01-10-2024 04:05,01-10-2024 05:24,Delivered,2,Accident issues,919.27,Credit Card,19.54,0.22,Zone 1,verified
+868,189,100047,100047,83,24-10-2024 02:19,24-10-2024 03:25,Delivered,0,NULL,3198.62,UPI,10.07,0.34,Zone 4,verified
+869,87,100202,100395,186,17-10-2024 19:48,17-10-2024 20:32,Delivered,1,Late preparation of order,1751.72,Cash,16.58,4.9,Zone 1,verified
+870,189,100371,100035,173,07-10-2024 18:38,07-10-2024 19:22,Delivered,2,Accident issues,613.87,UPI,31.49,1.7,Zone 3,not verified
+871,450,100068,100452,180,11-10-2024 14:39,11-10-2024 16:06,Delivered,2,Late preparation of order,1466.62,UPI,47.35,4.63,Zone 2,not verified
+872,463,100300,100110,142,10-10-2024 21:39,10-10-2024 22:54,Delivered,1,Accident issues,4277.53,UPI,40.36,3.25,Zone 1,not verified
+873,111,100334,100094,123,10-10-2024 02:28,10-10-2024 03:40,Delivered,2,Accident issues,3734.42,Credit Card,28.9,2.83,Zone 4,not verified
+874,117,100245,100441,66,08-10-2024 13:40,08-10-2024 14:12,Delivered,1,Late preparation of order,4818.92,Cash,44.76,4.41,Zone 1,verified
+875,79,100245,100005,92,20-10-2024 08:45,20-10-2024 10:05,Delivered,1,Late preparation of order,3869.69,Credit Card,0.75,2.25,Zone 1,verified
+876,26,100080,100368,129,01-10-2024 11:39,01-10-2024 12:33,Delivered,1,Late preparation of order,525.48,Cash,45.38,1.03,Zone 3,not verified
+877,208,100395,100300,152,29-10-2024 18:39,29-10-2024 19:38,Delivered,1,Equipment issue,4596.99,Credit Card,10.68,1.7,Zone 1,not verified
+878,86,100039,100182,9,18-10-2024 07:31,18-10-2024 09:00,Delivered,2,Late preparation of order,2781.2,Cash,49.89,2.67,Zone 4,verified
+879,304,100447,100447,198,10-10-2024 03:41,10-10-2024 04:55,Delivered,0,NULL,1498.88,Cash,48.52,0.74,Zone 1,verified
+880,45,100358,100358,89,31-10-2024 00:35,31-10-2024 01:57,Delivered,0,NULL,2658.35,Credit Card,16.5,0.12,Zone 2,not verified
+881,431,100117,100356,36,25-10-2024 19:51,25-10-2024 21:08,Delivered,3,Equipment issue,153.49,Cash,22.34,2.36,Zone 2,verified
+882,342,100303,100448,103,22-10-2024 06:20,22-10-2024 07:04,Delivered,2,Accident issues,1839.64,UPI,32.71,3.67,Zone 2,not verified
+883,43,100324,100324,94,15-10-2024 21:46,15-10-2024 22:35,Delivered,0,NULL,3583.38,UPI,42.31,3.14,Zone 3,not verified
+884,474,100368,100176,10,19-10-2024 14:22,19-10-2024 15:04,Delivered,1,Late preparation of order,1421.17,Cash,2.92,1.8,Zone 3,verified
+885,254,100500,100403,119,27-10-2024 09:19,27-10-2024 09:51,Delivered,2,Late preparation of order,610.25,Cash,17.75,1.51,Zone 2,verified
+886,349,100062,100145,72,31-10-2024 03:52,31-10-2024 04:40,Delivered,1,Late preparation of order,2294.66,Credit Card,7.36,2.64,Zone 1,not verified
+887,371,100477,100094,23,31-10-2024 00:56,31-10-2024 01:37,Delivered,2,Accident issues,612.89,Credit Card,40.8,4.91,Zone 4,not verified
+888,321,100176,100176,170,22-10-2024 13:11,22-10-2024 14:32,Delivered,0,NULL,438.12,UPI,30.5,0.85,Zone 3,not verified
+889,496,100448,100448,3,04-10-2024 05:51,04-10-2024 06:56,Delivered,0,NULL,3391.8,Credit Card,12.25,2.75,Zone 2,not verified
+890,454,100375,100471,117,16-10-2024 14:19,16-10-2024 15:26,Delivered,2,Equipment issue,726.91,UPI,13.52,0.02,Zone 4,verified
+891,247,100207,100311,29,05-10-2024 01:11,05-10-2024 01:52,Delivered,2,Late preparation of order,639.73,Credit Card,36.56,4.13,Zone 2,not verified
+892,137,100387,100339,58,24-10-2024 05:05,24-10-2024 06:08,Delivered,2,Late preparation of order,1476.49,Credit Card,39.18,0.89,Zone 1,not verified
+893,387,100340,100340,85,16-10-2024 07:59,16-10-2024 08:38,Delivered,0,NULL,3745.03,Cash,14.32,2.05,Zone 1,verified
+894,163,100395,100395,154,21-10-2024 19:32,21-10-2024 20:33,Delivered,0,NULL,2079.78,Cash,15.09,0.3,Zone 1,not verified
+895,358,100076,100076,104,25-10-2024 07:13,25-10-2024 08:30,Delivered,0,NULL,79.33,Credit Card,25.95,2.59,Zone 3,not verified
+896,6,100412,100171,47,06-10-2024 05:29,06-10-2024 06:13,Delivered,2,Equipment issue,1925.21,Credit Card,15.79,4,Zone 3,verified
+897,152,100055,100441,195,13-10-2024 13:52,13-10-2024 14:23,Delivered,2,Accident issues,3939.63,Cash,29.68,1.73,Zone 1,not verified
+898,289,100055,100055,146,22-10-2024 12:05,22-10-2024 12:39,Delivered,0,NULL,2425.83,Credit Card,15.29,0.28,Zone 1,not verified
+899,140,100140,100188,199,09-10-2024 21:27,09-10-2024 22:48,Delivered,1,Equipment issue,275.01,Cash,11.38,2.2,Zone 4,not verified
+900,114,100145,100387,140,29-10-2024 02:45,29-10-2024 03:43,Delivered,3,Accident issues,3572.2,Credit Card,8.58,2.01,Zone 1,not verified
+901,345,100086,100182,40,24-10-2024 07:28,24-10-2024 08:47,Delivered,2,Late preparation of order,863.29,UPI,41.95,0.5,Zone 4,verified
+902,144,100324,100371,86,16-10-2024 22:22,16-10-2024 23:24,Delivered,1,Equipment issue,3284.92,Credit Card,16.55,3.65,Zone 3,not verified
+903,347,100086,100182,167,20-10-2024 05:46,20-10-2024 06:51,Delivered,2,Accident issues,600.99,Cash,44.79,2.03,Zone 4,not verified
+904,434,100448,100303,84,11-10-2024 05:37,11-10-2024 06:39,Delivered,2,Accident issues,2940.06,UPI,47.17,3.8,Zone 2,not verified
+905,23,100005,100340,195,21-10-2024 09:09,21-10-2024 09:59,Delivered,2,Equipment issue,4758.74,Credit Card,3.65,3.81,Zone 1,not verified
+906,493,100039,100182,101,27-10-2024 09:01,27-10-2024 09:43,Delivered,1,Equipment issue,3119.17,Credit Card,31,4.23,Zone 4,not verified
+907,456,100423,100039,15,02-10-2024 12:14,02-10-2024 13:03,Delivered,2,Late preparation of order,25.82,Credit Card,0.09,1.16,Zone 4,not verified
+908,70,100055,100245,165,25-10-2024 13:19,25-10-2024 14:00,Delivered,1,Late preparation of order,3566.89,Cash,5.91,1.66,Zone 1,not verified
+909,81,100405,100068,124,16-10-2024 17:31,16-10-2024 18:13,Delivered,2,Accident issues,3489.06,Cash,40.86,2.46,Zone 2,verified
+910,396,100459,100358,150,18-10-2024 00:45,18-10-2024 01:36,Delivered,3,Late preparation of order,2212.95,UPI,29.48,3.1,Zone 2,not verified
+911,442,100315,100324,34,30-10-2024 02:05,30-10-2024 02:45,Delivered,2,Accident issues,798.29,Cash,12.97,4.64,Zone 3,verified
+912,470,100275,100035,141,15-10-2024 19:01,15-10-2024 20:29,Delivered,3,Late preparation of order,1617.48,Credit Card,6.12,4.72,Zone 3,verified
+913,449,100329,100471,38,06-10-2024 14:26,06-10-2024 15:26,Delivered,3,Equipment issue,1340.88,Credit Card,24.88,0.16,Zone 4,not verified
+914,223,100311,100117,109,07-10-2024 22:55,08-10-2024 00:21,Delivered,3,Late preparation of order,2458.84,Credit Card,8.27,0.24,Zone 2,not verified
+915,462,100308,100308,36,03-10-2024 12:39,03-10-2024 13:53,Delivered,0,NULL,4135.58,UPI,39.85,4.02,Zone 2,not verified
+916,322,100371,100467,170,26-10-2024 17:27,26-10-2024 18:39,Delivered,3,Equipment issue,2638.53,Credit Card,37.85,4.36,Zone 3,verified
+917,237,100339,100339,146,12-10-2024 04:39,12-10-2024 05:55,Delivered,0,NULL,4609.32,UPI,48.4,1.66,Zone 1,verified
+918,252,100180,100324,19,29-10-2024 21:02,29-10-2024 22:19,Delivered,3,Equipment issue,4546.77,UPI,29.82,0.66,Zone 3,not verified
+919,377,100182,100086,9,02-10-2024 06:23,02-10-2024 07:51,Delivered,1,Late preparation of order,548.36,Credit Card,46.03,2.53,Zone 4,not verified
+920,354,100373,100086,132,23-10-2024 04:56,23-10-2024 06:21,Delivered,1,Equipment issue,721.13,Cash,5.64,3.43,Zone 4,verified
+921,64,100188,100188,90,07-10-2024 21:49,07-10-2024 22:44,Delivered,0,NULL,3802.54,Cash,5.68,2.77,Zone 4,not verified
+922,484,100035,100180,19,18-10-2024 22:53,18-10-2024 23:25,Delivered,2,Accident issues,27.92,Credit Card,37.39,2.56,Zone 3,verified
+923,471,100110,100110,137,30-10-2024 00:30,30-10-2024 01:17,Delivered,0,NULL,2013.47,Cash,30.89,2.87,Zone 1,verified
+924,366,100452,100452,107,08-10-2024 14:22,08-10-2024 15:32,Delivered,0,NULL,1997.5,UPI,23.9,1.6,Zone 2,not verified
+925,65,100133,100275,106,17-10-2024 23:40,18-10-2024 00:43,Delivered,3,Accident issues,3851.21,Credit Card,46.36,3.4,Zone 3,verified
+926,494,100324,100324,47,26-10-2024 02:32,26-10-2024 03:08,Delivered,0,NULL,9.82,UPI,27.25,0.83,Zone 3,not verified
+927,392,100447,100447,191,07-10-2024 23:19,08-10-2024 00:04,Delivered,0,NULL,2395.71,Cash,42.33,0.97,Zone 1,not verified
+928,286,100127,100076,52,17-10-2024 10:10,17-10-2024 11:14,Delivered,3,Accident issues,3184.58,Cash,42.97,1.24,Zone 3,not verified
+929,397,100477,100045,17,15-10-2024 20:21,15-10-2024 21:34,Delivered,2,Equipment issue,2484.47,Credit Card,34.76,3.32,Zone 4,not verified
+930,145,100356,100068,42,24-10-2024 17:35,24-10-2024 19:01,Delivered,2,Accident issues,4513.4,Cash,40.45,3.07,Zone 2,not verified
+931,177,100384,100373,14,25-10-2024 02:41,25-10-2024 03:57,Delivered,2,Accident issues,2841.66,Cash,15.42,0.77,Zone 4,verified
+932,323,100086,100086,176,07-10-2024 04:17,07-10-2024 05:05,Delivered,0,NULL,85.54,UPI,11.56,4.3,Zone 4,not verified
+933,410,100315,100315,147,24-10-2024 01:08,24-10-2024 02:10,Delivered,0,NULL,2375.2,Cash,47.95,1.51,Zone 3,verified
+934,285,100300,100202,46,08-10-2024 19:24,08-10-2024 20:24,Delivered,3,Late preparation of order,2779.71,Credit Card,33.39,3.62,Zone 1,verified
+935,238,100314,100314,41,14-10-2024 03:45,14-10-2024 04:46,Delivered,0,NULL,3765.74,Cash,14.43,3.69,Zone 2,verified
+936,185,100206,100110,183,26-10-2024 01:52,26-10-2024 03:06,Delivered,1,Equipment issue,2085.08,Credit Card,19.87,4.19,Zone 1,not verified
+937,370,100171,100315,129,19-10-2024 04:08,19-10-2024 04:40,Delivered,3,Late preparation of order,1006.67,Cash,22.4,2.1,Zone 3,not verified
+938,476,100055,100441,111,31-10-2024 14:10,31-10-2024 14:52,Delivered,2,Late preparation of order,4059.12,Credit Card,29.69,3.34,Zone 1,not verified
+939,13,100452,100308,193,17-10-2024 14:40,17-10-2024 16:04,Delivered,3,Late preparation of order,2807.6,Cash,32.27,3.6,Zone 2,verified
+940,283,100188,100377,172,16-10-2024 19:03,16-10-2024 19:45,Delivered,3,Late preparation of order,263.91,Cash,36.66,0.19,Zone 4,verified
+941,243,100005,100245,91,04-10-2024 09:27,04-10-2024 10:25,Delivered,1,Equipment issue,4506.02,Cash,49.21,0.25,Zone 1,not verified
+942,407,100356,100405,102,22-10-2024 20:28,22-10-2024 21:04,Delivered,1,Late preparation of order,3453.39,Cash,9.71,2.08,Zone 2,not verified
+943,488,100315,100171,34,07-10-2024 04:23,07-10-2024 05:47,Delivered,1,Late preparation of order,1261.44,Credit Card,15.86,4.15,Zone 3,verified
+944,205,100062,100387,35,07-10-2024 03:35,07-10-2024 04:14,Delivered,2,Accident issues,2425.78,Credit Card,6.05,1.69,Zone 1,verified
+945,79,100145,100062,4,07-10-2024 02:36,07-10-2024 03:47,Delivered,2,Late preparation of order,226.27,Cash,0.34,4.11,Zone 1,not verified
+946,85,100045,100188,82,23-10-2024 20:53,23-10-2024 22:07,Delivered,1,Equipment issue,3744.73,Cash,19.82,1.01,Zone 4,verified
+947,230,100062,100387,127,13-10-2024 02:06,13-10-2024 03:19,Delivered,1,Late preparation of order,3093.35,UPI,47.3,1.45,Zone 1,verified
+948,456,100311,100459,193,15-10-2024 23:58,16-10-2024 01:00,Delivered,1,Accident issues,3272.72,Cash,24.94,1.46,Zone 2,not verified
+949,39,100202,100011,142,31-10-2024 17:03,31-10-2024 17:44,Delivered,1,Accident issues,459.7,Cash,2.96,1.52,Zone 1,verified
+950,199,100262,100459,31,23-10-2024 23:38,24-10-2024 00:45,Delivered,2,Late preparation of order,4835.96,UPI,21.57,2.93,Zone 2,verified
+951,344,100477,100477,33,19-10-2024 21:18,19-10-2024 22:17,Delivered,0,NULL,939.31,Credit Card,9.18,4.84,Zone 4,not verified
+952,393,100047,100094,123,28-10-2024 00:11,28-10-2024 01:39,Delivered,1,Accident issues,4871.47,UPI,19.11,2.15,Zone 4,verified
+953,34,100403,100448,148,11-10-2024 06:52,11-10-2024 08:01,Delivered,2,Equipment issue,4639.26,UPI,33.4,3.51,Zone 2,not verified
+954,338,100392,100055,39,05-10-2024 10:54,05-10-2024 11:58,Delivered,2,Late preparation of order,4368.3,Cash,27.03,2.71,Zone 1,not verified
+955,148,100068,100308,162,04-10-2024 15:55,04-10-2024 16:53,Delivered,1,Accident issues,3490.54,Cash,33.32,4.66,Zone 2,not verified
+956,290,100387,100387,127,03-10-2024 04:09,03-10-2024 05:08,Delivered,0,NULL,1093.24,UPI,18.35,1.67,Zone 1,not verified
+957,319,100047,100334,14,22-10-2024 23:56,23-10-2024 01:13,Delivered,3,Late preparation of order,4037.41,Credit Card,46.05,1.98,Zone 4,verified
+958,274,100076,100030,61,07-10-2024 07:30,07-10-2024 08:38,Delivered,3,Late preparation of order,3198.45,Credit Card,25.24,1.84,Zone 3,not verified
+959,383,100030,100030,104,29-10-2024 07:49,29-10-2024 09:10,Delivered,0,NULL,1397.13,UPI,15.33,0.11,Zone 3,not verified
+960,333,100500,100308,110,06-10-2024 12:44,06-10-2024 13:52,Delivered,3,Accident issues,3369.02,UPI,17.04,0.63,Zone 2,verified
+961,113,100180,100371,170,15-10-2024 21:03,15-10-2024 22:22,Delivered,1,Late preparation of order,91.33,Cash,36.48,2.07,Zone 3,not verified
+962,421,100262,100262,119,22-10-2024 19:09,22-10-2024 19:52,Delivered,0,NULL,4899.19,Cash,23.57,0.16,Zone 2,not verified
+963,126,100080,100368,181,05-10-2024 11:37,05-10-2024 12:11,Delivered,2,Late preparation of order,4085.58,Credit Card,8.88,1.83,Zone 3,verified
+964,263,100262,100068,126,14-10-2024 18:55,14-10-2024 19:59,Delivered,2,Accident issues,36.24,Cash,24.98,1.02,Zone 2,verified
+965,404,100182,100182,43,09-10-2024 06:10,09-10-2024 07:20,Delivered,0,NULL,4971.45,UPI,13.43,3.51,Zone 4,not verified
+966,351,100405,100356,120,23-10-2024 17:44,23-10-2024 18:25,Delivered,3,Late preparation of order,2196.81,UPI,7.77,0.54,Zone 2,not verified
+967,289,100180,100180,170,24-10-2024 00:35,24-10-2024 01:05,Delivered,0,NULL,1409.76,Credit Card,35.9,1.36,Zone 3,not verified
+968,144,100030,100127,99,03-10-2024 10:11,03-10-2024 11:33,Delivered,2,Accident issues,1702.12,Cash,28.56,4.98,Zone 3,not verified
+969,29,100387,100387,98,12-10-2024 04:49,12-10-2024 05:46,Delivered,0,NULL,3744.17,Cash,45.88,0.19,Zone 1,not verified
+970,417,100068,100262,3,27-10-2024 19:13,27-10-2024 19:56,Delivered,2,Equipment issue,3603.4,Cash,24.64,3.39,Zone 2,not verified
+971,108,100467,100467,1,15-10-2024 19:38,15-10-2024 20:21,Delivered,0,NULL,576.12,UPI,45.75,2.34,Zone 3,not verified
+972,292,100303,100303,119,14-10-2024 05:03,14-10-2024 05:41,Delivered,0,NULL,3835.32,UPI,48.67,0.72,Zone 2,not verified
+973,39,100275,100133,160,21-10-2024 00:37,21-10-2024 01:41,Delivered,1,Accident issues,2921.18,Cash,42.49,3.05,Zone 3,verified
+974,436,100308,100449,56,01-10-2024 11:36,01-10-2024 12:16,Delivered,2,Accident issues,3974.1,Credit Card,38.54,2.45,Zone 2,not verified
+975,417,100423,100375,83,19-10-2024 13:08,19-10-2024 14:11,Delivered,1,Late preparation of order,1880.21,Cash,32.29,4.79,Zone 4,not verified
+976,174,100308,100403,3,07-10-2024 11:45,07-10-2024 12:32,Delivered,1,Late preparation of order,81.02,Cash,27.39,2.73,Zone 2,not verified
+977,150,100339,100387,48,14-10-2024 05:11,14-10-2024 05:43,Delivered,2,Late preparation of order,1449.72,Cash,30.02,1.6,Zone 1,not verified
+978,363,100030,100076,194,25-10-2024 08:26,25-10-2024 09:25,Delivered,1,Accident issues,737.01,Cash,38.19,2.6,Zone 3,verified
+979,449,100080,100080,200,21-10-2024 14:24,21-10-2024 15:18,Delivered,0,NULL,3111.28,Credit Card,25.59,1.02,Zone 3,not verified
+980,294,100308,100068,119,01-10-2024 15:18,01-10-2024 16:16,Delivered,2,Late preparation of order,1618.41,Cash,30.5,2.7,Zone 2,not verified
+981,143,100262,100262,44,14-10-2024 22:12,14-10-2024 23:13,Delivered,0,NULL,3148.02,Credit Card,39.15,0.26,Zone 2,not verified
+982,63,100030,100030,196,28-10-2024 07:34,28-10-2024 08:52,Delivered,0,NULL,1845.69,UPI,13.01,4.05,Zone 3,not verified
+983,109,100086,100047,38,02-10-2024 04:03,02-10-2024 04:56,Delivered,1,Late preparation of order,582.25,Cash,9.55,0.91,Zone 4,not verified
+984,473,100449,100403,159,22-10-2024 07:05,22-10-2024 07:47,Delivered,3,Accident issues,3730.42,Credit Card,26.1,3.04,Zone 2,verified
+985,256,100127,100030,54,21-10-2024 10:23,21-10-2024 11:03,Delivered,2,Equipment issue,3215.6,Cash,0.62,0.3,Zone 3,verified
+986,145,100068,100308,180,13-10-2024 14:51,13-10-2024 15:44,Delivered,3,Equipment issue,1204.28,Credit Card,35.41,4.98,Zone 2,verified
+987,183,100384,100373,27,15-10-2024 03:47,15-10-2024 04:34,Delivered,3,Accident issues,2817.24,Cash,33.32,2.63,Zone 4,verified
+988,257,100377,100471,149,27-10-2024 15:34,27-10-2024 16:48,Delivered,1,Accident issues,3625.16,UPI,48.54,1.12,Zone 4,not verified
+989,150,100477,100047,116,07-10-2024 00:05,07-10-2024 00:48,Delivered,3,Accident issues,1132,Credit Card,45.96,0.84,Zone 4,not verified
+990,189,100127,100127,178,31-10-2024 09:04,31-10-2024 10:00,Delivered,0,NULL,1753.26,UPI,25.36,2.12,Zone 3,not verified
+991,39,100140,100094,40,31-10-2024 21:50,31-10-2024 22:35,Delivered,1,Accident issues,870.61,Credit Card,18.14,1,Zone 4,not verified
+992,413,100423,100375,14,30-10-2024 10:53,30-10-2024 11:44,Delivered,3,Late preparation of order,50.45,Credit Card,40.32,2.44,Zone 4,verified
+993,266,100145,100110,190,06-10-2024 01:42,06-10-2024 02:56,Delivered,1,Equipment issue,3033.11,Credit Card,28,1.26,Zone 1,not verified
+994,132,100449,100449,188,11-10-2024 09:16,11-10-2024 10:10,Delivered,0,NULL,393.83,Cash,37.07,0.6,Zone 2,verified
+995,5,100039,100182,176,25-10-2024 09:06,25-10-2024 10:14,Delivered,1,Equipment issue,1389.62,Credit Card,32.49,4.53,Zone 4,not verified
+996,442,100188,100377,43,21-10-2024 18:01,21-10-2024 19:05,Delivered,3,Accident issues,2847.06,Credit Card,25.11,4.32,Zone 4,not verified
+997,139,100441,100245,165,31-10-2024 12:10,31-10-2024 12:58,Delivered,2,Equipment issue,1945.86,Credit Card,31.42,3.92,Zone 1,not verified
+998,40,100368,100030,197,08-10-2024 11:21,08-10-2024 12:25,Delivered,3,Accident issues,2741.42,UPI,12.25,1.13,Zone 3,not verified
+999,276,100368,100176,1,13-10-2024 13:01,13-10-2024 13:46,Pending,3,Late preparation of order,1507.29,Cash,16.15,4.89,Zone 3,verified
+1000,264,100094,100094,27,23-10-2024 23:20,24-10-2024 00:01,Pending,0,NULL,3347.93,Credit Card,0.78,1.47,Zone 4,verified
+1001,422,100275,100371,52,08-10-2024 22:55,08-10-2024 23:43,Delivered,2,Equipment issue,4195.36,Credit Card,49.49,4.84,Zone 3,not verified
+1002,277,100086,100373,17,06-10-2024 04:03,06-10-2024 05:03,Pending,3,Late preparation of order,912.36,Credit Card,29.43,3.73,Zone 4,verified
+1003,48,100311,100358,124,26-10-2024 00:26,26-10-2024 01:21,Delivered,1,Equipment issue,1559.57,Cash,22.27,0.71,Zone 2,verified
+1004,460,100371,100179,106,10-10-2024 22:21,10-10-2024 23:23,Delivered,3,Accident issues,1325.15,Cash,41.57,3.53,Zone 3,not verified
+1005,333,100005,100340,152,20-10-2024 08:58,20-10-2024 10:15,Pending,2,Late preparation of order,804.96,Cash,30.58,4.69,Zone 1,verified
+1006,418,100368,100176,144,18-10-2024 14:52,18-10-2024 16:00,Delivered,2,Accident issues,3340.63,UPI,18.4,4.28,Zone 3,not verified
+1007,259,100448,100303,124,06-10-2024 05:39,06-10-2024 07:09,Pending,2,Late preparation of order,4808.16,UPI,43.37,4.32,Zone 2,verified
+1008,409,100371,100035,177,01-10-2024 18:53,01-10-2024 20:16,Pending,2,Late preparation of order,2948.21,UPI,16.05,4.27,Zone 3,not verified
+1009,190,100377,100329,33,10-10-2024 17:01,10-10-2024 17:41,Pending,2,Late preparation of order,660.93,Credit Card,46.57,1.42,Zone 4,not verified
+1010,234,100045,100477,26,01-10-2024 19:44,01-10-2024 21:03,Pending,1,Late preparation of order,1055.23,Credit Card,37.74,2.99,Zone 4,verified
+1011,496,100315,100180,104,15-10-2024 02:30,15-10-2024 03:25,Pending,2,Late preparation of order,2109.96,UPI,10.65,4.43,Zone 3,verified
+1012,489,100275,100275,16,07-10-2024 19:52,07-10-2024 21:22,Pending,0,NULL,1353.7,UPI,49.51,4.28,Zone 3,verified
+1013,334,100387,100145,37,16-10-2024 02:21,16-10-2024 02:57,Pending,2,Late preparation of order,2157.67,Credit Card,20.09,1,Zone 1,not verified
+1014,215,100180,100180,128,19-10-2024 00:10,19-10-2024 00:41,Delivered,0,NULL,3618.72,Cash,15.66,0.07,Zone 3,verified
+1015,255,100375,100423,77,21-10-2024 12:03,21-10-2024 13:18,Delivered,1,Equipment issue,966.04,UPI,40.13,4.21,Zone 4,not verified
+1016,4,100179,100179,52,14-10-2024 19:03,14-10-2024 20:02,Delivered,0,NULL,2428.28,UPI,6.06,1.37,Zone 3,not verified
+1017,169,100371,100467,5,24-10-2024 18:11,24-10-2024 19:04,Pending,2,Late preparation of order,3320.5,Cash,42.38,1.53,Zone 3,verified
+1018,401,100030,100076,187,10-10-2024 08:09,10-10-2024 08:53,Pending,2,Late preparation of order,540.59,Cash,36.05,3.44,Zone 3,verified
+1019,223,100405,100405,103,18-10-2024 22:23,18-10-2024 23:27,Delivered,0,NULL,2793.61,Credit Card,15.44,4.77,Zone 2,not verified
+1020,80,100039,100182,117,28-10-2024 08:38,28-10-2024 09:15,Pending,2,Late preparation of order,3204.11,Cash,40.65,2.34,Zone 4,verified
+1021,417,100467,100322,99,10-10-2024 15:35,10-10-2024 16:34,Pending,1,Late preparation of order,3848.42,Credit Card,8.31,3.9,Zone 3,not verified
+1022,185,100467,100467,34,11-10-2024 15:02,11-10-2024 16:25,Delivered,0,NULL,2772.84,Credit Card,21.79,2.25,Zone 3,verified
+1023,297,100500,100449,180,22-10-2024 09:10,22-10-2024 10:25,Pending,1,Late preparation of order,3489.21,UPI,41.36,4.87,Zone 2,verified
+1024,390,100086,100373,33,23-10-2024 04:39,23-10-2024 05:45,Pending,1,Late preparation of order,2019.72,Cash,15.62,3.05,Zone 4,verified
+1025,464,100303,100459,62,18-10-2024 02:32,18-10-2024 03:15,Pending,2,Late preparation of order,317.83,UPI,38.86,4.56,Zone 2,verified
+1026,398,100076,100076,8,21-10-2024 09:42,21-10-2024 10:44,Pending,0,NULL,4846.35,UPI,4.43,2.91,Zone 3,verified
+1027,184,100110,100110,81,12-10-2024 21:37,12-10-2024 22:40,Pending,0,NULL,4985.4,Credit Card,49.47,3.05,Zone 1,not verified
+1028,312,100176,100176,173,17-10-2024 09:39,17-10-2024 11:04,Pending,0,NULL,3036.5,Credit Card,22.16,0.19,Zone 3,verified
+1029,302,100477,100477,33,26-10-2024 22:31,26-10-2024 23:51,Pending,0,NULL,1759.66,UPI,15.16,0.15,Zone 4,verified
+1030,326,100303,100207,13,05-10-2024 03:55,05-10-2024 04:36,Pending,3,Late preparation of order,1590.71,Credit Card,3.96,2.73,Zone 2,verified
+1031,382,100403,100403,179,06-10-2024 06:45,06-10-2024 07:27,Delivered,0,NULL,1350.39,Credit Card,44.49,4.18,Zone 2,verified
+1032,438,100315,100133,51,19-10-2024 01:52,19-10-2024 02:25,Delivered,1,Equipment issue,2463.04,Cash,48.22,1.73,Zone 3,verified
+1033,43,100356,100068,84,30-10-2024 17:42,30-10-2024 19:11,Delivered,2,Equipment issue,2815.64,Cash,23.35,3.61,Zone 2,verified
+1034,92,100308,100452,102,09-10-2024 14:16,09-10-2024 15:28,Delivered,1,Equipment issue,2664.93,UPI,6.12,0.06,Zone 2,verified
+1035,488,100356,100405,56,17-10-2024 16:36,17-10-2024 17:27,Pending,3,Late preparation of order,1127.86,Credit Card,24.57,3.42,Zone 2,verified
+1036,253,100459,100358,119,06-10-2024 02:11,06-10-2024 03:06,Delivered,3,Equipment issue,1241.1,Cash,45.09,1,Zone 2,not verified
+1037,443,100245,100340,190,10-10-2024 09:07,10-10-2024 09:50,Pending,1,Late preparation of order,1663.66,UPI,49.8,3.27,Zone 1,verified
+1038,262,100303,100303,110,13-10-2024 04:31,13-10-2024 05:08,Pending,0,NULL,2442.69,UPI,26.35,4.12,Zone 2,verified
+1039,344,100140,100477,2,20-10-2024 21:01,20-10-2024 21:39,Delivered,1,Equipment issue,2035.93,Credit Card,49.62,1.16,Zone 4,not verified
+1040,420,100412,100171,129,08-10-2024 05:43,08-10-2024 06:33,Pending,3,Late preparation of order,3426.12,Cash,38,0.66,Zone 3,verified
+1041,21,100471,100039,184,12-10-2024 12:41,12-10-2024 14:01,Pending,3,Late preparation of order,771.29,Credit Card,4.39,3.94,Zone 4,verified
+1042,153,100062,100062,75,10-10-2024 02:58,10-10-2024 03:57,Delivered,0,NULL,2197.84,Credit Card,32.33,3.6,Zone 1,not verified
+1043,222,100045,100477,26,02-10-2024 23:37,03-10-2024 00:32,Delivered,3,Late preparation of order,3410.78,Cash,21.19,0.5,Zone 4,verified
+1044,93,100329,100329,167,25-10-2024 15:08,25-10-2024 16:03,Delivered,0,NULL,651.12,UPI,13.31,0.36,Zone 4,not verified
+1045,453,100356,100452,110,15-10-2024 17:00,15-10-2024 18:03,Pending,1,Late preparation of order,3674,Credit Card,5.43,0.1,Zone 2,not verified
+1046,373,100086,100373,83,01-10-2024 03:34,01-10-2024 04:10,Delivered,2,Equipment issue,4388.37,Credit Card,3.22,2.12,Zone 4,verified
+1047,325,100068,100452,88,01-10-2024 14:41,01-10-2024 16:09,Pending,2,Late preparation of order,1055.15,Credit Card,48.59,2.14,Zone 2,not verified
+1048,126,100334,100384,2,09-10-2024 00:17,09-10-2024 01:38,Pending,3,Late preparation of order,4339.06,UPI,13.37,4.72,Zone 4,verified
+1049,317,100358,100262,126,10-10-2024 20:43,10-10-2024 21:56,Pending,2,Late preparation of order,4121.82,Credit Card,16.63,3.34,Zone 2,verified
+1050,362,100188,100094,171,28-10-2024 22:09,28-10-2024 22:51,Pending,2,Late preparation of order,3374.34,Cash,12.57,0.94,Zone 4,verified
+1051,92,100035,100035,8,06-10-2024 18:15,06-10-2024 19:26,Delivered,0,NULL,22.05,Cash,38.24,2.46,Zone 3,not verified
+1052,329,100314,100314,179,15-10-2024 23:27,16-10-2024 00:26,Pending,0,NULL,911.89,Credit Card,24.89,0.25,Zone 2,not verified
+1053,119,100180,100371,129,16-10-2024 22:21,16-10-2024 23:31,Pending,2,Late preparation of order,3325.85,Cash,48.87,3.48,Zone 3,not verified
+1054,332,100127,100176,108,20-10-2024 10:17,20-10-2024 11:42,Pending,2,Late preparation of order,1138.52,Cash,1.69,4.13,Zone 3,not verified
+1055,341,100182,100182,97,18-10-2024 08:11,18-10-2024 09:23,Delivered,0,NULL,516.18,Cash,46.78,1.29,Zone 4,not verified
+1056,133,100375,100039,33,21-10-2024 11:11,21-10-2024 11:58,Pending,1,Late preparation of order,3043.88,UPI,16.88,0.58,Zone 4,verified
+1057,363,100011,100153,81,28-10-2024 17:20,28-10-2024 18:17,Pending,3,Late preparation of order,941.24,UPI,16.8,4.75,Zone 1,verified
+1058,127,100459,100314,114,31-10-2024 00:24,31-10-2024 01:45,Pending,1,Late preparation of order,2102.24,Cash,13.82,0.08,Zone 2,not verified
+1059,119,100448,100303,64,12-10-2024 04:47,12-10-2024 05:54,Pending,2,Late preparation of order,699.47,UPI,20.21,2.18,Zone 2,not verified
+1060,308,100179,100275,61,28-10-2024 19:17,28-10-2024 19:58,Pending,2,Late preparation of order,2139.04,Credit Card,45.36,2.9,Zone 3,not verified
+1061,419,100176,100030,173,08-10-2024 10:00,08-10-2024 11:19,Pending,1,Late preparation of order,2683.75,UPI,9.07,4.79,Zone 3,not verified
+1062,406,100045,100045,15,25-10-2024 01:17,25-10-2024 01:59,Pending,0,NULL,732.69,Credit Card,30.29,0.51,Zone 4,not verified
+1063,101,100086,100182,33,13-10-2024 07:04,13-10-2024 08:18,Pending,2,Late preparation of order,243.21,Credit Card,6.49,4.84,Zone 4,verified
+1064,212,100005,100005,130,23-10-2024 09:13,23-10-2024 10:04,Pending,0,NULL,3506.68,Cash,39.44,1.46,Zone 1,verified
+1065,102,100452,100452,180,27-10-2024 13:08,27-10-2024 14:09,Pending,0,NULL,1682.54,UPI,2.38,1.66,Zone 2,not verified
+1066,295,100371,100371,113,16-10-2024 18:12,16-10-2024 19:10,Pending,0,NULL,4023.82,Cash,16.37,3.47,Zone 3,not verified
+1067,406,100180,100315,99,01-10-2024 02:53,01-10-2024 03:51,Pending,3,Late preparation of order,785.37,UPI,6.48,4.15,Zone 3,not verified
+1068,132,100368,100080,155,17-10-2024 12:49,17-10-2024 13:29,Delivered,2,Late preparation of order,1895.41,UPI,24.04,4.16,Zone 3,not verified
+1069,307,100055,100055,198,24-10-2024 14:54,24-10-2024 15:29,Pending,0,NULL,1184.9,Credit Card,14.02,1.72,Zone 1,not verified
+1070,97,100133,100133,51,14-10-2024 23:31,15-10-2024 00:34,Pending,0,NULL,2176.08,Credit Card,34.95,4.82,Zone 3,verified
+1071,352,100300,100395,37,29-10-2024 18:04,29-10-2024 19:21,Delivered,2,Accident issues,4015.32,Cash,13.06,4.89,Zone 1,verified
+1072,109,100412,100076,99,07-10-2024 08:48,07-10-2024 10:08,Pending,2,Late preparation of order,1032.6,Cash,0.62,1.61,Zone 3,not verified
+1073,369,100452,100308,109,22-10-2024 13:05,22-10-2024 13:38,Pending,2,Late preparation of order,4363.36,Cash,43.81,3.66,Zone 2,verified
+1074,143,100405,100405,49,10-10-2024 16:47,10-10-2024 18:16,Pending,0,NULL,305.18,Credit Card,47.12,3,Zone 2,verified
+1075,246,100377,100140,97,09-10-2024 19:25,09-10-2024 20:43,Delivered,2,Equipment issue,4174.17,Credit Card,11.98,2.94,Zone 4,verified
+1076,240,100314,100207,109,06-10-2024 03:42,06-10-2024 04:19,Pending,3,Late preparation of order,2807.47,Cash,1.97,3.19,Zone 2,verified
+1077,252,100202,100441,48,21-10-2024 16:25,21-10-2024 17:26,Pending,3,Late preparation of order,1381.01,Cash,30.8,0.73,Zone 1,not verified
+1078,173,100140,100477,43,27-10-2024 19:55,27-10-2024 21:19,Delivered,1,Accident issues,2658.95,Credit Card,37.46,4.93,Zone 4,not verified
+1079,315,100467,100368,118,12-10-2024 15:32,12-10-2024 16:26,Delivered,1,Equipment issue,3774.85,Credit Card,10.28,3.9,Zone 3,verified
+1080,465,100179,100371,1,10-10-2024 19:04,10-10-2024 19:54,Pending,2,Late preparation of order,4794.52,UPI,21.77,3.3,Zone 3,not verified
+1081,61,100188,100377,28,29-10-2024 17:53,29-10-2024 18:35,Delivered,3,Accident issues,4010.5,Credit Card,4.43,2.59,Zone 4,verified
+1082,267,100206,100447,125,07-10-2024 00:39,07-10-2024 01:56,Delivered,1,Late preparation of order,3252.04,Credit Card,33.44,0.63,Zone 1,verified
+1083,209,100377,100329,43,10-10-2024 15:31,10-10-2024 16:03,Pending,3,Late preparation of order,2664.12,Credit Card,12.21,4.56,Zone 4,not verified
+1084,118,100423,100375,115,29-10-2024 10:01,29-10-2024 11:19,Delivered,1,Equipment issue,3089.75,UPI,20.05,3.45,Zone 4,verified
+1085,358,100045,100045,171,30-10-2024 19:51,30-10-2024 20:25,Pending,0,NULL,3233.54,UPI,44.79,2.27,Zone 4,verified
+1086,5,100340,100340,139,20-10-2024 06:13,20-10-2024 07:11,Pending,0,NULL,4737,Credit Card,29.17,2.71,Zone 1,not verified
+1087,103,100329,100471,25,10-10-2024 17:08,10-10-2024 17:56,Delivered,1,Equipment issue,2348.72,Credit Card,6.11,0.44,Zone 4,not verified
+1088,411,100322,100322,51,02-10-2024 13:41,02-10-2024 14:11,Delivered,0,NULL,1640.89,Credit Card,4.22,4.5,Zone 3,verified
+1089,399,100245,100441,81,17-10-2024 12:33,17-10-2024 13:27,Pending,1,Late preparation of order,104.51,UPI,41.66,1.78,Zone 1,verified
+1090,382,100206,100300,46,17-10-2024 23:17,18-10-2024 00:27,Delivered,3,Late preparation of order,2115.41,UPI,47.79,2.98,Zone 1,not verified
+1091,300,100324,100180,173,23-10-2024 21:10,23-10-2024 22:38,Delivered,3,Late preparation of order,1270.08,Cash,35.9,3.82,Zone 3,not verified
+1092,226,100387,100387,95,15-10-2024 04:17,15-10-2024 05:31,Pending,0,NULL,456.94,UPI,32.22,0.36,Zone 1,verified
+1093,6,100094,100094,43,15-10-2024 22:25,15-10-2024 23:06,Pending,0,NULL,4322.58,UPI,4.49,2.86,Zone 4,verified
+1094,399,100356,100405,42,23-10-2024 18:04,23-10-2024 19:29,Delivered,3,Accident issues,64.32,Cash,23.31,4.52,Zone 2,not verified
+1095,430,100449,100403,69,09-10-2024 08:17,09-10-2024 09:06,Pending,3,Late preparation of order,2716.24,UPI,14.35,0.58,Zone 2,not verified
+1096,26,100459,100358,162,11-10-2024 00:08,11-10-2024 01:06,Delivered,1,Accident issues,1752.24,Cash,38.32,4.93,Zone 2,verified
+1097,275,100275,100371,200,28-10-2024 21:48,28-10-2024 22:34,Pending,1,Late preparation of order,4820.33,UPI,49.56,2.73,Zone 3,verified
+1098,241,100477,100188,76,18-10-2024 19:59,18-10-2024 20:54,Pending,1,Late preparation of order,3080.98,Cash,9.97,2.67,Zone 4,not verified
+1099,143,100311,100314,64,30-10-2024 00:18,30-10-2024 01:00,Pending,1,Late preparation of order,1397.3,Credit Card,33.47,3.46,Zone 2,not verified
+1100,344,100459,100314,133,05-10-2024 02:13,05-10-2024 03:32,Pending,1,Late preparation of order,547.77,UPI,2.24,0.58,Zone 2,verified
+1101,482,100334,100047,14,02-10-2024 01:00,02-10-2024 01:32,Pending,2,Late preparation of order,717.44,Cash,27.47,1.75,Zone 4,verified
+1102,19,100471,100039,33,18-10-2024 11:52,18-10-2024 13:08,Delivered,3,Accident issues,886.48,UPI,26.7,1.05,Zone 4,verified
+1103,283,100339,100387,154,08-10-2024 04:21,08-10-2024 05:48,Pending,3,Late preparation of order,3990.61,Cash,9.63,2.94,Zone 1,not verified
+1104,440,100334,100045,199,26-10-2024 01:29,26-10-2024 02:27,Pending,2,Late preparation of order,4675.9,Cash,35.32,2,Zone 4,not verified
+1105,489,100039,100182,76,07-10-2024 08:21,07-10-2024 08:57,Pending,1,Late preparation of order,2172.64,Credit Card,22.15,3.26,Zone 4,verified
+1106,79,100055,100340,146,14-10-2024 10:09,14-10-2024 11:13,Pending,1,Late preparation of order,2130.95,Credit Card,26.27,3.55,Zone 1,not verified
+1107,404,100182,100039,25,07-10-2024 08:35,07-10-2024 09:12,Pending,1,Late preparation of order,1773.86,UPI,41.92,1.95,Zone 4,not verified
+1108,1,100035,100371,104,16-10-2024 17:58,16-10-2024 18:53,Delivered,1,Accident issues,2816.2,Cash,6.28,0.14,Zone 3,verified
+1109,443,100308,100449,109,16-10-2024 11:14,16-10-2024 11:44,Pending,2,Late preparation of order,947.86,Cash,14.54,3.74,Zone 2,verified
+1110,78,100153,100202,183,12-10-2024 17:43,12-10-2024 19:03,Pending,1,Late preparation of order,4850.84,Cash,15.45,4.52,Zone 1,not verified
+1111,292,100412,100412,108,27-10-2024 05:27,27-10-2024 05:59,Pending,0,NULL,1549.16,Cash,37.99,3.4,Zone 3,verified
+1112,134,100110,100206,7,27-10-2024 20:21,27-10-2024 21:22,Pending,3,Late preparation of order,678.72,UPI,6.32,1.79,Zone 1,verified
+1113,55,100140,100188,149,28-10-2024 21:15,28-10-2024 22:35,Pending,2,Late preparation of order,1669.47,Cash,15.69,3.34,Zone 4,verified
+1114,104,100447,100447,153,17-10-2024 01:17,17-10-2024 02:22,Delivered,0,NULL,2125.02,UPI,8.18,4.18,Zone 1,not verified
+1115,320,100176,100412,173,12-10-2024 09:03,12-10-2024 09:43,Delivered,1,Accident issues,423.66,Cash,32.38,2.87,Zone 3,not verified
+1116,366,100324,100275,32,28-10-2024 21:09,28-10-2024 21:55,Pending,1,Late preparation of order,2024.73,UPI,7.02,3.43,Zone 3,not verified
+1117,215,100086,100373,116,04-10-2024 04:49,04-10-2024 05:54,Delivered,3,Late preparation of order,246.55,UPI,13.45,4.43,Zone 4,verified
+1118,431,100086,100182,33,07-10-2024 07:02,07-10-2024 07:40,Pending,1,Late preparation of order,396.92,Cash,20.68,4.01,Zone 4,verified
+1119,100,100110,100110,198,31-10-2024 20:17,31-10-2024 21:45,Pending,0,NULL,2138.89,Cash,31.41,1.4,Zone 1,verified
+1120,155,100182,100086,96,05-10-2024 07:03,05-10-2024 08:05,Pending,1,Late preparation of order,2762.77,UPI,46.78,1.89,Zone 4,verified
+1121,452,100068,100452,29,21-10-2024 15:01,21-10-2024 16:20,Pending,3,Late preparation of order,4223.6,UPI,30.09,3.17,Zone 2,not verified
+1122,114,100086,100182,23,04-10-2024 06:14,04-10-2024 06:53,Pending,2,Late preparation of order,3991.18,Credit Card,20.66,1.35,Zone 4,not verified
+1123,408,100405,100405,193,17-10-2024 18:20,17-10-2024 19:08,Pending,0,NULL,4630,Credit Card,20.54,3.8,Zone 2,verified
+1124,259,100368,100368,86,26-10-2024 11:30,26-10-2024 12:30,Pending,0,NULL,4308.17,Cash,11.87,0.4,Zone 3,verified
+1125,448,100133,100324,118,29-10-2024 00:48,29-10-2024 01:33,Delivered,3,Accident issues,4484.25,UPI,13.79,2.44,Zone 3,not verified
+1126,178,100447,100447,6,06-10-2024 22:06,06-10-2024 23:28,Delivered,0,NULL,853.89,Cash,22.86,2.3,Zone 1,verified
+1127,333,100477,100140,43,11-10-2024 21:20,11-10-2024 22:18,Delivered,1,Equipment issue,3621.41,Credit Card,45.82,0.22,Zone 4,verified
+1128,487,100377,100377,161,20-10-2024 17:10,20-10-2024 17:58,Delivered,0,NULL,96.13,Credit Card,43.03,4.73,Zone 4,not verified
+1129,8,100094,100334,176,16-10-2024 21:40,Null,Cancelled,2,Accident issues,4159.58,UPI,49.9,4.49,Zone 4,not verified
+1130,134,100140,100188,96,17-10-2024 18:46,Null,Cancelled,2,Accident issues,1021.76,UPI,3.34,4.65,Zone 4,not verified
+1131,399,100110,100110,21,04-10-2024 20:24,Null,Cancelled,0,NULL,4276.13,Cash,42.13,2,Zone 1,not verified
+1132,62,100062,100145,153,07-10-2024 01:24,07-10-2024 02:14,Pending,2,Late preparation of order,178.75,UPI,39.84,4.34,Zone 1,verified
+1133,100,100358,100207,3,26-10-2024 01:21,26-10-2024 02:14,Pending,3,Late preparation of order,1829.18,Cash,27.2,3.77,Zone 2,verified
+1134,476,100094,100045,11,13-10-2024 23:14,Null,Cancelled,3,Accident issues,4617.73,Cash,11.51,0.04,Zone 4,not verified
+1135,178,100117,100262,44,03-10-2024 18:48,Null,Cancelled,3,Accident issues,4237.09,Credit Card,36.95,2.09,Zone 2,not verified
+1136,179,100403,100308,93,21-10-2024 10:50,21-10-2024 11:32,Pending,3,Late preparation of order,3942.72,Cash,40.13,2.28,Zone 2,not verified
+1137,143,100423,100423,25,06-10-2024 11:16,Null,Cancelled,0,NULL,3696.76,Credit Card,10.33,4.63,Zone 4,not verified
+1138,185,100356,100405,134,31-10-2024 18:09,Null,Cancelled,1,Accident issues,4616.75,Cash,38.12,0.17,Zone 2,not verified
+1139,197,100471,100471,2,11-10-2024 14:04,Null,Cancelled,0,NULL,704.53,Cash,17.5,3.92,Zone 4,not verified
+1140,132,100449,100448,41,30-10-2024 07:01,Null,Cancelled,1,Vendor closed,3634,Credit Card,6.02,2.31,Zone 2,not verified
+1141,130,100127,100076,187,18-10-2024 09:19,18-10-2024 10:12,Pending,2,Late preparation of order,322.77,Credit Card,33.74,3.21,Zone 3,not verified
+1142,242,100080,100368,106,29-10-2024 16:16,29-10-2024 17:20,Pending,1,Late preparation of order,3723.71,Credit Card,6.27,4.56,Zone 3,verified
+1143,140,100300,100300,190,12-10-2024 19:00,12-10-2024 20:24,Delivered,0,NULL,1575.58,Cash,7.1,3.61,Zone 1,verified
+1144,401,100371,100371,32,04-10-2024 17:01,Null,Cancelled,0,NULL,2824.37,UPI,8.06,3.07,Zone 3,not verified
+1145,479,100467,100368,160,26-10-2024 15:34,26-10-2024 16:36,Pending,3,Late preparation of order,198.71,UPI,28.23,1.8,Zone 3,not verified
+1146,458,100275,100324,178,17-10-2024 00:48,17-10-2024 01:33,Pending,1,Late preparation of order,1823.07,Credit Card,17.09,3.11,Zone 3,not verified
+1147,116,100262,100405,180,26-10-2024 18:53,26-10-2024 19:35,Pending,3,Late preparation of order,4072.22,UPI,4.25,1.35,Zone 2,not verified
+1148,459,100395,100206,198,18-10-2024 21:53,18-10-2024 23:09,Pending,1,Late preparation of order,882.65,Credit Card,7.07,2.1,Zone 1,verified
+1149,477,100110,100110,125,07-10-2024 01:59,07-10-2024 03:04,Pending,0,NULL,2733.63,UPI,45,3.32,Zone 1,not verified
+1150,224,100356,100405,114,15-10-2024 18:29,15-10-2024 19:26,Pending,1,Late preparation of order,26.33,UPI,7.93,2.87,Zone 2,verified
+1151,432,100117,100117,180,22-10-2024 00:19,22-10-2024 01:42,Delivered,0,NULL,1340.68,Cash,19.27,4.26,Zone 2,not verified
+1152,390,100375,100182,132,11-10-2024 10:09,11-10-2024 11:16,Delivered,3,Equipment issue,624.14,Cash,38.19,0.28,Zone 4,not verified
+1153,374,100076,100412,118,28-10-2024 07:26,28-10-2024 07:56,Delivered,1,Accident issues,3185.95,Credit Card,4.47,0.44,Zone 3,not verified
+1154,132,100262,100262,110,15-10-2024 23:12,Null,Cancelled,0,NULL,4742.09,UPI,22.56,0.68,Zone 2,not verified
+1155,298,100403,100403,126,16-10-2024 06:43,Null,Cancelled,0,NULL,4111.84,UPI,30.23,1.39,Zone 2,not verified
+1156,19,100405,100068,134,24-10-2024 18:26,24-10-2024 19:14,Delivered,2,Accident issues,4871.11,UPI,21.52,0.11,Zone 2,not verified
+1157,344,100176,100127,106,21-10-2024 10:26,21-10-2024 10:56,Pending,1,Late preparation of order,4885.68,Cash,4.46,1.19,Zone 3,verified
+1158,406,100062,100300,136,04-10-2024 23:45,05-10-2024 00:30,Delivered,3,Late preparation of order,3225.61,Credit Card,30.19,0.24,Zone 1,not verified
+1159,49,100275,100467,32,06-10-2024 19:02,06-10-2024 20:11,Pending,1,Late preparation of order,979.92,UPI,36.48,4.66,Zone 3,not verified
+1160,73,100308,100308,53,08-10-2024 13:01,08-10-2024 13:39,Pending,0,NULL,4143.86,Credit Card,13.22,4.45,Zone 2,verified
+1161,290,100392,100245,48,04-10-2024 11:11,Null,Cancelled,1,Accident issues,3011.21,UPI,2.26,4.6,Zone 1,not verified
+1162,182,100206,100011,48,10-10-2024 21:27,10-10-2024 22:15,Delivered,3,Accident issues,41.16,Credit Card,23.73,2.55,Zone 1,not verified
+1163,436,100062,100206,91,12-10-2024 01:01,12-10-2024 02:27,Delivered,1,Late preparation of order,2073.77,Credit Card,11.6,1.47,Zone 1,verified
+1164,190,100322,100322,51,09-10-2024 13:00,Null,Cancelled,0,NULL,682.9,UPI,27.32,0.92,Zone 3,not verified
+1165,351,100395,100395,166,11-10-2024 18:49,Null,Cancelled,0,NULL,2417.45,UPI,40.03,4.64,Zone 1,not verified
+1166,35,100377,100471,117,22-10-2024 15:54,22-10-2024 16:32,Delivered,3,Accident issues,438.73,Credit Card,7.37,4.74,Zone 4,verified
+1167,10,100047,100047,87,29-10-2024 02:09,Null,Cancelled,0,NULL,2024.48,Cash,34.61,3.25,Zone 4,not verified
+1168,485,100329,100375,161,23-10-2024 14:47,Null,Cancelled,3,Accident issues,1833.07,UPI,29.3,4.21,Zone 4,not verified
+1169,60,100395,100300,4,12-10-2024 22:47,Null,Cancelled,1,Accident issues,2911.44,UPI,27.63,3.34,Zone 1,not verified
+1170,498,100403,100308,63,26-10-2024 11:41,Null,Cancelled,3,Accident issues,4492.07,Cash,40.7,3.69,Zone 2,not verified
+1171,176,100140,100377,132,01-10-2024 17:49,01-10-2024 19:03,Delivered,1,Late preparation of order,3786.31,UPI,43.33,4.11,Zone 4,not verified
+1172,489,100395,100300,39,07-10-2024 18:24,Null,Cancelled,3,Accident issues,3456.02,Credit Card,13.02,2.62,Zone 1,not verified
+1173,216,100005,100340,190,09-10-2024 09:22,Null,Cancelled,1,Accident issues,3441.52,Credit Card,9.71,4.2,Zone 1,not verified
+1174,180,100275,100371,197,26-10-2024 19:47,26-10-2024 20:34,Delivered,1,Equipment issue,2585.08,Cash,34.1,1.91,Zone 3,not verified
+1175,9,100368,100076,144,03-10-2024 12:23,Null,Cancelled,3,Accident issues,608.51,UPI,18.43,0.82,Zone 3,not verified
+1176,84,100206,100110,95,31-10-2024 23:34,01-11-2024 00:52,Pending,2,Late preparation of order,4143.46,Credit Card,8.61,2.3,Zone 1,verified
+1177,264,100373,100384,45,29-10-2024 01:34,29-10-2024 02:26,Pending,3,Late preparation of order,3048.53,Credit Card,18.8,4.04,Zone 4,not verified
+1178,390,100176,100127,94,10-10-2024 09:45,10-10-2024 10:35,Delivered,3,Late preparation of order,4278.08,Cash,0.65,0.3,Zone 3,verified
+1179,230,100179,100179,106,16-10-2024 19:25,16-10-2024 20:14,Pending,0,NULL,565.09,Credit Card,6.8,2.26,Zone 3,verified
+1180,438,100055,100055,111,23-10-2024 10:46,Null,Cancelled,0,NULL,1674.6,UPI,37.49,4.95,Zone 1,not verified
+1181,341,100055,100392,127,10-10-2024 11:05,10-10-2024 12:20,Pending,2,Late preparation of order,1619.69,UPI,40.82,0.75,Zone 1,not verified
+1182,28,100368,100030,155,01-10-2024 11:52,01-10-2024 12:40,Pending,2,Late preparation of order,3930.71,Credit Card,13.42,4.36,Zone 3,verified
+1183,93,100094,100334,50,03-10-2024 22:15,03-10-2024 23:30,Delivered,2,Late preparation of order,1588.71,UPI,27.24,3.94,Zone 4,verified
+1184,266,100039,100182,101,22-10-2024 08:11,22-10-2024 09:34,Pending,1,Late preparation of order,1845.52,UPI,1.6,2.25,Zone 4,not verified
+1185,88,100188,100140,79,13-10-2024 17:42,13-10-2024 19:07,Pending,2,Late preparation of order,4189.26,Credit Card,38.89,3.25,Zone 4,not verified
+1186,267,100202,100206,7,14-10-2024 21:55,Null,Cancelled,2,Accident issues,3407.73,Cash,15.01,4.01,Zone 1,not verified
+1187,483,100324,100324,178,09-10-2024 01:46,09-10-2024 02:52,Pending,0,NULL,1942.09,Cash,18.25,1.21,Zone 3,verified
+1188,11,100207,100314,193,25-10-2024 00:34,25-10-2024 01:50,Pending,2,Late preparation of order,365.48,Cash,12.89,3.38,Zone 2,not verified
+1189,463,100471,100423,11,16-10-2024 13:28,16-10-2024 14:07,Delivered,2,Equipment issue,2900.21,UPI,43.12,1.64,Zone 4,not verified
+1190,487,100315,100315,61,02-10-2024 01:30,Null,Cancelled,0,NULL,4205.34,Credit Card,20.7,2.81,Zone 3,not verified
+1191,349,100322,100176,147,12-10-2024 13:08,12-10-2024 14:03,Pending,2,Late preparation of order,2725.73,Cash,46.35,4.84,Zone 3,verified
+1192,287,100035,100035,94,09-10-2024 17:58,Null,Cancelled,0,NULL,4904.7,Credit Card,16.36,0.51,Zone 3,not verified
+1193,292,100176,100127,168,03-10-2024 12:32,Null,Cancelled,1,Accident issues,4767.05,Cash,37.28,3.25,Zone 3,not verified
+1194,279,100182,100086,17,30-10-2024 06:02,30-10-2024 06:53,Pending,1,Late preparation of order,589.4,Credit Card,36.47,4.14,Zone 4,verified
+1195,172,100145,100387,153,16-10-2024 02:00,16-10-2024 03:15,Pending,1,Late preparation of order,2489.33,UPI,6.54,2.81,Zone 1,verified
+1196,366,100412,100171,155,19-10-2024 05:43,19-10-2024 06:30,Delivered,3,Equipment issue,720.85,Credit Card,6.49,3.58,Zone 3,verified
+1197,433,100300,100206,140,07-10-2024 21:30,07-10-2024 22:54,Delivered,2,Late preparation of order,1387.27,UPI,6.16,1.88,Zone 1,not verified
+1198,395,100047,100086,115,20-10-2024 04:16,20-10-2024 04:46,Delivered,3,Equipment issue,3972.06,Cash,23.53,2.67,Zone 4,not verified
+1199,193,100062,100395,152,12-10-2024 23:13,13-10-2024 00:25,Pending,2,Late preparation of order,1603.04,Cash,13.57,0.95,Zone 1,not verified
+1200,174,100403,100449,56,04-10-2024 08:23,Null,Cancelled,1,Accident issues,1179.71,Cash,4.54,4.7,Zone 2,not verified
+1201,340,100030,100412,55,01-10-2024 08:55,01-10-2024 09:51,Pending,3,Late preparation of order,4396.75,UPI,40.59,4.96,Zone 3,verified
+1202,440,100068,100308,133,17-10-2024 14:39,Null,Cancelled,2,Accident issues,3281.52,UPI,42.75,3.38,Zone 2,not verified
+1203,20,100005,100392,39,31-10-2024 11:25,Null,Cancelled,3,Accident issues,2516.72,Credit Card,16.66,2.38,Zone 1,not verified
+1204,160,100076,100127,113,04-10-2024 09:16,04-10-2024 10:22,Delivered,1,Accident issues,4757.05,Cash,13.06,1.66,Zone 3,not verified
+1205,122,100314,100358,124,28-10-2024 23:51,29-10-2024 00:33,Pending,2,Late preparation of order,4087.93,Credit Card,40.86,4.09,Zone 2,verified
+1206,373,100145,100062,198,17-10-2024 00:14,17-10-2024 00:59,Delivered,1,Accident issues,1378.47,Cash,27.88,2.49,Zone 1,not verified
+1207,256,100395,100011,98,03-10-2024 18:05,Null,Cancelled,1,Accident issues,617.8,UPI,29.14,4.4,Zone 1,not verified
+1208,41,100387,100339,136,28-10-2024 04:52,28-10-2024 05:38,Delivered,3,Accident issues,3702.06,Credit Card,6.56,4.93,Zone 1,not verified
+1209,286,100441,100055,39,21-10-2024 13:01,21-10-2024 13:33,Pending,3,Late preparation of order,2801.3,UPI,33.99,2.97,Zone 1,verified
+1210,39,100182,100182,87,11-10-2024 08:14,Null,Cancelled,0,NULL,4743.99,Credit Card,3.3,2,Zone 4,not verified
+1211,13,100303,100459,188,10-10-2024 03:46,Null,Cancelled,2,Vendor closed,3930.35,Credit Card,39.01,1.68,Zone 2,not verified
+1212,179,100145,100145,6,25-10-2024 03:36,25-10-2024 04:41,Delivered,0,NULL,1161.9,Credit Card,42.21,2.44,Zone 1,not verified
+1213,26,100005,100340,75,05-10-2024 11:31,Null,Cancelled,1,Accident issues,3044.54,Credit Card,46.17,0.47,Zone 1,not verified
+1214,357,100133,100180,55,16-10-2024 00:42,16-10-2024 02:09,Delivered,1,Accident issues,899.15,Cash,29.8,2.25,Zone 3,not verified
+1215,13,100140,100140,43,04-10-2024 19:20,Null,Cancelled,0,NULL,58.9,Credit Card,20.1,1.82,Zone 4,not verified
+1216,56,100110,100206,35,24-10-2024 00:27,24-10-2024 01:29,Delivered,2,Late preparation of order,1959.2,Credit Card,45.11,3.98,Zone 1,not verified
+1217,440,100403,100403,133,18-10-2024 10:01,Null,Cancelled,0,NULL,1436.36,Credit Card,48.43,0.02,Zone 2,not verified
+1218,442,100133,100179,141,23-10-2024 23:56,24-10-2024 00:35,Pending,2,Late preparation of order,2172.29,Credit Card,21.06,0.02,Zone 3,not verified
+1219,362,100471,100471,149,01-10-2024 15:23,Null,Cancelled,0,NULL,3625.28,UPI,49.94,1.38,Zone 4,not verified
+1220,34,100062,100395,198,08-10-2024 22:18,08-10-2024 22:56,Delivered,3,Late preparation of order,4823.18,UPI,1.77,3.26,Zone 1,verified
+1221,356,100403,100449,188,10-10-2024 07:45,Null,Cancelled,2,Accident issues,1740.65,UPI,1.16,2.64,Zone 2,not verified
+1222,205,100133,100179,196,30-10-2024 00:44,30-10-2024 01:51,Pending,2,Late preparation of order,1733.89,UPI,11.47,2.27,Zone 3,verified
+1223,460,100339,100387,152,29-10-2024 05:27,29-10-2024 06:36,Delivered,1,Equipment issue,2749.48,UPI,44.94,4.91,Zone 1,verified
+1224,371,100145,100447,12,13-10-2024 01:45,13-10-2024 02:54,Delivered,1,Accident issues,3678.17,Cash,36.23,0.51,Zone 1,verified
+1225,107,100373,100373,17,17-10-2024 04:25,Null,Cancelled,0,NULL,2012.51,UPI,1.74,2.33,Zone 4,not verified
+1226,81,100448,100303,62,04-10-2024 04:34,04-10-2024 05:57,Pending,1,Late preparation of order,3217.67,UPI,47.17,3.11,Zone 2,not verified
+1227,23,100377,100329,172,21-10-2024 18:10,21-10-2024 18:56,Delivered,2,Equipment issue,1353.81,UPI,40.45,3.33,Zone 4,not verified
+1228,25,100133,100133,121,07-10-2024 23:03,Null,Cancelled,0,NULL,2758.14,Credit Card,23.83,4.1,Zone 3,not verified
+1229,169,100176,100176,181,27-10-2024 09:54,Null,Cancelled,0,NULL,3121.54,UPI,48.81,4.82,Zone 3,not verified
+1230,261,100403,100448,84,17-10-2024 07:19,17-10-2024 08:22,Delivered,2,Equipment issue,2879.28,Cash,19.84,0.09,Zone 2,verified
+1231,98,100449,100449,114,14-10-2024 07:38,14-10-2024 08:16,Delivered,0,NULL,2837.88,Credit Card,43.52,2.97,Zone 2,not verified
+1232,325,100448,100448,124,27-10-2024 07:05,Null,Cancelled,0,NULL,2544.53,UPI,43.29,2.48,Zone 2,not verified
+1233,111,100340,100340,146,21-10-2024 06:22,21-10-2024 07:45,Delivered,0,NULL,1782.57,Credit Card,32.05,1.21,Zone 1,verified
+1234,406,100322,100322,32,17-10-2024 14:07,17-10-2024 14:50,Pending,0,NULL,3270.01,Credit Card,36.74,0.74,Zone 3,verified
+1235,490,100467,100467,194,21-10-2024 16:48,Null,Cancelled,0,NULL,2536.96,UPI,7.91,0.18,Zone 3,not verified
+1236,339,100311,100405,134,01-10-2024 21:55,Null,Cancelled,1,Accident issues,1104.45,Credit Card,9.75,0.33,Zone 2,not verified
+1237,210,100448,100448,162,21-10-2024 08:11,Null,Cancelled,0,NULL,3178.06,Credit Card,36.85,4.91,Zone 2,not verified
+1238,367,100500,100449,53,05-10-2024 08:47,05-10-2024 09:33,Pending,2,Late preparation of order,3072.88,Cash,5.39,3.5,Zone 2,verified
+1239,432,100076,100412,187,17-10-2024 09:48,17-10-2024 10:49,Delivered,1,Accident issues,4373.12,Credit Card,23.74,2.2,Zone 3,not verified
+1240,437,100500,100500,169,28-10-2024 11:27,28-10-2024 12:28,Delivered,0,NULL,4635.01,Cash,28.68,4.2,Zone 2,verified
+1241,309,100206,100011,125,12-10-2024 21:57,12-10-2024 22:53,Delivered,2,Equipment issue,2243.41,UPI,23.62,4.34,Zone 1,not verified
+1242,118,100117,100117,63,23-10-2024 23:18,24-10-2024 00:38,Delivered,0,NULL,4896.47,Credit Card,36.88,0.13,Zone 2,verified
+1243,236,100467,100322,51,07-10-2024 15:30,07-10-2024 16:29,Pending,1,Late preparation of order,2354.65,Credit Card,37.27,1.11,Zone 3,not verified
+1244,239,100375,100423,38,28-10-2024 10:13,28-10-2024 11:22,Delivered,2,Accident issues,3961.7,UPI,35.33,1.59,Zone 4,verified
+1245,123,100117,100405,107,26-10-2024 19:07,26-10-2024 20:15,Delivered,3,Late preparation of order,3692.88,UPI,15.21,4.14,Zone 2,verified
+1246,188,100358,100314,53,13-10-2024 01:33,13-10-2024 02:10,Pending,3,Late preparation of order,569.73,Credit Card,26.53,2.88,Zone 2,verified
+1247,178,100202,100011,39,30-10-2024 19:54,Null,Cancelled,3,Accident issues,676.82,Credit Card,32.46,4.13,Zone 1,not verified
+1248,348,100030,100030,185,21-10-2024 12:29,21-10-2024 13:52,Delivered,0,NULL,1217.57,UPI,14.7,2.22,Zone 3,verified
+1249,320,100449,100449,57,06-10-2024 09:34,Null,Cancelled,0,NULL,2901.12,Cash,30.33,3.38,Zone 2,not verified
+1250,194,100324,100275,106,10-10-2024 22:02,10-10-2024 22:45,Delivered,3,Late preparation of order,219.47,Cash,36.43,2.25,Zone 3,verified
+1251,308,100308,100449,100,06-10-2024 12:07,06-10-2024 12:50,Pending,2,Late preparation of order,4147.15,UPI,44.27,1.6,Zone 2,not verified
+1252,267,100062,100062,190,23-10-2024 02:08,23-10-2024 03:10,Delivered,0,NULL,2020.07,Credit Card,31.48,3.94,Zone 1,verified
+1253,411,100339,100387,140,24-10-2024 05:19,24-10-2024 06:13,Pending,3,Late preparation of order,2565.76,Cash,42.84,2.61,Zone 1,not verified
+1254,465,100375,100375,176,05-10-2024 13:17,05-10-2024 14:02,Pending,0,NULL,2770.34,Credit Card,37.77,1.47,Zone 4,verified
+1255,304,100314,100311,93,05-10-2024 00:19,Null,Cancelled,2,Vendor closed,57.07,UPI,28.37,3.92,Zone 2,not verified
+1256,451,100080,100080,173,15-10-2024 14:26,15-10-2024 15:02,Delivered,0,NULL,397.94,Credit Card,24.2,2.09,Zone 3,verified
+1257,283,100371,100179,61,30-10-2024 19:03,30-10-2024 19:43,Delivered,1,Accident issues,1714.99,UPI,23.9,2.05,Zone 3,not verified
+1258,355,100140,100140,45,24-10-2024 18:21,24-10-2024 19:21,Delivered,0,NULL,3659.09,UPI,5.08,0.78,Zone 4,not verified
+1259,65,100117,100068,41,13-10-2024 18:38,13-10-2024 20:03,Pending,3,Late preparation of order,4448.26,Cash,17.43,4.33,Zone 2,verified
+1260,42,100471,100471,30,17-10-2024 13:09,17-10-2024 14:23,Pending,0,NULL,4909.15,UPI,38.2,3.2,Zone 4,not verified
+1261,23,100145,100447,66,11-10-2024 03:42,11-10-2024 05:02,Pending,2,Late preparation of order,4732.44,UPI,31,1.37,Zone 1,verified
+1262,129,100145,100145,137,28-10-2024 00:06,Null,Cancelled,0,NULL,4807.79,Credit Card,35.87,4.09,Zone 1,not verified
+1263,450,100308,100308,41,20-10-2024 13:58,Null,Cancelled,0,NULL,1878.1,Credit Card,29.6,0.8,Zone 2,not verified
+1264,373,100308,100403,120,22-10-2024 11:10,22-10-2024 12:13,Pending,2,Late preparation of order,2657.84,Cash,36.64,4.13,Zone 2,not verified
+1265,103,100377,100471,97,31-10-2024 17:23,31-10-2024 18:10,Delivered,3,Equipment issue,2766.32,Credit Card,8.66,0.89,Zone 4,verified
+1266,443,100176,100127,155,13-10-2024 14:46,13-10-2024 15:54,Pending,3,Late preparation of order,3513.76,Credit Card,18.42,0.97,Zone 3,not verified
+1267,463,100375,100039,38,07-10-2024 10:13,07-10-2024 11:41,Delivered,1,Accident issues,4265.59,Cash,32.71,3.12,Zone 4,verified
+1268,180,100448,100303,69,09-10-2024 06:00,09-10-2024 07:19,Pending,3,Late preparation of order,3766.64,Credit Card,16.6,4.57,Zone 2,verified
+1269,453,100045,100094,171,05-10-2024 22:52,Null,Cancelled,1,Accident issues,3282.77,Credit Card,39.07,1.37,Zone 4,not verified
+1270,223,100449,100448,156,12-10-2024 07:15,12-10-2024 08:45,Delivered,1,Equipment issue,1616.67,Credit Card,20.04,1.33,Zone 2,not verified
+1271,127,100127,100127,178,23-10-2024 10:11,23-10-2024 11:36,Delivered,0,NULL,4945.92,UPI,48.85,3.08,Zone 3,not verified
+1272,413,100153,100055,111,01-10-2024 14:22,01-10-2024 15:36,Delivered,3,Accident issues,1909.16,Credit Card,20.54,3.3,Zone 1,not verified
+1273,269,100176,100076,155,19-10-2024 10:38,19-10-2024 11:57,Delivered,1,Equipment issue,2146.03,Cash,10.23,4.32,Zone 3,not verified
+1274,216,100133,100324,177,22-10-2024 00:10,Null,Cancelled,3,Vendor closed,662.53,UPI,1.04,4.95,Zone 3,not verified
+1275,239,100005,100340,152,20-10-2024 08:09,20-10-2024 08:53,Pending,2,Late preparation of order,3261.69,Credit Card,38.96,4.98,Zone 1,verified
+1276,260,100086,100182,33,10-10-2024 07:18,Null,Cancelled,1,Vendor closed,4480.4,Cash,8.78,1.1,Zone 4,not verified
+1277,12,100045,100140,23,10-10-2024 20:42,Null,Cancelled,1,Accident issues,2219.1,Cash,41.1,1.18,Zone 4,not verified
+1278,148,100094,100094,101,22-10-2024 23:33,Null,Cancelled,0,NULL,4153.35,UPI,42.06,4.65,Zone 4,not verified
+1279,286,100300,100300,48,02-10-2024 20:15,02-10-2024 21:04,Pending,0,NULL,827.27,UPI,16.49,0.01,Zone 1,verified
+1280,27,100188,100140,167,17-10-2024 19:12,Null,Cancelled,2,Accident issues,1392.7,Cash,5.39,4.22,Zone 4,not verified
+1281,86,100171,100315,19,21-10-2024 04:47,21-10-2024 05:49,Delivered,3,Late preparation of order,4502.69,Credit Card,49.33,2.24,Zone 3,verified
+1282,430,100176,100080,32,17-10-2024 14:35,17-10-2024 15:15,Delivered,3,Equipment issue,698.63,Credit Card,8.68,4.78,Zone 3,not verified
+1283,456,100448,100403,65,28-10-2024 06:33,Null,Cancelled,1,Vendor closed,934.65,Cash,46.31,1.08,Zone 2,not verified
+1284,185,100153,100055,127,14-10-2024 14:21,14-10-2024 15:41,Delivered,1,Equipment issue,2365.45,UPI,34.73,3.65,Zone 1,verified
+1285,164,100356,100356,109,11-10-2024 17:36,11-10-2024 18:50,Pending,0,NULL,783.91,Cash,21.25,3.47,Zone 2,not verified
+1286,166,100076,100127,181,23-10-2024 10:10,23-10-2024 11:00,Pending,1,Late preparation of order,1974.33,UPI,18.05,1.78,Zone 3,not verified
+1287,201,100441,100005,135,12-10-2024 13:38,Null,Cancelled,3,Accident issues,4507.38,Cash,15.53,1.8,Zone 1,not verified
+1288,23,100133,100275,182,25-10-2024 00:52,25-10-2024 02:18,Delivered,3,Late preparation of order,405.85,Credit Card,34.35,1.58,Zone 3,not verified
+1289,38,100047,100047,117,25-10-2024 02:02,25-10-2024 03:17,Delivered,0,NULL,4685.9,Cash,38.76,3.68,Zone 4,not verified
+1290,280,100395,100011,135,03-10-2024 19:33,03-10-2024 20:16,Pending,1,Late preparation of order,3852.03,UPI,33.96,0.72,Zone 1,verified
+1291,269,100206,100202,111,01-10-2024 21:35,Null,Cancelled,2,Accident issues,4055.09,UPI,16.81,4.29,Zone 1,not verified
+1292,215,100441,100441,138,19-10-2024 14:46,19-10-2024 15:32,Delivered,0,NULL,3932.47,Credit Card,37.26,1.36,Zone 1,not verified
+1293,83,100086,100182,43,16-10-2024 06:27,16-10-2024 07:19,Pending,2,Late preparation of order,4359.53,Cash,1.78,2.91,Zone 4,verified
+1294,129,100329,100377,23,27-10-2024 17:04,27-10-2024 18:27,Delivered,2,Equipment issue,739.1,Credit Card,31.53,2.22,Zone 4,verified
+1295,285,100202,100202,112,08-10-2024 17:53,Null,Cancelled,0,NULL,285.07,Credit Card,13.48,3.56,Zone 1,not verified
+1296,282,100171,100171,8,04-10-2024 03:34,Null,Cancelled,0,NULL,4621.23,Cash,6.37,2.74,Zone 3,not verified
+1297,179,100368,100368,52,09-10-2024 13:05,09-10-2024 13:49,Pending,0,NULL,4521.24,Credit Card,35.95,4.18,Zone 3,verified
+1298,379,100339,100387,12,07-10-2024 04:04,Null,Cancelled,1,Vendor closed,329.77,Cash,0.79,1.55,Zone 1,not verified
+1299,373,100500,100403,31,21-10-2024 10:02,21-10-2024 10:40,Delivered,2,Late preparation of order,2387.51,Cash,1.93,1.98,Zone 2,not verified
+1300,247,100182,100182,40,31-10-2024 08:22,Null,Cancelled,0,NULL,1014.06,UPI,26.76,0.71,Zone 4,not verified
+1301,30,100188,100329,28,15-10-2024 18:16,15-10-2024 18:55,Delivered,2,Accident issues,2984.28,Cash,45.25,4.21,Zone 4,not verified
+1302,88,100384,100384,11,05-10-2024 01:30,05-10-2024 02:57,Pending,0,NULL,1587.59,UPI,11.55,3.7,Zone 4,verified
+1303,440,100449,100449,41,05-10-2024 09:32,05-10-2024 10:14,Pending,0,NULL,276.67,Credit Card,37.48,0.92,Zone 2,verified
+1304,158,100207,100459,103,29-10-2024 02:00,Null,Cancelled,1,Vendor closed,2454.76,UPI,34.43,0.92,Zone 2,not verified
+1305,345,100340,100339,81,28-10-2024 06:45,28-10-2024 07:39,Delivered,3,Accident issues,2362.83,UPI,45,2.73,Zone 1,verified
+1306,84,100180,100275,52,28-10-2024 00:42,Null,Cancelled,3,Vendor closed,2689.21,Credit Card,38.42,4.15,Zone 3,not verified
+1307,391,100322,100322,178,06-10-2024 13:49,06-10-2024 14:48,Delivered,0,NULL,4361.9,Credit Card,28.32,0.31,Zone 3,verified
+1308,140,100207,100459,3,02-10-2024 01:58,02-10-2024 02:36,Pending,1,Late preparation of order,3124.82,Credit Card,47.72,2.7,Zone 2,not verified
+1309,205,100471,100471,189,02-10-2024 16:29,02-10-2024 17:07,Pending,0,NULL,2380.01,Credit Card,17.1,3.81,Zone 4,verified
+1310,252,100094,100373,122,28-10-2024 03:10,Null,Cancelled,3,Vendor closed,3791.01,Cash,25.82,2.21,Zone 4,not verified
+1311,100,100068,100068,100,05-10-2024 14:46,05-10-2024 15:47,Delivered,0,NULL,4297.41,Credit Card,11.25,1.11,Zone 2,not verified
+1312,434,100441,100392,153,25-10-2024 13:17,25-10-2024 13:59,Delivered,1,Accident issues,3278.14,Cash,3.19,3.13,Zone 1,verified
+1313,225,100500,100449,188,26-10-2024 10:20,26-10-2024 11:49,Pending,1,Late preparation of order,3121.22,Credit Card,42.28,3.17,Zone 2,verified
+1314,395,100171,100315,121,30-10-2024 04:43,30-10-2024 05:23,Delivered,3,Equipment issue,4725.04,Cash,16.52,0.66,Zone 3,not verified
+1315,386,100358,100358,102,21-10-2024 23:27,22-10-2024 00:18,Pending,0,NULL,3015.45,Credit Card,46.51,1.32,Zone 2,not verified
+1316,266,100045,100377,123,19-10-2024 20:18,19-10-2024 21:11,Pending,1,Late preparation of order,990.22,UPI,48.62,2.12,Zone 4,not verified
+1317,301,100094,100045,97,11-10-2024 22:14,11-10-2024 23:41,Delivered,2,Accident issues,4466.98,Cash,36.11,2.6,Zone 4,verified
+1318,134,100171,100133,147,01-10-2024 03:38,01-10-2024 05:06,Delivered,2,Late preparation of order,1548.6,UPI,47.95,3.33,Zone 3,verified
+1319,474,100452,100500,93,14-10-2024 13:55,14-10-2024 15:23,Pending,3,Late preparation of order,3253.37,UPI,34.62,4.79,Zone 2,verified
+1320,232,100477,100140,189,19-10-2024 19:44,19-10-2024 20:56,Delivered,3,Equipment issue,2276.88,UPI,4.43,0.55,Zone 4,verified
+1321,27,100308,100308,84,26-10-2024 11:21,Null,Cancelled,0,NULL,3007.58,Credit Card,25.1,4.17,Zone 2,not verified
+1322,122,100384,100334,23,22-10-2024 03:09,22-10-2024 04:35,Delivered,3,Late preparation of order,2876.02,Cash,4.15,3.07,Zone 4,not verified
+1323,93,100005,100340,48,03-10-2024 09:13,03-10-2024 09:51,Pending,2,Late preparation of order,940.89,Cash,23.48,3.56,Zone 1,not verified
+1324,204,100373,100373,26,05-10-2024 04:45,05-10-2024 05:24,Pending,0,NULL,372.44,Credit Card,35.37,4.6,Zone 4,not verified
+1325,98,100275,100371,178,09-10-2024 21:42,09-10-2024 22:53,Pending,3,Late preparation of order,4738.75,Credit Card,50,3.8,Zone 3,not verified
+1326,182,100340,100339,139,31-10-2024 07:44,Null,Cancelled,2,Vendor closed,3989.14,UPI,31.35,4.23,Zone 1,not verified
+1327,359,100448,100303,59,25-10-2024 06:07,25-10-2024 07:02,Delivered,3,Accident issues,1549.88,Credit Card,42.52,3.58,Zone 2,not verified
+1328,70,100076,100412,61,18-10-2024 07:49,18-10-2024 09:14,Delivered,1,Accident issues,3417.29,UPI,34.46,2.15,Zone 3,verified
+1329,105,100011,100011,111,22-10-2024 17:05,22-10-2024 17:52,Pending,0,NULL,872.04,Credit Card,48.23,0.03,Zone 1,verified
+1330,231,100373,100086,199,12-10-2024 04:38,12-10-2024 05:35,Delivered,1,Accident issues,2113.59,Cash,39.43,4.57,Zone 4,verified
+1331,213,100133,100133,144,25-10-2024 23:36,26-10-2024 00:35,Pending,0,NULL,1189.42,UPI,39.45,4.66,Zone 3,not verified
+1332,403,100180,100371,129,04-10-2024 22:10,04-10-2024 23:28,Delivered,3,Equipment issue,4473.58,Credit Card,34.99,3.23,Zone 3,not verified
+1333,332,100011,100202,46,25-10-2024 17:07,Null,Cancelled,3,Accident issues,177.64,Cash,19.92,3.92,Zone 1,not verified
+1334,241,100110,100300,138,01-10-2024 20:36,01-10-2024 21:32,Pending,3,Late preparation of order,2214.29,UPI,26.17,1.11,Zone 1,verified
+1335,474,100127,100127,121,25-10-2024 10:18,25-10-2024 11:26,Delivered,0,NULL,2438.4,Cash,38.1,1.27,Zone 3,not verified
+1336,70,100153,100153,142,17-10-2024 14:51,Null,Cancelled,0,NULL,3034.18,UPI,4.75,0.77,Zone 1,not verified
+1337,74,100275,100275,104,04-10-2024 21:34,04-10-2024 22:13,Delivered,0,NULL,3610.22,UPI,3.56,0.91,Zone 3,verified
+1338,35,100412,100171,104,24-10-2024 05:09,Null,Cancelled,2,Vendor closed,3518.7,UPI,1.7,4.26,Zone 3,not verified
+1339,250,100447,100387,154,30-10-2024 03:11,Null,Cancelled,2,Vendor closed,2905.01,Cash,12.95,3.03,Zone 1,not verified
+1340,284,100375,100471,143,04-10-2024 13:56,Null,Cancelled,1,Accident issues,34.37,Credit Card,35.37,2.59,Zone 4,not verified
+1341,301,100180,100179,19,09-10-2024 00:11,Null,Cancelled,1,Accident issues,4898.18,Cash,16.55,4.04,Zone 3,not verified
+1342,451,100005,100340,146,13-10-2024 09:39,Null,Cancelled,3,Accident issues,4045.32,Cash,4.81,3.61,Zone 1,not verified
+1343,187,100117,100117,103,02-10-2024 18:45,02-10-2024 19:30,Delivered,0,NULL,4706.6,Credit Card,30.21,3.83,Zone 2,verified
+1344,298,100133,100315,94,18-10-2024 03:19,Null,Cancelled,1,Vendor closed,2307.88,Credit Card,1.69,2.26,Zone 3,not verified
+1345,499,100179,100371,61,07-10-2024 20:52,Null,Cancelled,2,Accident issues,2188.19,UPI,4.92,3.53,Zone 3,not verified
+1346,107,100030,100076,24,03-10-2024 08:09,Null,Cancelled,3,Accident issues,2697.39,Cash,41.16,0.1,Zone 3,not verified
+1347,326,100324,100180,54,24-10-2024 02:35,24-10-2024 03:21,Delivered,1,Equipment issue,304.18,UPI,17.35,1.48,Zone 3,verified
+1348,82,100395,100447,191,23-10-2024 23:47,Null,Cancelled,3,Accident issues,1227.95,Credit Card,48.23,0.92,Zone 1,not verified
+1349,207,100500,100448,36,31-10-2024 08:30,31-10-2024 09:53,Delivered,1,Equipment issue,1854.82,UPI,41.41,4.29,Zone 2,not verified
+1350,424,100180,100324,1,03-10-2024 01:56,03-10-2024 03:18,Pending,3,Late preparation of order,3498.62,Credit Card,39.57,1.69,Zone 3,not verified
+1351,423,100375,100039,45,06-10-2024 13:04,Null,Cancelled,1,Accident issues,2950.94,Cash,23.66,2.17,Zone 4,not verified
+1352,89,100180,100180,129,31-10-2024 02:31,Null,Cancelled,0,NULL,727.73,UPI,8.53,2.35,Zone 3,not verified
+1353,42,100153,100055,138,22-10-2024 15:35,22-10-2024 16:20,Delivered,3,Accident issues,516.25,UPI,11.13,0.25,Zone 1,not verified
+1354,208,100448,100449,102,22-10-2024 07:41,Null,Cancelled,2,Vendor closed,2284.53,Credit Card,12.53,4.3,Zone 2,not verified
+1355,487,100315,100315,24,29-10-2024 03:39,Null,Cancelled,0,NULL,4706.96,UPI,30,3.11,Zone 3,not verified
+1356,438,100005,100340,37,28-10-2024 08:05,28-10-2024 08:46,Delivered,3,Accident issues,4750.12,Cash,32.68,3.57,Zone 1,not verified
+1357,201,100375,100375,189,12-10-2024 09:48,Null,Cancelled,0,NULL,4754.57,UPI,3.31,3.96,Zone 4,not verified
+1358,468,100371,100035,1,13-10-2024 18:42,Null,Cancelled,1,Accident issues,1213.54,UPI,48.69,2.6,Zone 3,not verified
+1359,488,100371,100467,155,02-10-2024 17:39,02-10-2024 18:31,Delivered,3,Equipment issue,3801.95,Credit Card,36.95,4.87,Zone 3,not verified
+1360,499,100275,100035,113,24-10-2024 20:31,24-10-2024 21:37,Delivered,3,Accident issues,873.9,Cash,41.76,0.07,Zone 3,verified
+1361,444,100315,100171,106,30-10-2024 04:44,30-10-2024 05:42,Delivered,1,Accident issues,2747.89,Credit Card,7.62,3.05,Zone 3,verified
+1362,248,100377,100329,23,07-10-2024 16:45,07-10-2024 17:46,Pending,1,Late preparation of order,3796.34,Credit Card,29.31,3.75,Zone 4,not verified
+1363,170,100384,100047,97,09-10-2024 03:02,09-10-2024 03:43,Delivered,1,Equipment issue,1263.42,Credit Card,42.63,3.78,Zone 4,not verified
+1364,281,100449,100500,156,10-10-2024 10:37,Null,Cancelled,3,Accident issues,2350.99,UPI,3.23,1.16,Zone 2,not verified
+1365,254,100062,100145,183,06-10-2024 01:56,06-10-2024 03:05,Pending,3,Late preparation of order,1052.11,Credit Card,44.05,0.44,Zone 1,not verified
+1366,4,100030,100030,61,14-10-2024 08:04,14-10-2024 08:40,Delivered,0,NULL,26.87,UPI,4.48,2.27,Zone 3,not verified
+1367,254,100373,100373,82,09-10-2024 04:38,09-10-2024 06:02,Delivered,0,NULL,859.86,Cash,2.6,0.59,Zone 4,verified
+1368,161,100403,100448,100,25-10-2024 06:55,Null,Cancelled,3,Vendor closed,756.8,Cash,39.57,1.3,Zone 2,not verified
+1369,233,100441,100005,48,14-10-2024 12:31,14-10-2024 13:18,Pending,2,Late preparation of order,4787.75,Cash,0.25,4.26,Zone 1,verified
+1370,325,100011,100011,66,07-10-2024 17:04,Null,Cancelled,0,NULL,3820.43,UPI,16.98,4.32,Zone 1,not verified
+1371,334,100311,100262,53,15-10-2024 20:58,15-10-2024 21:40,Pending,3,Late preparation of order,3656.74,Cash,12.07,1.92,Zone 2,verified
+1372,332,100334,100373,80,27-10-2024 03:00,Null,Cancelled,3,Vendor closed,1763.36,Cash,16.09,1.87,Zone 4,not verified
+1373,263,100449,100448,49,20-10-2024 08:19,20-10-2024 09:23,Pending,1,Late preparation of order,4163.9,UPI,12.14,0.04,Zone 2,not verified
+1374,363,100448,100403,63,20-10-2024 06:48,Null,Cancelled,3,Vendor closed,3763.63,Credit Card,15.29,1.9,Zone 2,not verified
+1375,9,100412,100171,200,21-10-2024 05:02,21-10-2024 06:01,Pending,1,Late preparation of order,1161.8,Credit Card,35.14,4.1,Zone 3,not verified
+1376,126,100275,100180,177,30-10-2024 00:33,30-10-2024 01:48,Pending,2,Late preparation of order,3211.19,UPI,48.08,3.09,Zone 3,verified
+1377,206,100045,100140,184,09-10-2024 20:39,Null,Cancelled,2,Accident issues,608.07,UPI,6.58,1.3,Zone 4,not verified
+1378,299,100358,100358,88,16-10-2024 00:59,16-10-2024 01:37,Pending,0,NULL,2880.97,UPI,35,0.78,Zone 2,not verified
+1379,101,100340,100339,98,18-10-2024 06:28,18-10-2024 07:55,Delivered,3,Equipment issue,4588.25,UPI,37.82,4.55,Zone 1,verified
+1380,453,100368,100368,177,21-10-2024 16:25,21-10-2024 17:18,Pending,0,NULL,3778.99,Credit Card,26.76,4.4,Zone 3,verified
+1381,486,100182,100086,174,24-10-2024 07:11,24-10-2024 08:20,Delivered,2,Equipment issue,3968.51,UPI,48.36,4.66,Zone 4,verified
+1382,161,100188,100045,122,19-10-2024 20:08,Null,Cancelled,3,Accident issues,4783.86,Cash,8.91,4.42,Zone 4,not verified
+1383,334,100133,100315,24,06-10-2024 01:36,06-10-2024 02:34,Pending,3,Late preparation of order,1688.89,UPI,35.06,0.57,Zone 3,verified
+1384,421,100334,100373,25,01-10-2024 02:21,01-10-2024 03:42,Pending,2,Late preparation of order,2463.65,Cash,40.48,0.33,Zone 4,verified
+1385,469,100303,100448,74,25-10-2024 05:06,25-10-2024 06:13,Delivered,3,Equipment issue,4233.23,Cash,45.16,4.44,Zone 2,verified
+1386,319,100055,100392,135,09-10-2024 14:46,09-10-2024 15:41,Pending,1,Late preparation of order,2706.15,UPI,20.7,1.66,Zone 1,verified
+1387,153,100207,100311,110,11-10-2024 00:36,11-10-2024 01:06,Pending,1,Late preparation of order,3629.25,Cash,9.95,2.83,Zone 2,not verified
+1388,282,100145,100110,154,05-10-2024 00:27,Null,Cancelled,3,Vendor closed,4853.5,Credit Card,44.63,2.61,Zone 1,not verified
+1389,271,100153,100441,72,18-10-2024 15:22,18-10-2024 16:03,Delivered,3,Equipment issue,2819.94,UPI,42.15,3.37,Zone 1,verified
+1390,168,100371,100035,104,19-10-2024 17:56,19-10-2024 19:12,Pending,1,Late preparation of order,736.82,UPI,14.8,3.31,Zone 3,verified
+1391,206,100322,100322,61,15-10-2024 13:04,15-10-2024 13:42,Delivered,0,NULL,3154.04,UPI,25.16,0.91,Zone 3,not verified
+1392,144,100039,100039,15,15-10-2024 08:25,15-10-2024 09:49,Delivered,0,NULL,292.63,Cash,49.02,1.75,Zone 4,verified
+1393,401,100471,100471,76,31-10-2024 13:17,Null,Cancelled,0,NULL,2101.36,Cash,11.82,2.38,Zone 4,not verified
+1394,448,100145,100062,112,10-10-2024 02:45,Null,Cancelled,2,Vendor closed,2892.24,Cash,47.48,3.84,Zone 1,not verified
+1395,34,100392,100005,98,02-10-2024 13:45,02-10-2024 14:35,Pending,1,Late preparation of order,3050.85,Credit Card,14.6,0.64,Zone 1,not verified
+1396,145,100207,100314,62,19-10-2024 03:50,Null,Cancelled,1,Vendor closed,4760.26,Credit Card,44.23,1.93,Zone 2,not verified
+1397,192,100202,100011,39,23-10-2024 16:44,23-10-2024 17:38,Pending,1,Late preparation of order,1868.58,UPI,33.17,0.03,Zone 1,verified
+1398,153,100358,100356,57,14-10-2024 21:20,Null,Cancelled,1,Accident issues,4512.7,Cash,20.01,0.75,Zone 2,not verified
+1399,24,100471,100329,2,15-10-2024 14:24,15-10-2024 15:23,Delivered,2,Accident issues,3805.07,UPI,47.43,3.05,Zone 4,not verified
+1400,453,100377,100329,25,28-10-2024 16:29,Null,Cancelled,2,Accident issues,899.49,Credit Card,6.68,4.43,Zone 4,not verified
+1401,119,100133,100179,52,27-10-2024 00:36,27-10-2024 01:10,Pending,3,Late preparation of order,503.06,UPI,27.48,3.61,Zone 3,verified
+1402,457,100368,100368,8,10-10-2024 11:55,10-10-2024 12:28,Pending,0,NULL,1016.92,Credit Card,43.39,2.75,Zone 3,verified
+1403,8,100094,100373,77,01-10-2024 02:19,01-10-2024 03:23,Delivered,3,Late preparation of order,1504.74,Cash,17.04,1.7,Zone 4,verified
+1404,7,100373,100373,199,21-10-2024 05:09,21-10-2024 06:38,Pending,0,NULL,569.25,Cash,40.07,1.51,Zone 4,verified
+1405,393,100339,100340,154,21-10-2024 06:46,21-10-2024 07:37,Pending,3,Late preparation of order,1501.82,Credit Card,3.05,3.9,Zone 1,verified
+1406,334,100392,100392,95,02-10-2024 10:28,02-10-2024 11:05,Delivered,0,NULL,3432,Credit Card,7.52,0.29,Zone 1,verified
+1407,351,100030,100176,108,24-10-2024 10:52,Null,Cancelled,1,Accident issues,1159.15,UPI,8.82,4.19,Zone 3,not verified
+1408,30,100262,100356,156,25-10-2024 19:23,25-10-2024 20:36,Pending,1,Late preparation of order,894.63,UPI,31.6,3.54,Zone 2,not verified
+1409,385,100047,100384,199,30-10-2024 04:15,Null,Cancelled,2,Vendor closed,3216.54,UPI,45,1.77,Zone 4,not verified
+1410,493,100300,100202,164,24-10-2024 20:39,24-10-2024 21:43,Pending,2,Late preparation of order,507.94,UPI,37.82,2.16,Zone 1,verified
+1411,303,100384,100384,80,29-10-2024 23:30,30-10-2024 00:28,Delivered,0,NULL,3128.09,Cash,17.06,1.85,Zone 4,not verified
+1412,372,100145,100062,136,04-10-2024 01:26,Null,Cancelled,1,Vendor closed,323.81,UPI,0.79,4.79,Zone 1,not verified
+1413,413,100405,100262,57,31-10-2024 22:18,31-10-2024 23:22,Pending,3,Late preparation of order,1819.29,Cash,13.95,1.75,Zone 2,verified
+1414,71,100068,100308,65,18-10-2024 14:39,18-10-2024 15:11,Pending,2,Late preparation of order,1360.69,Credit Card,49.6,2.64,Zone 2,verified
+1415,146,100358,100311,31,07-10-2024 01:42,07-10-2024 03:05,Pending,1,Late preparation of order,1375.55,UPI,45.48,3.53,Zone 2,verified
+1416,499,100045,100045,174,26-10-2024 21:19,Null,Cancelled,0,NULL,2857.67,Credit Card,6.84,3.55,Zone 4,not verified
+1417,436,100171,100315,177,24-10-2024 04:49,24-10-2024 05:20,Delivered,2,Late preparation of order,81.34,Cash,48.08,3.52,Zone 3,not verified
+1418,446,100011,100441,12,27-10-2024 16:16,27-10-2024 17:40,Pending,1,Late preparation of order,1516.02,Cash,48.72,3.97,Zone 1,verified
+1419,322,100080,100080,168,11-10-2024 12:25,11-10-2024 13:21,Pending,0,NULL,2493.62,UPI,39.88,1.41,Zone 3,not verified
+1420,457,100127,100030,8,10-10-2024 09:31,10-10-2024 10:42,Delivered,3,Late preparation of order,1702.72,Cash,10.55,0.63,Zone 3,not verified
+1421,76,100076,100412,22,26-10-2024 07:43,26-10-2024 08:13,Pending,1,Late preparation of order,3314.24,UPI,29.99,1.23,Zone 3,not verified
+1422,109,100303,100314,74,07-10-2024 02:44,Null,Cancelled,2,Vendor closed,4603.29,Cash,45.95,3.03,Zone 2,not verified
+1423,84,100300,100300,92,03-10-2024 18:05,Null,Cancelled,0,NULL,4124.15,Credit Card,0.75,1.31,Zone 1,not verified
+1424,377,100322,100080,22,18-10-2024 14:32,18-10-2024 15:42,Delivered,1,Accident issues,879.85,Cash,27.65,1.84,Zone 3,verified
+1425,104,100477,100334,176,05-10-2024 23:29,06-10-2024 00:14,Pending,2,Late preparation of order,88.27,Cash,4.25,1.14,Zone 4,verified
+1426,436,100176,100176,52,29-10-2024 11:21,29-10-2024 12:42,Delivered,0,NULL,4610.82,Cash,40.76,3.45,Zone 3,not verified
+1427,246,100412,100412,170,11-10-2024 05:13,11-10-2024 05:46,Pending,0,NULL,1853.62,UPI,17.72,0.53,Zone 3,verified
+1428,201,100329,100423,50,21-10-2024 13:39,21-10-2024 14:13,Pending,2,Late preparation of order,4968.06,Cash,43.99,0.67,Zone 4,not verified
+1429,452,100403,100403,126,14-10-2024 06:37,14-10-2024 07:07,Pending,0,NULL,2537.7,Cash,41.97,3.66,Zone 2,not verified
+1430,389,100140,100329,68,02-10-2024 17:42,Null,Cancelled,1,Accident issues,3038.93,Credit Card,42.1,3.2,Zone 4,not verified
+1431,448,100080,100322,16,19-10-2024 14:16,19-10-2024 15:29,Delivered,3,Late preparation of order,3021.99,UPI,32.54,1.01,Zone 3,verified
+1432,138,100030,100030,187,12-10-2024 09:33,12-10-2024 10:55,Delivered,0,NULL,3123.59,UPI,40.21,1.23,Zone 3,not verified
+1433,185,100076,100076,99,10-10-2024 07:46,Null,Cancelled,0,NULL,4391.75,Cash,6.62,2.84,Zone 3,not verified
+1434,89,100467,100322,86,02-10-2024 15:46,Null,Cancelled,2,Accident issues,2023.46,Credit Card,23.35,0.31,Zone 3,not verified
+1435,42,100080,100322,185,24-10-2024 14:42,24-10-2024 15:19,Pending,3,Late preparation of order,1102.94,Credit Card,6.93,2.91,Zone 3,verified
+1436,17,100449,100403,65,07-10-2024 07:41,Null,Cancelled,3,Vendor closed,1728.01,Cash,10.2,1.4,Zone 2,not verified
+1437,264,100403,100449,109,31-10-2024 09:35,31-10-2024 10:40,Delivered,2,Late preparation of order,2046.45,Cash,32.15,0.59,Zone 2,verified
+1438,98,100500,100403,29,12-10-2024 09:08,12-10-2024 10:24,Pending,2,Late preparation of order,1059.51,Cash,26.62,1.94,Zone 2,not verified
+1439,307,100377,100377,199,21-10-2024 15:50,Null,Cancelled,0,NULL,2939.28,Cash,6.76,3,Zone 4,not verified
+1440,109,100117,100405,120,10-10-2024 20:48,10-10-2024 21:44,Pending,1,Late preparation of order,2496.52,Credit Card,33.76,1.91,Zone 2,not verified
+1441,242,100180,100324,55,23-10-2024 21:03,23-10-2024 21:56,Pending,1,Late preparation of order,783.22,UPI,17.13,4.46,Zone 3,not verified
+1442,121,100245,100245,58,10-10-2024 08:27,Null,Cancelled,0,NULL,763.83,UPI,13.47,3.36,Zone 1,not verified
+1443,7,100005,100005,135,08-10-2024 10:40,08-10-2024 11:53,Delivered,0,NULL,4949.19,Cash,19.45,3.13,Zone 1,not verified
+1444,16,100423,100423,27,22-10-2024 09:35,22-10-2024 10:37,Delivered,0,NULL,2861.09,Credit Card,26.18,3.6,Zone 4,verified
+1445,495,100055,100005,111,26-10-2024 13:00,26-10-2024 14:09,Delivered,2,Equipment issue,3200.15,Credit Card,30.78,3.26,Zone 1,verified
+1446,443,100300,100202,146,15-10-2024 19:28,Null,Cancelled,3,Accident issues,1794.38,Credit Card,12.34,2.71,Zone 1,not verified
+1447,186,100471,100375,14,18-10-2024 14:55,Null,Cancelled,2,Accident issues,1288,UPI,31.36,0.77,Zone 4,not verified
+1448,398,100207,100459,126,26-10-2024 02:04,Null,Cancelled,1,Vendor closed,860.39,UPI,5.34,2.07,Zone 2,not verified
+1449,357,100322,100467,141,30-10-2024 16:53,Null,Cancelled,1,Accident issues,360.84,Credit Card,22.19,2.11,Zone 3,not verified
+1450,246,100311,100405,193,14-10-2024 20:45,14-10-2024 21:37,Pending,3,Late preparation of order,3072,UPI,9.18,0.67,Zone 2,verified
+1451,408,100262,100405,63,13-10-2024 20:12,13-10-2024 21:17,Delivered,3,Late preparation of order,3564.06,UPI,33.94,3.45,Zone 2,not verified
+1452,421,100245,100005,91,15-10-2024 08:15,15-10-2024 09:22,Delivered,3,Equipment issue,131.9,Cash,40.96,2.61,Zone 1,verified
+1453,430,100471,100377,25,30-10-2024 15:39,30-10-2024 16:34,Delivered,2,Accident issues,1687.56,UPI,10.86,3.78,Zone 4,verified
+1454,351,100180,100180,168,06-10-2024 02:57,Null,Cancelled,0,NULL,1886.24,UPI,33.53,3.91,Zone 3,not verified
+1455,479,100005,100005,21,10-10-2024 08:19,10-10-2024 09:40,Pending,0,NULL,84.8,Cash,45.97,2.82,Zone 1,verified
+1456,10,100467,100467,181,16-10-2024 16:17,Null,Cancelled,0,NULL,1384.54,Credit Card,9.24,1.2,Zone 3,not verified
+1457,357,100005,100340,4,24-10-2024 08:44,24-10-2024 10:00,Delivered,1,Equipment issue,285.24,Cash,29.68,2.26,Zone 1,not verified
+1458,495,100011,100202,7,02-10-2024 16:30,Null,Cancelled,2,Accident issues,258.49,UPI,1.61,4.47,Zone 1,not verified
+1459,466,100133,100324,106,03-10-2024 00:48,03-10-2024 01:20,Delivered,3,Equipment issue,2691.07,Credit Card,2.1,0.53,Zone 3,not verified
+1460,140,100358,100356,105,27-10-2024 21:48,Null,Cancelled,3,Accident issues,540.59,Cash,29.04,4.1,Zone 2,not verified
+1461,17,100471,100377,82,27-10-2024 17:15,Null,Cancelled,1,Accident issues,2892.17,UPI,35.69,2.69,Zone 4,not verified
+1462,482,100358,100117,31,30-10-2024 00:21,30-10-2024 01:12,Delivered,1,Equipment issue,1738.78,UPI,44.06,2.65,Zone 2,verified
+1463,208,100039,100182,132,11-10-2024 07:40,11-10-2024 08:49,Pending,1,Late preparation of order,4674.18,UPI,12.64,1.76,Zone 4,verified
+1464,403,100207,100459,159,23-10-2024 04:08,23-10-2024 05:02,Pending,3,Late preparation of order,4186.3,UPI,7,0.12,Zone 2,not verified
+1465,72,100182,100086,161,05-10-2024 05:53,05-10-2024 06:31,Delivered,1,Accident issues,2294.6,Credit Card,24.31,1.71,Zone 4,verified
+1466,236,100452,100068,89,01-10-2024 14:47,Null,Cancelled,3,Accident issues,4477.16,Credit Card,10.37,3.03,Zone 2,not verified
+1467,500,100179,100371,67,24-10-2024 20:34,24-10-2024 21:47,Delivered,2,Late preparation of order,4138.04,UPI,9.33,1.74,Zone 3,not verified
+1468,17,100127,100076,52,13-10-2024 09:37,13-10-2024 10:52,Delivered,3,Late preparation of order,2834.47,UPI,0.22,0.05,Zone 3,not verified
+1469,11,100384,100334,79,01-10-2024 01:17,01-10-2024 02:35,Pending,3,Late preparation of order,2280.25,Cash,44.62,2.87,Zone 4,verified
+1470,350,100387,100387,85,21-10-2024 05:05,21-10-2024 06:13,Delivered,0,NULL,4043.41,Cash,27.68,0.54,Zone 1,verified
+1471,247,100039,100423,25,17-10-2024 13:24,17-10-2024 14:10,Pending,1,Late preparation of order,248.93,UPI,34.58,1.36,Zone 4,verified
+1472,406,100387,100387,138,25-10-2024 05:39,Null,Cancelled,0,NULL,2945.82,Credit Card,39.37,2.7,Zone 1,not verified
+1473,418,100467,100080,1,24-10-2024 15:35,Null,Cancelled,2,Accident issues,856.4,UPI,24.65,0.55,Zone 3,not verified
+1474,360,100403,100449,44,10-10-2024 10:30,Null,Cancelled,1,Accident issues,3607.57,Cash,32.42,3.1,Zone 2,not verified
+1475,146,100202,100202,195,04-10-2024 17:44,04-10-2024 18:23,Pending,0,NULL,1460.73,Cash,27.49,4.32,Zone 1,not verified
+1476,203,100068,100068,148,31-10-2024 18:06,31-10-2024 19:03,Delivered,0,NULL,1634.88,UPI,24.3,0.74,Zone 2,verified
+1477,49,100176,100076,108,24-10-2024 09:07,24-10-2024 09:50,Delivered,2,Equipment issue,2113.08,Credit Card,29.14,3.41,Zone 3,not verified
+1478,375,100322,100322,181,25-10-2024 14:21,25-10-2024 15:09,Pending,0,NULL,2784.09,Credit Card,34.18,2.13,Zone 3,verified
+1479,377,100145,100447,127,30-10-2024 03:57,Null,Cancelled,1,Vendor closed,4856.79,UPI,15.94,3.38,Zone 1,not verified
+1480,116,100412,100171,128,10-10-2024 05:09,10-10-2024 05:54,Delivered,1,Accident issues,745.89,UPI,31.72,4.81,Zone 3,verified
+1481,431,100275,100133,144,10-10-2024 00:28,10-10-2024 01:22,Pending,2,Late preparation of order,4555.79,Credit Card,23.98,0.61,Zone 3,not verified
+1482,165,100117,100262,59,07-10-2024 18:36,07-10-2024 19:43,Delivered,1,Equipment issue,1088.02,UPI,48.48,3.46,Zone 2,verified
+1483,482,100395,100300,85,10-10-2024 19:13,10-10-2024 20:02,Delivered,2,Accident issues,3282.53,Cash,34.45,0.65,Zone 1,not verified
+1484,263,100375,100375,161,17-10-2024 09:42,Null,Cancelled,0,NULL,1878.52,Cash,44.85,3.48,Zone 4,not verified
+1485,388,100047,100334,199,01-10-2024 23:46,02-10-2024 00:30,Delivered,1,Equipment issue,4768.31,Credit Card,29.4,4.98,Zone 4,verified
+1486,399,100045,100045,123,18-10-2024 20:39,Null,Cancelled,0,NULL,2122.44,UPI,46.98,2.17,Zone 4,not verified
+1487,378,100076,100412,129,03-10-2024 08:20,Null,Cancelled,3,Accident issues,4702.06,UPI,22.88,3.94,Zone 3,not verified
+1488,90,100202,100441,12,06-10-2024 16:39,06-10-2024 18:07,Pending,1,Late preparation of order,3577.87,Cash,30.94,4.96,Zone 1,not verified
+1489,24,100477,100140,174,12-10-2024 22:41,12-10-2024 23:14,Delivered,2,Late preparation of order,2415.01,UPI,43.62,0.79,Zone 4,not verified
+1490,44,100262,100358,105,10-10-2024 21:08,10-10-2024 22:31,Pending,3,Late preparation of order,890.7,Cash,2.96,3.38,Zone 2,verified
+1491,274,100329,100423,87,19-10-2024 14:12,19-10-2024 15:17,Delivered,1,Equipment issue,3293.43,Credit Card,35.39,4.64,Zone 4,verified
+1492,441,100329,100329,30,04-10-2024 13:32,Null,Cancelled,0,NULL,110.23,UPI,35.51,3.23,Zone 4,not verified
+1493,105,100207,100459,193,06-10-2024 00:41,06-10-2024 01:20,Pending,1,Late preparation of order,3082.01,Credit Card,33.01,3.46,Zone 2,not verified
+1494,311,100500,100449,44,03-10-2024 08:51,03-10-2024 10:00,Pending,1,Late preparation of order,1519.76,UPI,47.92,0.9,Zone 2,not verified
+1495,190,100500,100403,59,06-10-2024 10:08,Null,Cancelled,2,Accident issues,1655.15,UPI,46.57,2.4,Zone 2,not verified
+1496,8,100467,100467,200,04-10-2024 15:28,04-10-2024 16:12,Pending,0,NULL,4334.49,UPI,42.88,0.26,Zone 3,not verified
+1497,225,100188,100188,151,01-10-2024 19:17,01-10-2024 19:48,Pending,0,NULL,448.12,Credit Card,13.79,0.7,Zone 4,verified
+1498,251,100076,100076,86,12-10-2024 12:48,12-10-2024 13:33,Delivered,0,NULL,11.62,Cash,18.3,3.16,Zone 3,not verified
+1499,56,100262,100262,119,17-10-2024 22:54,Null,Cancelled,0,NULL,4587.47,Credit Card,33.2,2.85,Zone 2,not verified
+1500,276,100329,100329,122,31-10-2024 14:18,31-10-2024 15:02,Pending,0,NULL,829.05,Credit Card,35.92,3.83,Zone 4,verified
